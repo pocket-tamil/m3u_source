@@ -1,5 +1,11 @@
 #EXTM3U
 
+
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=a218aba65ee546e7bcae3eb3a3bae175:ccde53195ae6c289ac07f012ee1ba7e1,880531b57b6a48069225fc6f0dd088d7:829a3619570da9de3ad2751a3c64e4a2
+#EXTINF:-1 tvg-logo="https://m.media-amazon.com/images/S/pv-target-images/820266481329dbc81c4adb92e839b33c18019c25c7416f324490d7d1e19df14d.jpg" type="movie" group-title="Prime Video", Jailer 2
+https://absibd4qaai2aaayl2jjajx63njxd.ta.mid-pop-vod-dash.main.amazon.pv-cdn.net/dm/3$0CiEIAhoFZW5fVVMgJTABUgaAwAKB8AN6A4C4F4IBAQGIAQIYAQ/ww_zaz/e355/6e87/efa5/4462-b392-3cdacded1077/054ae161-8ac6-4d1f-a7b1-493a2e553cbb_corrected.mpd
+
 ================================ AHA ================================
 
 #KODIPROP:inputstream.adaptive.license_type=clearkey
@@ -1225,7 +1231,11 @@ https://streaming-vod-aha.akamaized.net/content/pubcontent/vol/B4D97A7D-6342-427
 
 
 ------------------------------ ZEE5 --------------------------------------
-   
+
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=d979c136e1e84dd8b64d647b750a0c22:55c843abfb8b561b9428ea9da9c97db9
+#EXTINF:-1 tvg-logo="" type="movie" group-title="Zee5", Jan Neta
+https://zee5vod.akamaized.net/drm1/inhousetranscoder/dash/MOVIES/V2PRIME/4K/SUPER_PREMIUM/DDPLUS/JAN_NETA/JAN_NETA_4K_16092026_hi_253f34890e210eb4634e9885a0e9fd53/manifest-connected-ddplus-avc.mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=f1d228b6566f46bd90c66df43b801fba:450af466574b2f0d0c42d44e3d853e9d
 #EXTINF:-1 tvg-logo="" type="movie" group-title="Zee5", Nerkonda Paarvai
