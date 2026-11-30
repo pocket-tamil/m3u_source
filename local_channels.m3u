@@ -462,9 +462,6 @@ http://app.ashokadigital.net/app/55c65ef4/index.m3u8
 #EXTINF:-1 tvg-name="Sss hd" tvg-logo="https://livetv.ashokadigital.net/upload/logo/1736392738_cf77d13b-c021-40e7-9596-ce3964e03fc9.png" group-title="Local TV",Sss hd
 https://app.ashokadigital.net/app/74f6070c/index.m3u8
 
-#EXTINF:-1 tvg-name="Hansitha Tv" tvg-logo="https://livetv.ashokadigital.net/upload/logo/1767717103_H1.png" group-title="Local TV",Hansitha Tv
-https://air.rojatv.cloud/hanshitha/tv/index.m3u8
-
 #EXTINF:-1 tvg-name="KM TELEVISION" tvg-logo="https://livetv.ashokadigital.net/upload/logo/1794299714_km trlivision.jpeg" group-title="Local TV",KM TELEVISION
 https://live-stream.in/kmtelevision/kmtelevision/index.m3u8
 
@@ -624,6 +621,9 @@ https://stream.onecloudlive.in/jeyam/jeyammdu/index.m3u8
 #EXTINF:-1 tvg-name="Lotus Tv" tvg-logo="https://livetv.ashokadigital.net/upload/logo/1759064671_WhatsApp_Image_2025-09-28_at_5.56.32_PM-removebg-preview.png" group-title="Local TV",Lotus Tv
 https://hlsstream.olidigital.in/kodumudi/tv/index.m3u8
 
+#EXTINF:-1 tvg-name="A1 Tv" tvg-logo="https://livetv.ashokadigital.net/upload/logo/1758524651_LOGO PSD.png" group-title="Local TV",A1 Tv
+rtmp://live-stream.in:1935/aonetv/aonetv
+
 #EXTINF:-1 tvg-name="Voice Tv" tvg-logo="https://livetv.ashokadigital.net/upload/logo/1754494620_Ver 2.0_04.png" group-title="Local TV",Voice Tv
 https://stream.ashokadigital.net/voicetv/voicetvhd/index.m3u8
 
@@ -695,12 +695,6 @@ https://devadhaitv.stream.ipcloud.live/devadhaitv/devadhaitv/index.m3u8
 
 #EXTINF:-1 tvg-name="ruhasha TV" tvg-logo="https://livetv.ashokadigital.net/upload/logo/1784825225_Comp 1_00136.png" group-title="Local TV",ruhasha TV
 https://live.applelive.in/ruhashatv/ruhashatv/index.m3u8
-
-#EXTINF:-1 tvg-name="SNR TV" tvg-logo="https://livetv.ashokadigital.net/upload/logo/1785065848_999f98ed-405b-494a-a531-7ba27b256310-Photoroom.png" group-title="Local TV",SNR TV
-http://198.144.149.206:8080/NOTV/ASOSACHENNAI/tracks-v1a1/mono.m3u8?token=GTR
-
-#EXTINF:-1 tvg-name="siddhar tv" tvg-logo="https://livetv.ashokadigital.net/upload/logo/1785677325_WhatsApp Image 2026-08-02 at 6.53.09 PM.jpeg" group-title="Local TV",siddhar tv
-http://198.144.149.206:8080/DINESH/PT2/index.m3u8?token=YAAL
 
 #EXTINF:-1 tvg-name="JCV TV" tvg-logo="https://livetv.ashokadigital.net/upload/logo/1785156817_jcv tv.png" group-title="Local TV",JCV TV
 http://player.applemedianetwork.com/jcv/jcv.html
@@ -872,9 +866,6 @@ https://app.ashoapp/67a779e9/index.m3u8
 
 #EXTINF:-1 tvg-name="kallai tv" tvg-logo="https://livetv.ashokadigital.net/upload/logo/1774607362_Kallai Tv.png" group-title="Local TV",kallai tv
 rtmp://kallaiads.stream.onecloudlive.in:1935/kallaiads/kallaitv
-
-#EXTINF:-1 tvg-name="A1 Tv" tvg-logo="https://livetv.ashokadigital.net/upload/logo/1758524651_LOGO PSD.png" group-title="Local TV",A1 Tv
-https://app.ashokadigital.net/app/7fff5003/index.m3u8
 
 #EXTINF:-1 tvg-name="Calvari Prardhana" tvg-logo="https://livetv.ashokadigital.net/upload/logo/1788691744_c1ef8ebc-30a4-47e3-b040-125e7d1403b4-Photoroom.png" group-title="Local TV",Calvari Prardhana
 https://mumbai-edge.smartplaytv.in/CalvariPrardhana/index.m3u8
@@ -1082,15 +1073,6 @@ rtmp://103.136.136.77:1935/abihd/abihd?psk=123456
 
 #EXTINF:-1 tvg-name="TV" tvg-logo="https://livetv.ashokadigital.net/upload/logo/1787366560_1781012797_RubyDigitalTv.png" group-title="Local TV",TV
 https://stream.ashokadigital.net/RubyDigitalTv/RubyDigitalTv/index.m3u8
-
-#EXTINF:-1 tvg-name="AMMAN Tv" tvg-logo="https://livetv.ashokadigital.net/upload/logo/1754665306_amman tv png logo.png" group-title="Local TV",AMMAN Tv
-https://app.ashokadigital.net/app/78b1bc36/index.m3u8
-
-#EXTINF:-1 tvg-name="CSK TV" tvg-logo="https://livetv.ashokadigital.net/upload/logo/1733983239_csk tv png logo kanishq.png" group-title="Local TV",CSK TV
-rtmp://csktv.stream.ashokadigital.net:1935/csktv/csktv
-
-#EXTINF:-1 tvg-name="jaya subu tv" tvg-logo="https://livetv.ashokadigital.net/upload/logo/1786290541_WhatsApp Image 2026-08-09 at 8.35.04 PM.jpeg" group-title="Local TV",jaya subu tv
-https://srv-i.maduraiiptv.in/live/JEYASUBBUTV/index.m3u8
 
 #EXTINF:-1 tvg-name="PUNITHAN TV" tvg-logo="https://livetv.ashokadigital.net/upload/logo/1790755530_WhatsApp Image 2026-09-26 at 1.30.06 PM.jpeg" group-title="Local TV",PUNITHAN TV
 https://live-stream.in/punithantv/punithantv/index.m3u8
