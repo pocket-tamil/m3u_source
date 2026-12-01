@@ -369,6 +369,12 @@ http://198.144.149.206:8080/DINESH/PT/index.m3u8?token=YAAL
 #EXTINF:-1 tvg-name="சாரா டிவி" tvg-logo="http://phoenixcreations.online/ott/jayamott/uploads/1785900010_WhatsApp Image 2026-08-04 at 9.34.30 PM.jpeg" group-title="Local TV",சாரா டிவி
 http://sarah.7starcloud.com:1935/live/sarahtv/live.m3u8
 
+#EXTINF:-1 tvg-name="Bharathi Tv" tvg-logo="" group-title="Local TV",Bharathi Tv
+https://rtmphub.in/hls/bharathichannel/live/6NJr4zhjW3Dctj7aoEbvQ85CfhVokwPR/index.m3u8
+
+#EXTINF:-1 tvg-name="ilantv" tvg-logo="" group-title="Local TV",ilantv
+https://rtmphub.in/hls/ilantv/live/YesMTyuJdQmyMeWf4ktWAQ3ELJSBSDTR/index.m3u8
+
 #EXTINF:-1 tvg-name="INFO TV" tvg-logo="https://livetv.ashokadigital.net/upload/logo/1757781783_0 . ASHOKA DIGITAL LOGO.png" group-title="Local TV",INFO TV
 https://stream.ashokadigital.net/ashokaslm/live/index.m3u8
 
