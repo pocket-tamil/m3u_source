@@ -576,9 +576,6 @@ https://notvstream.in/orangetv/orangetv/index.m3u8
 #EXTINF:-1 tvg-name="BOSE TV" tvg-logo="https://livetv.ashokadigital.net/upload/logo/1794547561_..jpeg" group-title="Local TV",BOSE TV
 http://stream.dureshtech.com:80/vtv/vtv/index.m3u8
 
-#EXTINF:-1 tvg-name="V  MUSIC" tvg-logo="https://livetv.ashokadigital.net/upload/logo/1789646188_Comp 1_00709.png" group-title="Local TV",V  MUSIC
-http://vmusictv.stream.nellaiiptv.com:80/live/vmusictv/index.m3u8
-
 #EXTINF:-1 tvg-name="smaxtv" tvg-logo="https://livetv.ashokadigital.net/upload/logo/1789969924_PNG.png" group-title="Local TV",smaxtv
 https:/index.m3u8
 
@@ -604,7 +601,7 @@ https://app.ashokadigital.net/app/63351686/index.m3u8
 rtmp://103.226.186.82:1935/Saraltv/Saraltv
 
 #EXTINF:-1 tvg-name="MARUTHI TV HD" tvg-logo="https://livetv.ashokadigital.net/upload/logo/1768917435_MARUTHI TV.png" group-title="Local TV",MARUTHI TV HD
-https://live4.onecloudlive.in/maruthitv/maruthitvhd/index.m3u8
+https://maruthitv.stream.onecloudlive.in/maruthitv/maruthitvhd/index.m3u8
 
 #EXTINF:-1 tvg-name="boobsh tv" tvg-logo="https://livetv.ashokadigital.net/upload/logo/1743337212_1000035047-removebg-preview.png" group-title="Local TV",boobsh tv
 https://live.applelive.in/boobsh/boobsh/index.m3u8
@@ -1088,7 +1085,4 @@ https://live-stream.in/punithantv/punithantv/index.m3u8
 
 #EXTINF:-1 tvg-name="dharshan hd" tvg-logo="https://livetv.ashokadigital.net/upload/logo/1791256883_WhatsApp Image 2026-10-06 at 8.42.31 AM.jpeg" group-title="Local TV",dharshan hd
 http://cloudstream4k.com:1935/dharshanhd/live/playlist.m3u8
-
-#EXTINF:-1 tvg-name="V BHAKTHI" tvg-logo="https://livetv.ashokadigital.net/upload/logo/1789645396_file_00709.png" group-title="Local TV",V BHAKTHI
-http://vbhakthi.stream.nellaiiptv.com:80/live/vbhakthi/index.m3u8
 
