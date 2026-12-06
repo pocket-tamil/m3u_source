@@ -375,6 +375,12 @@ https://rtmphub.in/hls/bharathichannel/live/6NJr4zhjW3Dctj7aoEbvQ85CfhVokwPR/ind
 #EXTINF:-1 tvg-name="ilantv" tvg-logo="" group-title="Local TV",ilantv
 https://rtmphub.in/hls/ilantv/live/YesMTyuJdQmyMeWf4ktWAQ3ELJSBSDTR/index.m3u8
 
+#EXTINF:-1 tvg-name="primetv" tvg-logo="http://phoenixcreations.online/ott/jayamott/uploads/1796567901_WhatsApp Image 2026-12-06 at 8.07.35 PM.jpeg" group-title="Local TV",primetv
+https://live.applelive.in/primetv/primetv/index.m3u8
+
+#EXTINF:-1 tvg-name="vtvhd" tvg-logo="http://phoenixcreations.online/ott/jayamott/uploads/1796568074_V TV copy.png" group-title="Local TV",vtvhd
+https://vtvhd.stream.onecloudlive.in/vtvhd/rtv/index.m3u8
+
 #EXTINF:-1 tvg-name="INFO TV" tvg-logo="https://livetv.ashokadigital.net/upload/logo/1757781783_0 . ASHOKA DIGITAL LOGO.png" group-title="Local TV",INFO TV
 https://stream.ashokadigital.net/ashokaslm/live/index.m3u8
 
