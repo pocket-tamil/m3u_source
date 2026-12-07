@@ -24,7 +24,7 @@ jobs:
 
       - name: Download latest playlist
         run: |
-            curl -A "OTT Navigator" -L "https://lemajekaat.streamxlive.workers.dev/" -o strx.m3u
+            curl -L "https://icy-wood-2219.knvh02v9pi6dct.workers.dev" -o strx.m3u
             
       - name: Commit and push if changed
         run: |
