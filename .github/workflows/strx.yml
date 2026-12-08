@@ -24,14 +24,14 @@ jobs:
 
       - name: Download latest playlist
         run: |
-            curl -L "https://icy-wood-2219.knvh02v9pi6dct.workers.dev" -o strx.m3u
+            curl -L "https://premiumplugxapi.page.gd/diwaliapi/shoebpl.php" -o strx.json
             
       - name: Commit and push if changed
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
       
-          git add strx.m3u
+          git add strx.json
       
           if git diff --cached --quiet; then
             echo "No changes detected."
