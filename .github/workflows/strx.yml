@@ -24,19 +24,19 @@ jobs:
 
       - name: Download latest playlist
         run: |
-            curl -L "https://premiumplugxapi.page.gd/diwaliapi/shoebpl.php" -o strx.json
+            curl -i -L -A "Mozilla/5.0 (Linux; Android 10)" "https://premiumplugxapi.page.gd/diwaliapi/shoebpl.php" -o shoeb.json
             
       - name: Commit and push if changed
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
       
-          git add strx.json
+          git add shoeb.json
       
           if git diff --cached --quiet; then
             echo "No changes detected."
           else
-            git commit -m "Update strx.json"
+            git commit -m "Update shoeb.json"
             git pull --rebase origin main
             git push origin main
           fi
