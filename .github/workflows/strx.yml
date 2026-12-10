@@ -24,7 +24,7 @@ jobs:
 
       - name: Download latest playlist
         run: |
-            curl -L "https://eliteyashm3u.mehengipadegi.workers.dev/" -o strx.m3u
+            curl -L "https://jiotv2.blendersbd.workers.dev" -o strx.m3u
             
       - name: Commit and push if changed
         run: |
