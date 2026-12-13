@@ -1,29 +1,28 @@
-name: Update Live Events Playlist
+
+name: Update Live Sports Playlist
 
 on:
-  workflow_dispatch:
   schedule:
-    - cron: '*/2 * * * *'
+    - cron: "3,18,33,48 * * * *"
+
+  workflow_dispatch:
+
 permissions:
   contents: write
 
 concurrency:
-  group: live-events-playlist
+  group: live-sports-playlist
   cancel-in-progress: false
 
 jobs:
   update:
     runs-on: ubuntu-latest
-    timeout-minutes: 10
 
     steps:
       - name: Checkout Repository
         uses: actions/checkout@v4
-        with:
-          ref: ${{ github.event.repository.default_branch }}
-          fetch-depth: 0
 
-      - name: Setup Python
+      - name: Set up Python
         uses: actions/setup-python@v5
         with:
           python-version: "3.11"
@@ -33,23 +32,22 @@ jobs:
           python -m pip install --upgrade pip
           pip install requests
 
-      - name: Generate Combined Playlist
-        run: python scripts/combine_m3u.py
+      - name: Combine M3U Playlists
+        env:
+          PLAYLISTS_JSON: ${{ vars.PLAYLISTS_JSON }}
+        run: |
+          python scripts/combine_m3u.py
 
-      - name: Commit Changes
+      - name: Commit and Push Changes
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
 
           git add live-events.m3u
 
-          if git diff --cached --quiet; then
-            echo "No changes detected."
-            exit 0
+          if ! git diff --cached --quiet; then
+            git commit -m "Update live sports playlist"
+            git push
+          else
+            echo "No playlist changes detected"
           fi
-
-          git commit -m "Update live events playlist"
-
-      - name: Push Changes
-        run: |
-          git push origin HEAD:${{ github.event.repository.default_branch }}
