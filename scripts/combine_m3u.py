@@ -6,7 +6,7 @@ import requests
 
 OUTPUT = "live-events.m3u"
 
-PLAYLISTS = json.loads(os.environ["PLAYLISTS"])
+PLAYLISTS = json.loads(os.environ["PLAYLISTS_JSON"])
 
 HEADERS = {
     "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/120.0.0.0 Safari/537.36",
