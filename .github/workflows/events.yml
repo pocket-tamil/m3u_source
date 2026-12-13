@@ -3,8 +3,7 @@ name: Update Live Events Playlist
 on:
   workflow_dispatch:
   schedule:
-    - cron: "*/15 * * * *"
-
+    - cron: '*/2 * * * *'
 permissions:
   contents: write
 
