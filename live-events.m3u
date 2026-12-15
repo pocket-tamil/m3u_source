@@ -1,117 +1,20 @@
 #EXTM3U
 
-#EXTINF:-1 tvg-id="live_2120300_ENG" tvg-name="Kerala Blasters FC vs Punjab FC [ENG]" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030524/1796238121975912_ISL26_KeralaBlastersFC_vs_PunjabFC_landscape_thumb.jpg" group-title="SonyLiv",Kerala Blasters FC vs Punjab FC [ENG]
-https://sonydaime.akamaized.net/hls/live/2120300/footlive1412/ENG/master.m3u8?hdnea=exp=1797315233~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=b4587713dab9e678bfd392283d66ca9ec5169989a57e7ed697086ab7d23a11e8
+#EXTINF:-1 tvg-id="4251268" tvg-name="Sydney Sixers Vs Brisbane Heat" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4251268_53175_HEA_SIX_fc-app.jpg" group-title="Fancode",Sydney Sixers Vs Brisbane Heat
+https://in-mc-vod.fancode.com/mumbai/4251268_english_hls_f5bffbe6125429_7ta-di_h264/1080p.m3u8
 
-#EXTINF:-1 tvg-id="4251078" tvg-name="Dubai Capitals Vs Abu Dhabi Knight Riders" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4251078_53162_ADKR_DC_FC-APP.jpg" group-title="Fancode",Dubai Capitals Vs Abu Dhabi Knight Riders
-https://in-mc-vod.fancode.com/mumbai/4251078_english_hls_4d3b0d7dee31746_1ta-di_h264/1080p.m3u8
+#EXTINF:-1 tvg-id="4251645" tvg-name="Bhagwanpur Heroes Vs Har Ki Pauri Knight" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4251645_53191_BHW_HKP_FC-App.png" group-title="Fancode",Bhagwanpur Heroes Vs Har Ki Pauri Knight
+https://in-mc-vod.fancode.com/mumbai/4251645_english_hls_860c22d91d99692_1ta-di_h264/1080p.m3u8
 
-#EXTINF:-1 tvg-id="4251427" tvg-name="Spain Women Vs Germany Women" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4251427_53183_SPA-W_GER-W_FC-App.jpg" group-title="Fancode",Spain Women Vs Germany Women
-https://in-mc-vod.fancode.com/mumbai/4251427_english_hls_9791f02efc19095_2ta-di_h264/1080p.m3u8
+#EXTINF:-1 tvg-id="4251666" tvg-name="Bhutan Vs Bahrain" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4251666_53193_BHU_BRN_fc-app.png" group-title="Fancode",Bhutan Vs Bahrain
+https://in-mc-vod.fancode.com/mumbai/4251666_english_hls_fb71714aae95854_1ta-di_h264/1080p.m3u8
 
-#EXTINF:-1 tvg-id="B0HQCN32F8" tvg-name="International League T20 2026 - 30th Match - Abu Dhabi Knight Riders vs Dubai Capitals" tvg-logo="https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.d95a6a47-c1b7-4134-bce0-eaa73f74824a/2/BOXART-16X9/en-US._UR1920,1080_.jpeg" group-title="Willow",International League T20 2026 - 30th Match - Abu Dhabi Knight Riders vs Dubai Capitals
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=b2d98b78521fa2008e1eb0422a441346:6b216e3bf0481768548f07e2001597e4
-https://dash-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/5wwmuntwpm/out/v1/77786834afad483ba874096a25189d6c/cenc.mpd
+#EXTINF:-1 tvg-id="4251581" tvg-name="Bihar Yoddhas Vs Mumbai Xtreme" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/Super-T10_web.png" group-title="Fancode",Bihar Yoddhas Vs Mumbai Xtreme
+https://in-mc-vod.fancode.com/mumbai/4251581_english_hls_e9951feb6773871_1ta-di_h264/1080p.m3u8
 
-#EXTINF:-1 tvg-id="B0HT8MH7T3" tvg-name="Abu Dhabi Knight Riders vs. Dubai Capitals" tvg-logo="https://images-na.ssl-images-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/S/le-target-images-prod/amzn1.dv.gti.44b09ac3-9ee7-4a27-a7a8-ff5e800ef313/3/BOXART-16X9/en-US._UR1920,1080_CLs%7C1920,1080%7C/G/bundle/BottomRightCardGradient16x9.png,/G/01/digital/video/merch/subs/benefit-id/a-f/freewithads/logos/channels-logo-white.png%7C0,0,1920,1080+0,0,1920,1080+1578,847,263,156_kv053498f62d21803ffcbf28da234cfe9f_SX624_FMjpg_.jpeg" group-title="Prime Video",Abu Dhabi Knight Riders vs. Dubai Capitals
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=290e09c837da78d5cd961978d390515c:b748836c71e6a4ca68ef5b5652db6247
-https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/0bftapixow/out/v1/a435ed7a00f947deb4369b46d8f2fb70/cenc.mpd
-
-#EXTINF:-1 tvg-id="B0HQCN32F8" tvg-name="International League T20 2026 - 30th Match - Abu Dhabi Knight Riders vs Dubai Capitals" tvg-logo="https://images-na.ssl-images-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/S/le-target-images-prod/amzn1.dv.gti.d95a6a47-c1b7-4134-bce0-eaa73f74824a/2/BOXART-16X9/en-US._UR1920,1080_CLs%7C1920,1080%7C/G/bundle/BottomRightCardGradient16x9.png,/G/01/digital/video/merch/subs/benefit-id/s-z/willowtv/logos/channels-logo-white-stacked.png%7C0,0,1920,1080+0,0,1920,1080+1724,885,117,117_kvebed36e78eaa0330f200bb6045a52aca_SX624_FMjpg_.jpeg" group-title="Prime Video",International League T20 2026 - 30th Match - Abu Dhabi Knight Riders vs Dubai Capitals
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=b2d98b78521fa2008e1eb0422a441346:6b216e3bf0481768548f07e2001597e4
-https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/5wwmuntwpm/out/v1/77786834afad483ba874096a25189d6c/cenc.mpd
+#EXTINF:-1 tvg-id="4251646" tvg-name="Roorkee Striker Vs Ganga Warriors" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4251646_53191_ROS_GAW_FC-App.png" group-title="Fancode",Roorkee Striker Vs Ganga Warriors
+https://in-mc-vod.fancode.com/mumbai/4251646_english_hls_fb4a24488d28330_1ta-di_h264/1080p.m3u8
 
 #EXTINF:-1 tvg-id="zee5_0-1-6z51111277" tvg-name="MIE Vs SW" tvg-logo="https://akamaividz.zee5.com/resources/0-1-6z51111277/list/270x152/1920x1080list8a494c2a6d704f9e8c9538c20de270f50190eac015264411b5d6e8aa52f237af.jpg" group-title="ZEE5", MIE Vs SW (HI LIVE)
 https://falconstream.zee5.com/cmaf/live/2109037/ILT20S5-M01-061226_HIN/master.m3u8?hdnts=st=1796552292~exp=1796554092~acl=/cmaf/live/2109037/ILT20S5-M01-061226_HIN/master.m3u8*~id=0-1-6z51111277_Z5X_a449dbfe0d9648f28b3f50da0810d136~hmac=a22c440084cb9c7ca975d5996d228eb3f7ae73b9562c28066b2b7d5bca571013&req_id=99508eab-5e68-4406-a917-51a1d8d97fb9
-
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/ILT20%20Vs%20ILT20.jpg" group-title="Cricfy", ILT20 Vs ILT20 - WILLOW SPORTS FHD
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=9306915bab41f18535fe2f98863609e8:848c28eb429de04795f59657b3cbe89e
-https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rhko4p0yqv/out/v1/dc84292187214ddc926d71c646a7c265/cenc.mpd
-
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/ILT20%20Vs%20ILT20.jpg" group-title="Cricfy", ILT20 Vs ILT20 - TNT2UK SPORTS FHD
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=f3df7843080ae743bf865dc5fdf64c68:567c863bc12eb74788ea74888c042e1b
-https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/puehlftk5j/out/v1/f7f0da1ee112481ca0024e6d4dd97f4a/cenc.mpd
-
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/ILT20%20Vs%20ILT20.jpg" group-title="Cricfy", ILT20 Vs ILT20 - FANCODE2 FHD
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:158.0) Gecko/20100101 Firefox/158.0
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=0e47c9f3fc42508890477a3c08bdbefa:f2886951de89b084ef21e4281ec20ab6
-https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ns4tpxmwt9/out/v1/1084d5c9a97a4c5b9f9554c88f486646/cenc.mpd
-
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/ILT20%20Vs%20ILT20.jpg" group-title="Cricfy", ILT20 Vs ILT20 - FANCODE1 FHD
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=59410808ba6e9198106152d447b84b3b:06cdafdbc983147a5e19f6f3fac21e47
-https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/mkhyo2kxny/out/v1/aefca6420f944a9482e117f315de535f/cenc.mpd
-
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/ILT20%20Vs%20ILT20.jpg" group-title="Cricfy", ILT20 Vs ILT20 - UNITE8 HIN HD
-http://103.205.132.29:8081/Unite8-sports-1/index.m3u8
-
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Smouha%20Vs%20Zamalek%20SC.jpg" group-title="Cricfy", Smouha Vs Zamalek SC - SERVER TV+ HD
-#EXTVLCOPT:http-referrer=https://nadia01eo.tn76degree12ec3out.cfd
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; motorola edge 50 fusion Build/V2UUI35.39-21-7-5-1) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.7922.199 Mobile Safari/537.36
-http://193.47.62.41/hls/NGGGQQ.m3u8
-
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/ZED%20FC%20Vs%20Suez%20Petrojet%20FC.jpg" group-title="Cricfy", ZED FC Vs Suez Petrojet FC - SERVER TV+ HD
-#EXTVLCOPT:http-referrer=https://nadia01eo.tn76degree12ec3out.cfd
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; motorola edge 50 fusion Build/V2UUI35.39-21-7-5-1) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.7922.199 Mobile Safari/537.36
-http://193.47.62.41/hls/NGGGQ.m3u8
-
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Montenegro%20Vs%20Romania.jpg" group-title="Cricfy", Montenegro Vs Romania - SERVER TV+ HD
-#EXTVLCOPT:http-referrer=https://nadia01eo.tn76degree12ec3out.cfd
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; motorola edge 50 fusion Build/V2UUI35.39-21-7-5-1) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.7922.199 Mobile Safari/537.36
-http://193.47.62.41/hls/NGGG.m3u8
-
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/WWE%20RAW%20Perth%20Vs%20WWE%20RAW%20Perth.jpg" group-title="Cricfy", WWE RAW Perth Vs WWE RAW Perth - TV SPORTS
-#EXTVLCOPT:http-referrer=https://gooz.aapmains.net
-https://chatgpt.hereisman.net/playlist/62619/load-playlist-multi?&.m3u8
-
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/WWE%20RAW%20Perth%20Vs%20WWE%20RAW%20Perth.jpg" group-title="Cricfy", WWE RAW Perth Vs WWE RAW Perth - HD QUALITY
-https://admin2.formaturamaxi.com.br/wwe.m3u8
-
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Sacred%20Heart%20Pioneers%20Vs%20Queens%20Royals.jpg" group-title="Cricfy", Sacred Heart Pioneers Vs Queens Royals - SERVER TV+ HD
-#EXTVLCOPT:http-referrer=https://gooz.aapmains.net
-https://chatgpt.hereisman.net/playlist/62620/load-playlist-multi?&.m3u8
-
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Gaziantep%20FK%20Vs%20Be%C5%9Fikta%C5%9F%20JK.jpg" group-title="Cricfy", Gaziantep FK Vs Beşiktaş JK - beIN SPORTS US FHD
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=27759a440e8ad821b800b3de00cd5851:1b8743adee559f27845f55e8b4d639fe
-https://otte.live.fly.ww.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/katdnhkzqv/out/v1/2469724fa7754a4da6861d8ba80de958/cenc.mpd?
-
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Gaziantep%20FK%20Vs%20Be%C5%9Fikta%C5%9F%20JK.jpg" group-title="Cricfy", Gaziantep FK Vs Beşiktaş JK - beIN ESPNAOL FHD
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=74cbe15488783fab07ff8c702fabafcd:bb607803a49c2d6104f845e7886c971c
-https://otte.live.fly.ww.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/e3ozww2yny/out/v1/3a16d07c2cc0444bb8ea10d0483d1ced/cenc.mpd?
-
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Atalanta%20Vs%20Genoa.jpg" group-title="Cricfy", Atalanta Vs Genoa - BEIN3 SPORTS FHD
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=7995c724a13748ed970840a8ab5bb9b3:67bdaf1e2175b9ff682fcdf0e2354b1e
-https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/q4u5nwaogz/out/v1/18de6d3e65934f3a8de4358e69eab86c/cenc.mpd
-
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Atalanta%20Vs%20Genoa.jpg" group-title="Cricfy", Atalanta Vs Genoa - SPORT1 CZ FHD
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=11223344556677889900112233445566:4b80724d0ef86bcb2c21f7999d67739d
-https://dash2.antik.sk/stream/nvidia_sport_1/playlist_cenc.mpd
-
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Atalanta%20Vs%20Genoa.jpg" group-title="Cricfy", Atalanta Vs Genoa - CBS SPORTS FHD
-#EXTVLCOPT:http-referrer=https://amazon.com
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/150.0.0.0 Safari/537.36 Edg/150.0.0.0
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=d9623774ac5c8c351aafe97c5fe70267:5164e6d05164a2d65fa8fcc962aa4861
-https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/5qz8wmdome/out/v1/b9323e853dce427eac214b77bd48a204/cenc.mpd
 
