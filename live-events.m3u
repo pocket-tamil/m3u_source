@@ -1,20 +1,177 @@
 #EXTM3U
 
-#EXTINF:-1 tvg-id="4251268" tvg-name="Sydney Sixers Vs Brisbane Heat" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4251268_53175_HEA_SIX_fc-app.jpg" group-title="Fancode",Sydney Sixers Vs Brisbane Heat
-https://in-mc-vod.fancode.com/mumbai/4251268_english_hls_f5bffbe6125429_7ta-di_h264/1080p.m3u8
+#EXTINF:-1 tvg-id="1090559490_ENG" tvg-name="Bangladesh vs UAE - 16 Dec 2026 [ENG]" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000031034/1797141624427820_AWCU19_15Dec_Bangladesh_vs_UAE_live_landscape_thumb.jpg" group-title="SonyLiv",Bangladesh vs UAE - 16 Dec 2026 [ENG]
+https://sonyeventsglobal.akamaized.net/hls/live/2022321/DAI17-ACC/master.m3u8?hdnea=exp=1797448430~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=a0fa7220fb5a6e86a4095d8b833d38eb7c4ea27773c41daa5e4cb5be714a9a84
 
-#EXTINF:-1 tvg-id="4251645" tvg-name="Bhagwanpur Heroes Vs Har Ki Pauri Knight" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4251645_53191_BHW_HKP_FC-App.png" group-title="Fancode",Bhagwanpur Heroes Vs Har Ki Pauri Knight
-https://in-mc-vod.fancode.com/mumbai/4251645_english_hls_860c22d91d99692_1ta-di_h264/1080p.m3u8
+#EXTINF:-1 tvg-id="4251667" tvg-name="Bahrain Vs Maldives" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4251667_53193_BRN_MDV_fc-app.png" group-title="Fancode",Bahrain Vs Maldives
+https://in-mc-vod.fancode.com/mumbai/4251667_english_hls_187470027c66900_1ta-di_h264/1080p.m3u8
 
-#EXTINF:-1 tvg-id="4251666" tvg-name="Bhutan Vs Bahrain" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4251666_53193_BHU_BRN_fc-app.png" group-title="Fancode",Bhutan Vs Bahrain
-https://in-mc-vod.fancode.com/mumbai/4251666_english_hls_fb71714aae95854_1ta-di_h264/1080p.m3u8
+#EXTINF:-1 tvg-id="4251583" tvg-name="Up Challengers Vs Bengaluru Thunders" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/Super-T10_web.png" group-title="Fancode",Up Challengers Vs Bengaluru Thunders
+https://in-mc-vod.fancode.com/mumbai/4251583_english_hls_70cac7f71087013_1ta-di_h264/1080p.m3u8
 
-#EXTINF:-1 tvg-id="4251581" tvg-name="Bihar Yoddhas Vs Mumbai Xtreme" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/Super-T10_web.png" group-title="Fancode",Bihar Yoddhas Vs Mumbai Xtreme
-https://in-mc-vod.fancode.com/mumbai/4251581_english_hls_e9951feb6773871_1ta-di_h264/1080p.m3u8
+#EXTINF:-1 tvg-id="4251316" tvg-name="Auction" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/Kakinada-Premier-League-Auction-2026-Web.png" group-title="Fancode",Auction
+https://in-mc-vod.fancode.com/mumbai/4251316_english_hls_ee31f6403f53976_1ta-di_h264/1080p.m3u8
 
-#EXTINF:-1 tvg-id="4251646" tvg-name="Roorkee Striker Vs Ganga Warriors" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4251646_53191_ROS_GAW_FC-App.png" group-title="Fancode",Roorkee Striker Vs Ganga Warriors
-https://in-mc-vod.fancode.com/mumbai/4251646_english_hls_fb4a24488d28330_1ta-di_h264/1080p.m3u8
+#EXTINF:-1 tvg-id="B0HT38VYLD" tvg-name="ACC Women's U19 Asia Cup 2026 - 11th Match - Bangladesh Women U19 vs United Arab Emirates Women U19" tvg-logo="https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.8d13c2eb-7092-4007-8e82-272f1f446886/1/BOXART-16X9/en-US._UR1920,1080_.jpeg" group-title="Willow",ACC Women's U19 Asia Cup 2026 - 11th Match - Bangladesh Women U19 vs United Arab Emirates Women U19
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=8abd70d32b5b0f54b080b1afcea3922a:1f67523632c510e8f891c6c60cf242e2
+https://ss-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/17n63jrqxo/out/v1/cef62c14669a4150b6af27236401029f/cenc.mpd
+
+#EXTINF:-1 tvg-id="B0HT8CPHTK" tvg-name="IPL 2027 Player Auction - IPL 2027 Auction" tvg-logo="https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.3b37e3d9-4d8c-4ba5-a01e-171518907b8e/3/BOXART-16X9/en-US._UR1920,1080_.jpeg" group-title="Willow",IPL 2027 Player Auction - IPL 2027 Auction
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=cd502992984f0196acf899b6979489c9:ea0e1fe8b328277c5db17d6008b697a7
+https://a96aivottlinear-a.akamaihd.net/OTTB/iad-nitro/live/clients/dash/enc/zuakwsymhm/out/v1/199c1439e02245b8a27c80d8b94814a7/cenc.mpd
+
+#EXTINF:-1 tvg-id="B0HT8CPHTK" tvg-name="IPL 2027 Player Auction - IPL 2027 Auction" tvg-logo="https://images-na.ssl-images-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/S/le-target-images-prod/amzn1.dv.gti.3b37e3d9-4d8c-4ba5-a01e-171518907b8e/3/BOXART-16X9/en-US._UR1920,1080_CLs%7C1920,1080%7C/G/bundle/BottomRightCardGradient16x9.png,/G/01/digital/video/merch/subs/benefit-id/s-z/willowtv/logos/channels-logo-white-stacked.png%7C0,0,1920,1080+0,0,1920,1080+1724,885,117,117_kvebed36e78eaa0330f200bb6045a52aca_SX624_FMjpg_.jpeg" group-title="Prime Video",IPL 2027 Player Auction - IPL 2027 Auction
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=cd502992984f0196acf899b6979489c9:ea0e1fe8b328277c5db17d6008b697a7
+https://dash-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/zuakwsymhm/out/v1/199c1439e02245b8a27c80d8b94814a7/cenc.mpd
+
+#EXTINF:-1 tvg-id="B0HLYWMVMJ" tvg-name="WPT Bay 101 Shooting Star Championship Final Table" tvg-logo="https://images-na.ssl-images-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/S/le-target-images-prod/amzn1.dv.gti.336e2e9c-842b-499d-9ed4-379e9b7480c6/5/BOXART-16X9/en-US._UR1920,1080_CLs%7C1920,1080%7C/G/bundle/BottomRightCardGradient16x9.png,/G/01/digital/video/merch/subs/benefit-id/a-f/freewithads/logos/channels-logo-white.png%7C0,0,1920,1080+0,0,1920,1080+1578,847,263,156_kv053498f62d21803ffcbf28da234cfe9f_SX624_FMjpg_.jpeg" group-title="Prime Video",WPT Bay 101 Shooting Star Championship Final Table
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=72c30ce1b2f3afcb4bda73d25866c54f:d67e3b3dbe99e6693a56295e54d313e0
+https://live-emt-pv-ta-enf.amazon.fastly-edge.com/$T$2D3RhEOhAQWhBFgkOWE2NWFkMDQtYzk4NS00OTZhLWE4NzQtYTkwMzY2M2FiNzFlWIimAWpwcmltZXZpZGVvBBprNY2DBhprIccDA2ZmYXN0bHkCeChmaWQ6MDFhMjdiZjEtNjY5Yy03NGEwLTkyMTAtYmYzYTQ4MmJkNTM2GQE4oQWhAngzL3psaHl2c3UxeGsvb3V0L3YxLzE5Yzg2MGJkMmQ0MjQ5OGQ4ODY5ZjBkMTQwNTlhMTI1WCDxeZO6aRydoFAcVP8IE9H9e3-gWaxhpIFg-3mxA_y0WA/PDX/ed2a58325e9f4caea32716de944a113a/v1/dash/791992545818/imdb_amagi_amzn1_dv_live_csid_6336badc-8cb2-43b0-8106-8e7dfe05ae41_us-west-2_pdx_dash_h264/startover/clients/dash/manipulated-manifest-pdx-prod/enc/zlhyvsu1xk/out/v1/19c860bd2d42498d8869f0d14059a125/8d260e58-a945-4516-b34e-2e3c3e314b99-cenc.mpd?aws.sessionId=e669a776-b1f5-494c-8d98-4803f2865647
+
+#EXTINF:-1 tvg-id="B0HVFVRZWV" tvg-name="Bangladesh U19 vs. United Arab Emirates U19" tvg-logo="https://images-na.ssl-images-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/S/le-target-images-prod/amzn1.dv.gti.c3ad3c40-dcbe-4790-80ca-8c9a42b15cff/7/BOXART-16X9/en-US._UR1920,1080_CLs%7C1920,1080%7C/G/bundle/BottomRightCardGradient16x9.png,/G/01/digital/video/merch/subs/benefit-id/a-f/freewithads/logos/channels-logo-white.png%7C0,0,1920,1080+0,0,1920,1080+1578,847,263,156_kv053498f62d21803ffcbf28da234cfe9f_SX624_FMjpg_.jpeg" group-title="Prime Video",Bangladesh U19 vs. United Arab Emirates U19
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=290e09c837da78d5cd961978d390515c:b748836c71e6a4ca68ef5b5652db6247
+https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/0bftapixow/out/v1/a435ed7a00f947deb4369b46d8f2fb70/cenc.mpd
+
+#EXTINF:-1 tvg-id="B0HT38VYLD" tvg-name="ACC Women's U19 Asia Cup 2026 - 11th Match - Bangladesh Women U19 vs United Arab Emirates Women U19" tvg-logo="https://images-na.ssl-images-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/S/le-target-images-prod/amzn1.dv.gti.8d13c2eb-7092-4007-8e82-272f1f446886/1/BOXART-16X9/en-US._UR1920,1080_CLs%7C1920,1080%7C/G/bundle/BottomRightCardGradient16x9.png,/G/01/digital/video/merch/subs/benefit-id/s-z/willowtv/logos/channels-logo-white-stacked.png%7C0,0,1920,1080+0,0,1920,1080+1724,885,117,117_kvebed36e78eaa0330f200bb6045a52aca_SX624_FMjpg_.jpeg" group-title="Prime Video",ACC Women's U19 Asia Cup 2026 - 11th Match - Bangladesh Women U19 vs United Arab Emirates Women U19
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=8abd70d32b5b0f54b080b1afcea3922a:1f67523632c510e8f891c6c60cf242e2
+https://dash-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/17n63jrqxo/out/v1/cef62c14669a4150b6af27236401029f/cenc.mpd
 
 #EXTINF:-1 tvg-id="zee5_0-1-6z51111277" tvg-name="MIE Vs SW" tvg-logo="https://akamaividz.zee5.com/resources/0-1-6z51111277/list/270x152/1920x1080list8a494c2a6d704f9e8c9538c20de270f50190eac015264411b5d6e8aa52f237af.jpg" group-title="ZEE5", MIE Vs SW (HI LIVE)
 https://falconstream.zee5.com/cmaf/live/2109037/ILT20S5-M01-061226_HIN/master.m3u8?hdnts=st=1796552292~exp=1796554092~acl=/cmaf/live/2109037/ILT20S5-M01-061226_HIN/master.m3u8*~id=0-1-6z51111277_Z5X_a449dbfe0d9648f28b3f50da0810d136~hmac=a22c440084cb9c7ca975d5996d228eb3f7ae73b9562c28066b2b7d5bca571013&req_id=99508eab-5e68-4406-a917-51a1d8d97fb9
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/IPL%20Auction%202027%20vs%20IPL%20Auction%202027.jpg" group-title="Cricfy", IPL Auction 2027 vs IPL Auction 2027 - WILLOW FHD
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=cd502992984f0196acf899b6979489c9:ea0e1fe8b328277c5db17d6008b697a7
+https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/zuakwsymhm/out/v1/199c1439e02245b8a27c80d8b94814a7/cenc.mpd
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/IPL%20Auction%202027%20vs%20IPL%20Auction%202027.jpg" group-title="Cricfy", IPL Auction 2027 vs IPL Auction 2027 - WILLOW ALT
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=cd502992984f0196acf899b6979489c9:ea0e1fe8b328277c5db17d6008b697a7
+https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/zuakwsymhm/out/v1/199c1439e02245b8a27c80d8b94814a7/cenc.mpd
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/IPL%20Auction%202027%20vs%20IPL%20Auction%202027.jpg" group-title="Cricfy", IPL Auction 2027 vs IPL Auction 2027 - HOTSTAR HIN (IND)
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=b9f1cb8a1361457bbd8097f8c2590000:1960274b7ba344cb899eba2e80916774
+https://livetv.hotstar.com/mp1/gec-india-1540068295/5a4eb3ac6e424eef8a30962d2232f80f/index.mpd
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/IPL%20Auction%202027%20vs%20IPL%20Auction%202027.jpg" group-title="Cricfy", IPL Auction 2027 vs IPL Auction 2027 - HOTSTAR ENG (IND)
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=e85897bf6e594d698b7c82646c8e0000:d2dda31234ae40538843e871cd4dcc2a
+https://livetv.hotstar.com/mp1/gec-india-1540068247/9a6e7c30f9194cc1a6a6250cedb115fb/index.mpd
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/IPL%20Auction%202027%20vs%20IPL%20Auction%202027.jpg" group-title="Cricfy", IPL Auction 2027 vs IPL Auction 2027 - HOTSTAR TAM (IND)
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=01cc63d414394296bb3e6cfaffee0000:c1fba587fc8b4218ade5ace1e62e5aaf
+https://livetv.hotstar.com/mp2/gec-india-1540068334/3468fd902b12418598cabe63585e7efe/index.mpd
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/IPL%20Auction%202027%20vs%20IPL%20Auction%202027.jpg" group-title="Cricfy", IPL Auction 2027 vs IPL Auction 2027 - HOTSTAR TEL (IND)
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=4634b32328f242e3be51c3e06cde0000:42e90ab215bf4a438b55851b5e0f50dc
+https://livetv.hotstar.com/mp2/gec-india-1540068280/e8c0ed405e544793a1f827c477839581/index.mpd
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/IPL%20Auction%202027%20vs%20IPL%20Auction%202027.jpg" group-title="Cricfy", IPL Auction 2027 vs IPL Auction 2027 - HOTSTAR KAN (IND)
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=eb2f9710abf44bb1bcf51400ccc00000:5f29f372823346e78934431f2a924065
+https://livetv.hotstar.com/mp1/gec-india-1540068322/6409ab04235d4a0886656913f360c0a7/index.mpd
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/IPL%20Auction%202027%20vs%20IPL%20Auction%202027.jpg" group-title="Cricfy", IPL Auction 2027 vs IPL Auction 2027 - STAR ENGLISH HD
+https://spchown.bondsplive.site/852142/logosp.webp
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/IPL%20Auction%202027%20vs%20IPL%20Auction%202027.jpg" group-title="Cricfy", IPL Auction 2027 vs IPL Auction 2027 - STAR HINDI HD
+https://spchown.bondsplive.site/852143/logosp.webp
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/IPL%20Auction%202027%20vs%20IPL%20Auction%202027.jpg" group-title="Cricfy", IPL Auction 2027 vs IPL Auction 2027 - WILLOW2 FHD
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=8818013edcd9c3fdd7897277ea50fce5:5fd5fb550ef5edf426c2d32f40b5d70c
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/kc5sbhumen/out/v1/f90907f7cd05488a8883c1c321604728/cenc.mpd
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/U19%20Asia%20Cup%20vs%20U19%20Asia%20Cup.jpg" group-title="Cricfy", U19 Asia Cup vs U19 Asia Cup - WILLOW FHD
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=8abd70d32b5b0f54b080b1afcea3922a:1f67523632c510e8f891c6c60cf242e2
+https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/17n63jrqxo/out/v1/cef62c14669a4150b6af27236401029f/cenc.mpd
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/U19%20Asia%20Cup%20vs%20U19%20Asia%20Cup.jpg" group-title="Cricfy", U19 Asia Cup vs U19 Asia Cup - STARZPLAY FHD
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=0ae4f162eec3e6f2b580a5bf0f4a64d4:03483335db81cba5bbcf51b6d31196d9
+https://d1ifzl5cnhi7bu.cloudfront.net/out/v1/45ba30e075ad455a8767d3f33e67ea3d/index.mpd
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/U19%20Asia%20Cup%20vs%20U19%20Asia%20Cup.jpg" group-title="Cricfy", U19 Asia Cup vs U19 Asia Cup - WILLOW ALT
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=8abd70d32b5b0f54b080b1afcea3922a:1f67523632c510e8f891c6c60cf242e2
+https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/17n63jrqxo/out/v1/cef62c14669a4150b6af27236401029f/cenc.mpd
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/U19%20Asia%20Cup%20vs%20U19%20Asia%20Cup.jpg" group-title="Cricfy", U19 Asia Cup vs U19 Asia Cup - SonyLiv (Asia)
+https://sonyeventsglobal.akamaized.net/hls/live/2120299/criclive1612/ENG/std_lrh-800300010.m3u8
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/U19%20Asia%20Cup%20vs%20U19%20Asia%20Cup.jpg" group-title="Cricfy", U19 Asia Cup vs U19 Asia Cup - T SPORTS HD
+https://spchx.bondsplive.site/167590/logosp.webp
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/U19%20Asia%20Cup%20vs%20U19%20Asia%20Cup.jpg" group-title="Cricfy", U19 Asia Cup vs U19 Asia Cup - T SPORTS HD
+http://103.209.196.22:84/feed1001/index.m3u8
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/GOLF%20EVENTOS%20vs%20GOLF%20EVENTOS.jpg" group-title="Cricfy", GOLF EVENTOS vs GOLF EVENTOS - SKY GOLF FHD
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=5583887653a2df2531c22aa784c3f5fc:ab47a175b1912a7985daab1ac3ea160a
+https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/agdcjco1zo/out/v1/e7aec5bb76ba477b8c5a59213af465ad/cenc.mpd
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/GOLF%20EVENTOS%20vs%20GOLF%20EVENTOS.jpg" group-title="Cricfy", GOLF EVENTOS vs GOLF EVENTOS - SKY GOLF ALT
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=5583887653a2df2531c22aa784c3f5fc:ab47a175b1912a7985daab1ac3ea160a
+https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/3eyutz3sbr/out/v1/369f8b2194004b5192c0c8e6a22822bf/cenc.mpd
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/GOLF%20EVENTOS%20vs%20GOLF%20EVENTOS.jpg" group-title="Cricfy", GOLF EVENTOS vs GOLF EVENTOS - SD SERVER
+http://193.47.62.59/hls/UUUU.m3u8
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Trail%20Blazers%20vs%20Nugget.jpg" group-title="Cricfy", Trail Blazers vs Nugget - SKY MIX DE FHD
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=fa23a7c0d9c82f0c7b113506e202af8c:a883237ef30932b731f71aa59a0805c0
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ttguqv2dus/out/v1/10e708fa029549e8807c7a35f4740adf/cenc.mpd
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Trail%20Blazers%20vs%20Nugget.jpg" group-title="Cricfy", Trail Blazers vs Nugget - SERVER 4
+https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/9dac047d-f920-41a3-8c05-00ac9f555560/master.m3u8
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Trail%20Blazers%20vs%20Nugget.jpg" group-title="Cricfy", Trail Blazers vs Nugget - NBA HD
+https://chatgpt.hereisman.net/playlist/62725/load-playlist.m3u8
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Trail%20Blazers%20vs%20Nugget.jpg" group-title="Cricfy", Trail Blazers vs Nugget - SD SERVER
+http://193.47.62.55/hls/F666.m3u8
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Trail%20Blazers%20vs%20Nugget.jpg" group-title="Cricfy", Trail Blazers vs Nugget - SKY MIX DE HD
+https://bl.rutube.ru/livestream/a8983f2de47db830f6a6977cb71a13df/index.m3u8
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/IPL%20Auction%20Vs%20IPL%20Auction.jpg" group-title="Cricfy", IPL Auction Vs IPL Auction - WILLOW - ALT
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=8818013edcd9c3fdd7897277ea50fce5:5fd5fb550ef5edf426c2d32f40b5d70c
+https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/kc5sbhumen/out/v1/f90907f7cd05488a8883c1c321604728/cenc.mpd
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Asia%20Cup%20Vs%20Asia%20Cup.jpg" group-title="Cricfy", Asia Cup Vs Asia Cup - WILLOW - AQ
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=00ed0d32fe36606301740f5da31e07dd:7283785fe715bd6ac462141b70c669e4
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/qfypov1owp/out/v1/c201ca01cdac4a26aee60dd698c604ac/cenc.mpd
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Asia%20Cup%20Vs%20Asia%20Cup.jpg" group-title="Cricfy", Asia Cup Vs Asia Cup - WILLOW - ALT
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=00ed0d32fe36606301740f5da31e07dd:7283785fe715bd6ac462141b70c669e4
+https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/qfypov1owp/out/v1/c201ca01cdac4a26aee60dd698c604ac/cenc.mpd
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Asia%20Cup%20Vs%20Asia%20Cup.jpg" group-title="Cricfy", Asia Cup Vs Asia Cup - SonyLiv
+https://sonymtmnew-akamaized.pages.dev/hls/live/2120299/criclive1612/ENG/master.m3u8
 
