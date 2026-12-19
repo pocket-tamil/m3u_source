@@ -393,14 +393,29 @@ https://live-stream.in/ashokatv/ashokatv/index.m3u8
 #EXTINF:-1 tvg-name="ARK Tv" tvg-logo="https://livetv.ashokadigital.net/upload/logo/1784905126_WhatsApp Image 2026-07-24 at 20.08.51.jpeg" group-title="Local TV",ARK Tv
 https://ktismaservers.in:3917/live/arktvlive.m3u8
 
+#EXTINF:-1 tvg-name="chola tv" tvg-logo="https://livetv.ashokadigital.net/upload/logo/1797637960_1779616206_chala tv.png" group-title="Local TV",chola tv
+https://live-stream.in/cholatv/cholatv/index.m3u8
+
 #EXTINF:-1 tvg-name="VAAGAI TV" tvg-logo="https://livetv.ashokadigital.net/upload/logo/1783397514_Vaagai TV logo.png" group-title="Local TV",VAAGAI TV
 https://live-stream.in/vaagaitv/vaagaitv/index.m3u8
+
+#EXTINF:-1 tvg-name="city tv" tvg-logo="https://livetv.ashokadigital.net/upload/logo/1797639254_1756799145_f22cf45b-82ba-480e-b49f-b6dd13221249-removebg-preview.png" group-title="Local TV",city tv
+https://live-stream.in/cititv/cititv/index.m3u8
+
+#EXTINF:-1 tvg-name="Ashoka Channel" tvg-logo="https://livetv.ashokadigital.net/upload/logo/1797639436_ASHOKA CLASSIH HD LOGO PNG.png" group-title="Local TV",Ashoka Channel
+https://live-stream.in/archanatv/archanatv/index.m3u8
 
 #EXTINF:-1 tvg-name="Yeshua HD" tvg-logo="https://livetv.ashokadigital.net/upload/logo/1739979735_WhatsApp_Image_2025-02-19_at_6.21.54_PM-removebg-preview.png" group-title="Local TV",Yeshua HD
 https://account8.livebox.co.in/Yeshuahls/live.m3u8
 
+#EXTINF:-1 tvg-name="ashoka news" tvg-logo="https://livetv.ashokadigital.net/upload/logo/1797639728_ASHOKA NEWS.png" group-title="Local TV",ashoka news
+.....................................................
+
 #EXTINF:-1 tvg-name="thalapathy tv" tvg-logo="https://livetv.ashokadigital.net/upload/logo/1739547835_WhatsApp_Image_2025-02-14_at_8.57.35_PM-removebg-preview.png" group-title="Local TV",thalapathy tv
 https://applelive.in/thalapathytv/thalapathytv/index.m3u8
+
+#EXTINF:-1 tvg-name="TV" tvg-logo="https://livetv.ashokadigital.net/upload/logo/1787366653_1777712105_MTV 1.png" group-title="Local TV",TV
+https://stream.ashokadigital.net/mtvlive/mtvlive/index.m3u8
 
 #EXTINF:-1 tvg-name="Aaryaa Tv" tvg-logo="https://livetv.ashokadigital.net/upload/logo/1784357930_aaryaa tv logo (1).gif" group-title="Local TV",Aaryaa Tv
 https://app.ashokadigital.net/app/3641a4da/index.m3u8
@@ -422,9 +437,6 @@ http://asokaapp-malartv.sscloud7.in/malartv/malartv/index.mpd
 
 #EXTINF:-1 tvg-name="jkt tv" tvg-logo="https://livetv.ashokadigital.net/upload/logo/1746533345_jtk.png" group-title="Local TV",jkt tv
 https://app.ashokadigital.net/app/f8af5632/index.m3u8
-
-#EXTINF:-1 tvg-name="archana tv" tvg-logo="https://livetv.ashokadigital.net/upload/logo/1796873086_23 . ashoka 2.png" group-title="Local TV",archana tv
-https://live-stream.in/archanatv/archanatv/index.m3u8
 
 #EXTINF:-1 tvg-name="mydictionary.in" tvg-logo="https://livetv.ashokadigital.net/upload/logo/1790918424_Thamizhpparithi Maari Sir.png" group-title="Local TV",mydictionary.in
 https://mydictionary.in/divsection/MyDictionary.in%20Donation%20Video.mp4
@@ -456,17 +468,8 @@ https://thogaitv.stream.onecloudlive.in/thogaitv/12345678/index.m3u8
 #EXTINF:-1 tvg-name="madhura tv" tvg-logo="https://livetv.ashokadigital.net/upload/logo/1783093211_ashoka-digital-400x225.gif" group-title="Local TV",madhura tv
 https://stream.onecloudlive.in/mm/maduratv/index.m3u8
 
-#EXTINF:-1 tvg-name="CITI CHANNEL" tvg-logo="https://livetv.ashokadigital.net/upload/logo/1756799145_f22cf45b-82ba-480e-b49f-b6dd13221249-removebg-preview.png" group-title="Local TV",CITI CHANNEL
-https://live-stream.in/cititv/cititv/index.m3u8
-
 #EXTINF:-1 tvg-name="harin tv" tvg-logo="https://livetv.ashokadigital.net/upload/logo/1790229561_2.png" group-title="Local TV",harin tv
 https://app.ashokadigital.net/app/ce3ffe97/index.m3u8
-
-#EXTINF:-1 tvg-name="tharun movies" tvg-logo="https://livetv.ashokadigital.net/upload/logo/1739599242_IMG_20250215_111845_234.png" group-title="Local TV",tharun movies
-https://streaming.livebox.co.in/Tharunmovieshls/live.m3u8
-
-#EXTINF:-1 tvg-name="7GREEN 4K" tvg-logo="https://livetv.ashokadigital.net/upload/logo/1739599670_IMG_20250215_113627_583.png" group-title="Local TV",7GREEN 4K
-https://account33.livebox.co.in/7GREEN4Khls/live.m3u8
 
 #EXTINF:-1 tvg-name="params tv" tvg-logo="https://livetv.ashokadigital.net/upload/logo/1777263574_params 2.png" group-title="Local TV",params tv
 http://shreeparams.7starcloud.com:1935/live/paramstv/live.m3u8
@@ -486,9 +489,6 @@ http://balatvdgl-asoka.tamilstream.in/balatvdgl/balatvdgl/playlist.m3u8
 #EXTINF:-1 tvg-name="KM TELEVISION" tvg-logo="https://livetv.ashokadigital.net/upload/logo/1794299714_km trlivision.jpeg" group-title="Local TV",KM TELEVISION
 https://stream.ashokadigital.net/KMTELEVISION/kmtelevision/index.m3u8
 
-#EXTINF:-1 tvg-name="M TV" tvg-logo="https://livetv.ashokadigital.net/upload/logo/1777712105_MTV 1.png" group-title="Local TV",M TV
-https://stream.ashokadigital.net/mtvlive/mtvlive/index.m3u8
-
 #EXTINF:-1 tvg-name="mtntv" tvg-logo="https://livetv.ashokadigital.net/upload/logo/1784603031_ashoka-digital-320x180 (2).gif" group-title="Local TV",mtntv
 https://applelive.in/mtntv/mtntv/index.m3u8
 
@@ -503,9 +503,6 @@ https://app.ashokadigital.net/app/c29cd7a3/index.m3u8
 
 #EXTINF:-1 tvg-name="thendral tv" tvg-logo="https://livetv.ashokadigital.net/upload/logo/1774794281_thendral tv chennai.png" group-title="Local TV",thendral tv
 https://stream.ashokadigital.net/thendraltv/thendraltv/index.m3u8
-
-#EXTINF:-1 tvg-name="chola rv" tvg-logo="https://livetv.ashokadigital.net/upload/logo/1779616206_chala tv.png" group-title="Local TV",chola rv
-https://live-stream.in/cholatv/cholatv/index.m3u8
 
 #EXTINF:-1 tvg-name="hitech tv" tvg-logo="https://livetv.ashokadigital.net/upload/logo/1777425322_HI TECH TV NEW 29.4.26.jpeg" group-title="Local TV",hitech tv
 https://app.ashokadigital.net/app/9c84678d/index.m3u8
@@ -581,6 +578,12 @@ https://rtmp.bmlive.net/bms/eagletv/index.m3u8
 
 #EXTINF:-1 tvg-name="orange Tv" tvg-logo="https://livetv.ashokadigital.net/upload/logo/1772504613_81. ORANGE TV.png" group-title="Local TV",orange Tv
 https://notvstream.in/orangetv/orangetv/index.m3u8
+
+#EXTINF:-1 tvg-name="PALAR TV" tvg-logo="https://livetv.ashokadigital.net/upload/logo/1791256203_PALAR TV.jpeg" group-title="Local TV",PALAR TV
+http://palaartv.live.onecloudlive.in/palaartv/palaartv/index.m3u8
+
+#EXTINF:-1 tvg-name="nila tv" tvg-logo="https://livetv.ashokadigital.net/upload/logo/1791256560_WhatsApp Image 2026-10-06 at 8.31.50 AM.jpeg" group-title="Local TV",nila tv
+http://palaartv.live.onecloudlive.in/palaartv/nilatv/index.m3u8
 
 #EXTINF:-1 tvg-name="BOSE TV" tvg-logo="https://livetv.ashokadigital.net/upload/logo/1794547561_..jpeg" group-title="Local TV",BOSE TV
 http://stream.dureshtech.com:80/vtv/vtv/index.m3u8
@@ -689,12 +692,6 @@ https://app.xstream.onecloudlive.in/maduraiarasi/livestream/index.m3u8
 
 #EXTINF:-1 tvg-name="FAITH TV" tvg-logo="https://livetv.ashokadigital.net/upload/logo/1775718431_new logo.png" group-title="Local TV",FAITH TV
 https://stream.iplive.xyz/faithtv/faithtv/index.m3u8
-
-#EXTINF:-1 tvg-name="PALAR TV" tvg-logo="https://livetv.ashokadigital.net/upload/logo/1791256203_PALAR TV.jpeg" group-title="Local TV",PALAR TV
-http://palaartv.live.onecloudlive.in/palaartv/palaartv/index.m3u8
-
-#EXTINF:-1 tvg-name="nila tv" tvg-logo="https://livetv.ashokadigital.net/upload/logo/1791256560_WhatsApp Image 2026-10-06 at 8.31.50 AM.jpeg" group-title="Local TV",nila tv
-http://palaartv.live.onecloudlive.in/palaartv/nilatv/index.m3u8
 
 #EXTINF:-1 tvg-name="calvaryp tv" tvg-logo="https://livetv.ashokadigital.net/upload/logo/1753570732_1747319853_0 . ASHOKA DIGITAL LOGO (1).png" group-title="Local TV",calvaryp tv
 rtmp://cloud.sundaylive.co.in/calvaryptv/calvaryptv
@@ -1088,4 +1085,16 @@ https://live-stream.in/punithantv/punithantv/index.m3u8
 
 #EXTINF:-1 tvg-name="dharshan hd" tvg-logo="https://livetv.ashokadigital.net/upload/logo/1791256883_WhatsApp Image 2026-10-06 at 8.42.31 AM.jpeg" group-title="Local TV",dharshan hd
 http://cloudstream4k.com:1935/dharshanhd/live/playlist.m3u8
+
+#EXTINF:-1 tvg-name="V BHAKTHI" tvg-logo="https://livetv.ashokadigital.net/upload/logo/1789645396_file_00709.png" group-title="Local TV",V BHAKTHI
+http://vbhakthi.stream.nellaiiptv.com:80/live/vbhakthi/index.m3u8
+
+#EXTINF:-1 tvg-name="tharun movies" tvg-logo="https://livetv.ashokadigital.net/upload/logo/1739599242_IMG_20250215_111845_234.png" group-title="Local TV",tharun movies
+https://streaming.livebox.co.in/Tharunmovieshls/live.m3u8
+
+#EXTINF:-1 tvg-name="7GREEN 4K" tvg-logo="https://livetv.ashokadigital.net/upload/logo/1739599670_IMG_20250215_113627_583.png" group-title="Local TV",7GREEN 4K
+https://account33.livebox.co.in/7GREEN4Khls/live.m3u8
+
+#EXTINF:-1 tvg-name="Hansitha Tv" tvg-logo="https://livetv.ashokadigital.net/upload/logo/1767717103_H1.png" group-title="Local TV",Hansitha Tv
+https://air.rojatv.cloud/hanshitha/tv/index.m3u8
 
