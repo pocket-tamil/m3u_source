@@ -1,44 +1,31 @@
 #EXTM3U
 
-#EXTINF:-1 tvg-id="4251265" tvg-name="Pakistan Women Vs West Indies Women" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/WI-vs-PAK_odi_fc-web.png" group-title="Fancode",Pakistan Women Vs West Indies Women
-https://in-mc-vod.fancode.com/mumbai/4251265_english_hls_5b5547c61b37766_7ta-di_h264/1080p.m3u8
+#EXTINF:-1 tvg-id="1090560170_ENG" tvg-name="2nd ODI - 21 Dec 2026 [ENG]" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000031218/1797495350815945_NZ-W_vs_BAN-W_2nd-ODI_live_landscape_thumb.jpg" group-title="SonyLiv",2nd ODI - 21 Dec 2026 [ENG]
+https://sonydaime.akamaized.net/hls/live/2120300/Criclive2012/ENG/master.m3u8?hdnea=exp=1797860521~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=ff5ce67f7b26c4e9e9cd24a1665d27856129cc84c3ddc63af7e5fe3e150b0fda
 
-#EXTINF:-1 tvg-id="4247732" tvg-name="Deportivo De La Coruna Vs Real Madrid" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4247732_53004_COR_RM_FC-App.png" group-title="Fancode",Deportivo De La Coruna Vs Real Madrid
-https://in-mc-vod.fancode.com/mumbai/4247732_english_hls_f5601f557c85953_1ta-di_h264/1080p.m3u8
+#EXTINF:-1 tvg-id="4249539" tvg-name="Tasmania Women Vs Victoria Women" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4249539_53075_TAS-W_VCT-W_fc-web.jpg" group-title="Fancode",Tasmania Women Vs Victoria Women
+https://in-mc-vod.fancode.com/mumbai/4249539_english_hls_9d9f3a5d7578273_1ta-di_h264/1080p.m3u8
 
-#EXTINF:-1 tvg-id="4251365" tvg-name="Spain Vs Netherlands" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/FIH_PRO_league_Men_2026_FC-WEB.jpg" group-title="Fancode",Spain Vs Netherlands
-https://in-mc-vod.fancode.com/mumbai/4251365_english_hls_9c642ad66d51676_2ta-di_h264/1080p.m3u8
-
-#EXTINF:-1 tvg-id="4251623" tvg-name="Castellón Vs Granada" tvg-logo="https://images.fancode.com/aig/match/v1797164445600/4251623_CASACARDS_SPORTY_APP.png" group-title="Fancode",Castellón Vs Granada
-https://in-mc-vod.fancode.com/mumbai/4251623_english_hls_0c1c56e39652230_7ta-di_h264/1080p.m3u8
-
-#EXTINF:-1 tvg-id="B0HV7SMDLP" tvg-name="Atalanta vs. Napoli" tvg-logo="https://images-na.ssl-images-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.d110ad3c-b8a5-4e14-9874-38734f9f6f42/5/BOXART-16X9/en-US/1920x1080._UR1920,1080_CLs%7C1920,1080%7C/G/bundle/BottomRightCardGradient16x9.png,/G/01/digital/video/merch/subs/benefit-id/a-f/freewithads/logos/channels-logo-white.png%7C0,0,1920,1080+0,0,1920,1080+1578,847,263,156_kv053498f62d21803ffcbf28da234cfe9f_SX624_FMpng_.png" group-title="Prime Video",Atalanta vs. Napoli
+#EXTINF:-1 tvg-id="B0HTYWTPWX" tvg-name="Monster Jam LIVE From Anaheim, CA" tvg-logo="https://images-na.ssl-images-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/S/le-target-images-prod/amzn1.dv.gti.b8eff510-b7fe-4261-912d-89a43a22ba14/5/BOXART-16X9/en-US._UR1920,1080_CLs%7C1920,1080%7C/G/bundle/BottomRightCardGradient16x9.png,/G/01/digital/video/merch/subs/benefit-id/a-f/freewithads/logos/channels-logo-white.png%7C0,0,1920,1080+0,0,1920,1080+1578,847,263,156_kv053498f62d21803ffcbf28da234cfe9f_SX624_FMjpg_.jpeg" group-title="Prime Video",Monster Jam LIVE From Anaheim, CA
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=d9623774ac5c8c351aafe97c5fe70267:5164e6d05164a2d65fa8fcc962aa4861
-https://dash-ott.bia-cf.live.pv-cdn.net/pdx-nitro/live/clients/dash/enc/5qz8wmdome/out/v1/b9323e853dce427eac214b77bd48a204/cenc.mpd
+#KODIPROP:inputstream.adaptive.license_key=6335da4b1ce142c1c6c1156b713e9dd9:bd62fe6319a61a5a6f798213f1dda0b9
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/hrgfarhfhm/out/v1/5bc621696020445591a65f408b0da0f9/cenc.mpd
 
-#EXTINF:-1 tvg-id="B0HW6Q9BLR" tvg-name="Winter Showcase: Stockton Kings vs. Noblesville Boom" tvg-logo="https://images-na.ssl-images-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/S/le-target-images-prod/amzn1.dv.gti.d5ab87ab-1c20-452a-b398-edca7dca4498/3/BOXART-16X9/en-US._UR1920,1080_CLs%7C1920,1080%7C/G/bundle/BottomRightCardGradient16x9.png,/G/01/digital/video/merch/subs/benefit-id/a-f/freewithads/logos/channels-logo-white.png%7C0,0,1920,1080+0,0,1920,1080+1578,847,263,156_kv053498f62d21803ffcbf28da234cfe9f_SX624_FMjpg_.jpeg" group-title="Prime Video",Winter Showcase: Stockton Kings vs. Noblesville Boom
+#EXTINF:-1 tvg-id="B0HSKXRGTX" tvg-name="Winter Showcase: Long Island Nets vs. Rio Grande Valley Vipers" tvg-logo="https://images-na.ssl-images-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/S/le-target-images-prod/amzn1.dv.gti.d53b100d-0a68-4550-9d1c-3b6d51484ce5/3/BOXART-16X9/en-US._UR1920,1080_CLs%7C1920,1080%7C/G/bundle/BottomRightCardGradient16x9.png,/G/01/digital/video/merch/subs/benefit-id/a-f/freewithads/logos/channels-logo-white.png%7C0,0,1920,1080+0,0,1920,1080+1578,847,263,156_kv053498f62d21803ffcbf28da234cfe9f_SX624_FMjpg_.jpeg" group-title="Prime Video",Winter Showcase: Long Island Nets vs. Rio Grande Valley Vipers
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=4ee9b41e5053ef434c13dbb783df9e32:a275236600bfaedf230286f7b71b0a99
-https://ABDJJLFAAAAAAAAMMU55C7NA6QL4B.ta-enf.emt-cf.live.pv-cdn.net/$T$2D3RhEOhAQWhBFgkYzQ1OWU1YmItZDgxMS00NGM2LTgwYzQtNTNkZDc3NTIwODk5WIymAWpwcmltZXZpZGVvBBprO_PQBhprKC1QA2pjbG91ZGZyb250AngoZmlkOjAxYTI5NGYxLTAxNTAtNzIxZS1hZGM5LTY0ZDhjYTk0NTRlYxkBOKEFoQJ4My9kNnExbWNwY3R0L291dC92MS85ZGJkN2U1MTljZjM0ZmUyYTUzYTg1ZWU4NWJjNDA3ZlggyB_cmDnfTE1Eaa3MxIXic-ICRItdVJBc90c2Vt3G-xA/IAD/eca36ed77d48423598032b063e0426c5/v1/dash/487368008139/imdbtv_amzn1_dv_live_csid_e651883d-0750-447f-a030-e1edfc2e264a_us-east-1_iad_dash_h264_none_stereo/startover/clients/dash/manipulated-manifest-iad-prod/enc/d6q1mcpctt/out/v1/9dbd7e519cf34fe2a53a85ee85bc407f/47cb7394-3777-47ec-a225-5129d92cbf32-cenc.mpd?aws.sessionId=5d010d30-d413-4212-9404-3e5705a68f48
+https://a79live-emt-pv-ta-enf-amazon.akamaized.net/$T$2D3RhEOhAQWhBFgkYWY3NDZlZjAtYzM0OC00MGM1LWFjN2UtYTVhZWIzNjhiNjA0WIimAWpwcmltZXZpZGVvBBprPBb3BhprKFB3A2Zha2FtYWkCeChmaWQ6MDFhMjk1N2EtNTQ1Mi03NDA4LWEwZjMtZWI3MWJlZWJhYTg4GQE4oQWhAngzL3BxZnBxZGVjdzAvb3V0L3YxLzlkYmQ3ZTUxOWNmMzRmZTJhNTNhODVlZTg1YmM0MDdmWCCxJTdzFU_k2RqH6hkkae3zl5rpAJo1KYtFDJ6hdGKCZQ/CMH/86211cccbd094a57806470786035627e/v1/dash/487368008139/imdbtv_amzn1_dv_live_csid_e651883d-0750-447f-a030-e1edfc2e264a_us-east-1_cmh_dash_h264_none_stereo/startover/clients/dash/manipulated-manifest-iad-prod/enc/pqfpqdecw0/out/v1/9dbd7e519cf34fe2a53a85ee85bc407f/14a4e135-e9f2-4a3f-a844-0c4c8067579f-cenc.mpd?aws.sessionId=e0ebc054-e85e-43f5-913e-39600253182b
 
-#EXTINF:-1 tvg-id="B0HWJJZDR7" tvg-name="Rockstar Energy Open" tvg-logo="https://images-na.ssl-images-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.a6572694-4ce6-40b3-8088-9f59ba188ba5/4/BOXART-16X9/en-US._UR1920,1080_CLs%7C1920,1080%7C/G/bundle/BottomRightCardGradient16x9.png,/G/01/digital/video/merch/subs/benefit-id/a-f/freewithads/logos/channels-logo-white.png%7C0,0,1920,1080+0,0,1920,1080+1578,847,263,156_kv053498f62d21803ffcbf28da234cfe9f_SX624_FMpng_.png" group-title="Prime Video",Rockstar Energy Open
+#EXTINF:-1 tvg-id="B0HSY17QGS" tvg-name="WPT Prime Championship Final Table" tvg-logo="https://images-na.ssl-images-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/S/le-target-images-prod/amzn1.dv.gti.5e04c92f-2438-448d-9efa-7feafd79b1f7/6/BOXART-16X9/en-US._UR1920,1080_CLs%7C1920,1080%7C/G/bundle/BottomRightCardGradient16x9.png,/G/01/digital/video/merch/subs/benefit-id/a-f/freewithads/logos/channels-logo-white.png%7C0,0,1920,1080+0,0,1920,1080+1578,847,263,156_kv053498f62d21803ffcbf28da234cfe9f_SX624_FMjpg_.jpeg" group-title="Prime Video",WPT Prime Championship Final Table
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=b53ca5be81c34f510be1995a09a91f4d:21f595066124ffc97e2e29c232243b16
-https://hls-ott.bia-cf.live.pv-cdn.net/pdx-nitro/live/clients/dash/enc/gtmg6uplro/out/v1/6d4b1ce1834f4eb886955044e1c094e7/cenc.mpd
-
-#EXTINF:-1 tvg-id="B0HS172JPX" tvg-name="Grand Valley State vs Ashland - Women's Basketball" tvg-logo="https://images-na.ssl-images-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/S/le-target-images-prod/amzn1.dv.gti.bcdb1a50-3b44-42c0-9015-c87aff24a7b6/2/BOXART-16X9/en-US._UR1920,1080_CLs%7C1920,1080%7C/G/bundle/BottomRightCardGradient16x9.png,/G/01/digital/video/merch/subs/benefit-id/a-f/freewithads/logos/channels-logo-white.png%7C0,0,1920,1080+0,0,1920,1080+1578,847,263,156_kv053498f62d21803ffcbf28da234cfe9f_SX624_FMjpg_.jpeg" group-title="Prime Video",Grand Valley State vs Ashland - Women's Basketball
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=7b87c59bba50e62ca4fef8ba2f79b99a:417b7577df2477d1842a4bb9eee852bc
-https://dash-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/5sxp9uvyez/out/v1/4484a71af5204219a7881175306e68a9/cenc.mpd
+#KODIPROP:inputstream.adaptive.license_key=72c30ce1b2f3afcb4bda73d25866c54f:d67e3b3dbe99e6693a56295e54d313e0
+https://a39live-emt-pv-ta-enf-amazon.akamaized.net/$T$2D3RhEOhAQWhBFgkYWY3NDZlZjAtYzM0OC00MGM1LWFjN2UtYTVhZWIzNjhiNjA0WIimAWpwcmltZXZpZGVvBBprPCUKBhprKF6KA2Zha2FtYWkCeChmaWQ6MDFhMjk1YjEtNGU2OS03NGQyLWJkNWYtZWRhYTZiM2UzZGZjGQE4oQWhAngzL2RqdXZvZjhhczIvb3V0L3YxL2M2NmYyMzQ3MTU0MTQzNDRhMDUyY2YyOWYzOTAxNmNkWCBi9GGYvwykJmZTXMDZ6fUkjf4YzAYY29gs5-wKuF-Caw/IAD/5918655e115844c2b6759d1937cce66c/v1/dash/791992545818/imdb_amagi_amzn1_dv_live_csid_6336badc-8cb2-43b0-8106-8e7dfe05ae41_us-east-1_iad_dash_h264/startover/clients/dash/manipulated-manifest-iad-prod/enc/djuvof8as2/out/v1/c66f234715414344a052cf29f39016cd/42650e56-2104-40af-aac2-a2b0f3004a90-cenc.mpd?aws.sessionId=5e642faf-5a42-4b1e-8f34-5e7501cc03e6
 
 #EXTINF:-1 tvg-id="998446205" tvg-name="Arsenal vs Manchester United @rtxcric" tvg-logo="https://img1.hotstarext.com/image/upload/sources/r1/cms/prod/2106/1797678122106-h" group-title="Hotstar", ENGLISH 4K 15Mbps 24H
 #HS-CID:1540089825
@@ -184,171 +171,65 @@ https://live09p.hotstar.com/mp2/inallow-epl-2026-27-1540089845/fa01bbf2106941afa
 #EXTHTTP:{"Origin":"https://www.hotstar.com","Referer":"https://www.hotstar.com/","Cookie":"hdntl=exp=1797828007~acl=%2f*~id=c1462410e68a7b575f62aaa81324cf6a~data=hdntl~hmac=33491c6eeb947ccfa792beac7598bd59f3f9962bbcfd92949ca2a4ffded0a52f"}
 https://live09p.hotstar.com/mp2/inallow-epl-2026-27-1540089845/48aa59a61ad645aead5049073f83f673/index.mpd?aws.manifestfilter=video_height:0-1080|cookie=hdntl=exp=1797828007~acl=%2f*~id=c1462410e68a7b575f62aaa81324cf6a~data=hdntl~hmac=33491c6eeb947ccfa792beac7598bd59f3f9962bbcfd92949ca2a4ffded0a52f&referer=https://www.hotstar.com/&origin=https://www.hotstar.com&user-agent=Hotstar;in.startv.hotstar/25.02.24.8.11169@ambanikabosda(Android/15)&drmScheme=clearkey&drmLicense=befc2d84662c439382cf717241a40000:544b5b3985da4757a0f0292426a58b2b
 
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/AUS%20vs%20NZ.jpg" group-title="Cricfy", AUS vs NZ - WILLOW FHD
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=76463fd75b8d08b81c383d2d0edc6734:d372a1ed6e756d97011056fff102f251
+https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/mnx92gkvvz/out/v1/1870849319d44fdeb3697ac0483f0c76/cenc.mpd
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/AUS%20vs%20NZ.jpg" group-title="Cricfy", AUS vs NZ - TNT SPORTS FHD
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=69a5aa835a061ce64a630d1046727e40:d02feac8a999bd06bf4059bf33411749
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rhf2dwosdt/out/v1/ee550d2a68d846c797e6ce4de2e8b76d/cenc.mpd
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/AUS%20vs%20NZ.jpg" group-title="Cricfy", AUS vs NZ - FANCODE FHD
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=0e47c9f3fc42508890477a3c08bdbefa:f2886951de89b084ef21e4281ec20ab6
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ns4tpxmwt9/out/v1/1084d5c9a97a4c5b9f9554c88f486646/cenc.mpd
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/AUS%20vs%20NZ.jpg" group-title="Cricfy", AUS vs NZ - WILLOW ALT
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=76463fd75b8d08b81c383d2d0edc6734:d372a1ed6e756d97011056fff102f251
+https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/mnx92gkvvz/out/v1/1870849319d44fdeb3697ac0483f0c76/cenc.mpd
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/AUS%20vs%20NZ.jpg" group-title="Cricfy", AUS vs NZ - TAPMAD FHD
+https://tencent-cdn.tapmad.com/v1/01a14abbcff31ea540a81c2b41b760/01a14abc06421567ee931e109fa577/main.m3u8
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/AUS%20vs%20NZ.jpg" group-title="Cricfy", AUS vs NZ - PTV SPORTS HD
+https://live.msnetworks.net/ptv-sports/master.m3u8
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/AUS%20vs%20NZ.jpg" group-title="Cricfy", AUS vs NZ - TEN SPORTS HD
+https://live.msnetworks.net/ten-sports/master.m3u8
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/AUS%20vs%20NZ.jpg" group-title="Cricfy", AUS vs NZ - SD SERVER
+http://193.47.62.55/hls/55GGG.m3u8
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/NZ-W%20vs%20BAN-W.jpg" group-title="Cricfy", NZ-W vs BAN-W - TNT SPORTS FHD
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=cc91508324ce9dcaf425a43d58f1d9d4:643e5474d9edd87c7d9091c8c97994ca
+https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/dev1hjwzh9/out/v1/a5f0ee7ad7b24906b14f43bebbbe4678/cenc.mpd
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/NZ-W%20vs%20BAN-W.jpg" group-title="Cricfy", NZ-W vs BAN-W - SonyLiv (Asia)
+https://sonyeventsglobal.akamaized.net/hls/live/2120300/Criclive2012/ENG/std_lrh-800300010.m3u8
+
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/WI-W%20vs%20PAK-W.jpg" group-title="Cricfy", WI-W vs PAK-W - FANCODE 2 FHD
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=59410808ba6e9198106152d447b84b3b:06cdafdbc983147a5e19f6f3fac21e47
 https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/mkhyo2kxny/out/v1/aefca6420f944a9482e117f315de535f/cenc.mpd
 
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Atalanta%20vs%20Napoli.jpg" group-title="Cricfy", Atalanta vs Napoli - DAZN SPORTS FHD
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=be173377ce390f3018572aa529a512e1:aef5627da801345672281aa0c63b5d09
-https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ioxm1c83m9/out/v1/d3dcc20f4b144ab2ad1077256bef36dd/cenc.mpd
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Cardinals%20vs%20Jet.jpg" group-title="Cricfy", Cardinals vs Jet - NFL FHD
+https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/c62e9f59-dafc-4bba-83db-a46addf3d99d/master.m3u8
 
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Atalanta%20vs%20Napoli.jpg" group-title="Cricfy", Atalanta vs Napoli - PARAMOUNT+ FHD
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=766f423d103ead27728ae22f8a3eea49:287de9a34b96831bed14b5546d36d6b3
-https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/s37ojwbf5e/out/v1/94e615b29bb94706a5e26d6cb46660a3/cenc.mpd
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Cardinals%20vs%20Jet.jpg" group-title="Cricfy", Cardinals vs Jet - NFL HD
+https://chatgpt.hereisman.net/playlist/63097/load-playlist
 
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Atalanta%20vs%20Napoli.jpg" group-title="Cricfy", Atalanta vs Napoli - FUBO SPORTS FHD
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=503e7f828a8abf76a771cc5e20b1b190:966b4760a3964153da5d0cf5f7317b82
-https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/eygaomv4pa/out/v1/312cb5388cd94f7c9c257e86819368e0/cenc.mpd
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Cardinals%20vs%20Jet.jpg" group-title="Cricfy", Cardinals vs Jet - NFL (S-2)
+https://chatgpt.hereisman.net/playlist/63098/load-playlist
 
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Atalanta%20vs%20Napoli.jpg" group-title="Cricfy", Atalanta vs Napoli - TNT SPORTS FHD
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=69a5aa835a061ce64a630d1046727e40:d02feac8a999bd06bf4059bf33411749
-https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rhf2dwosdt/out/v1/ee550d2a68d846c797e6ce4de2e8b76d/cenc.mpd
-
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Atalanta%20vs%20Napoli.jpg" group-title="Cricfy", Atalanta vs Napoli - beIN ENGLISH FHD
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=7995c724a13748ed970840a8ab5bb9b3:67bdaf1e2175b9ff682fcdf0e2354b1e
-https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/q4u5nwaogz/out/v1/18de6d3e65934f3a8de4358e69eab86c/cenc.mpd
-
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Atalanta%20vs%20Napoli.jpg" group-title="Cricfy", Atalanta vs Napoli - SPORT1 CZ FHD
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=11223344556677889900112233445566:4b80724d0ef86bcb2c21f7999d67739d
-https://dash2.antik.sk/stream/nvidia_sport_1/playlist_cenc.mpd
-
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Atalanta%20vs%20Napoli.jpg" group-title="Cricfy", Atalanta vs Napoli - CBS SPORTS FHD
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=d9623774ac5c8c351aafe97c5fe70267:5164e6d05164a2d65fa8fcc962aa4861
-https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/5qz8wmdome/out/v1/b9323e853dce427eac214b77bd48a204/cenc.mpd
-
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Atalanta%20vs%20Napoli.jpg" group-title="Cricfy", Atalanta vs Napoli - HD SERVER
-https://chatgpt.hereisman.net/playlist/63081/load-playlist.m3u8
-
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Atalanta%20vs%20Napoli.jpg" group-title="Cricfy", Atalanta vs Napoli - HD QUALITY
-https://rrty-sound.hunbiad.cn/rrty/hd-zh-1-4549216_gqzm.m3u8
-
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Atalanta%20vs%20Napoli.jpg" group-title="Cricfy", Atalanta vs Napoli - LOW QUALITY
-http://193.47.62.50/hls/UYYY.m3u8
-
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Castell%C3%B3n%20vs%20Granada.jpg" group-title="Cricfy", Castellón vs Granada - LALIGA HYPERMOTION FHD
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=a88617e904504ee291f49f0e60a51d49:17f92d59fde3b6d2bf4ffb48e8ca720a
-https://cache07.zapitv.com/live/eds_c2/HYPERMOTION1/dash_live_ez/HYPERMOTION1.mpd
-
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Deportivo%20vs%20Real%20Madrid.jpg" group-title="Cricfy", Deportivo vs Real Madrid - DAZN Multi Commentary
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=4c5683e5a7665d851de41c329433c219:29439cad2620c015cc95a2170f30c88c
-https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/so0cjrak5o/out/v1/be81f8641b4f4d32bc5479c48b29d963/cenc.mpd
-
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Deportivo%20vs%20Real%20Madrid.jpg" group-title="Cricfy", Deportivo vs Real Madrid - PREMIER SPORTS FHD
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=1444f4235529f183f0a5a486befe9cdb:e5e3fec67a1bb3472a2089c8a0a2557f
-https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/m6sqanvm2m/out/v1/f6beb46c6e9a4132ad739f3ca27df6aa/cenc.mpd
-
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Deportivo%20vs%20Real%20Madrid.jpg" group-title="Cricfy", Deportivo vs Real Madrid - beIN ENGLISH FHD
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=0b42be2664d7e811d04f3e504e0924c5:ae24090123b8c72ac5404dc152847cb8
-https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/8m8cd46i1t/out/v1/83985c68e4174e90a58a1f2c024be4c9/cenc.mpd
-
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Deportivo%20vs%20Real%20Madrid.jpg" group-title="Cricfy", Deportivo vs Real Madrid - FANCODE FHD
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=0e47c9f3fc42508890477a3c08bdbefa:f2886951de89b084ef21e4281ec20ab6
-https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ns4tpxmwt9/out/v1/1084d5c9a97a4c5b9f9554c88f486646/cenc.mpd
-
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Deportivo%20vs%20Real%20Madrid.jpg" group-title="Cricfy", Deportivo vs Real Madrid - D SPORTS FHD
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=f836853d8eac19446ed9535f5fc568b1:b3bc5ef00602b29abac7e482d3d9fbf3
-https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/z5oyxzsxdk/out/v1/7695a0f64a0e424b973d5b09a2a3eb91/cenc.mpd
-
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Deportivo%20vs%20Real%20Madrid.jpg" group-title="Cricfy", Deportivo vs Real Madrid - ESPN DEPORTES FHD
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=65cb9621899ef1b3815e01f9d441aa9f:a4fa4d7cb0525057990cd5a34802b0e7
-https://vi-cache02.atnicdn.com/live/edsche/viya_espn_deportes_hd/dash/viya_espn_deportes_hd.mpd
-
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Deportivo%20vs%20Real%20Madrid.jpg" group-title="Cricfy", Deportivo vs Real Madrid - ESPN DEPORTES HD
-https://chatgpt.hereisman.net/playlist/63084/load-playlist.m3u8
-
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Deportivo%20vs%20Real%20Madrid.jpg" group-title="Cricfy", Deportivo vs Real Madrid - HD QUALITY
-https://rrty-sound.hunbiad.cn/rrty/hd-en-1-4565676_gqzm.m3u8
-
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Deportivo%20vs%20Real%20Madrid.jpg" group-title="Cricfy", Deportivo vs Real Madrid - LOW QUALITY
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Cardinals%20vs%20Jet.jpg" group-title="Cricfy", Cardinals vs Jet - SD SERVER
 http://193.47.62.52/hls/UCCCaa.m3u8
 
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Lens%20vs%20Reipertswiller.jpg" group-title="Cricfy", Lens vs Reipertswiller - beIN SPORTS FHD
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=27759a440e8ad821b800b3de00cd5851:1b8743adee559f27845f55e8b4d639fe
-https://otte.live.fly.ww.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/katdnhkzqv/out/v1/2469724fa7754a4da6861d8ba80de958/cenc.mpd
-
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Lens%20vs%20Reipertswiller.jpg" group-title="Cricfy", Lens vs Reipertswiller - beIN Español FHD
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=74cbe15488783fab07ff8c702fabafcd:bb607803a49c2d6104f845e7886c971c
-https://otte.live.fly.ww.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/e3ozww2yny/out/v1/3a16d07c2cc0444bb8ea10d0483d1ced/cenc.mpd
-
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/PSV%20vs%20PEC%20Zwolle.jpg" group-title="Cricfy", PSV vs PEC Zwolle - SportDigital Fussball
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=0ad4080cdff8c60b1233b22087f0b340:285f129c5eca01dd08a5d5a14ad801c8
-https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/ssdefyhkkr/out/v1/cf01290cb7f64525bdf861580a016ca8/cenc.mpd
-
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/PSV%20vs%20PEC%20Zwolle.jpg" group-title="Cricfy", PSV vs PEC Zwolle - LOW QUALITY
-http://193.47.62.50/hls/I666QQQQQAAAA.m3u8
-
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Schalke%20vs%20M%27gladbach.jpg" group-title="Cricfy", Schalke vs M'gladbach - DAZN SPORTS FHD
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=75126d45280348ca5f3bbc04df19f8af:be9d906311919f9d806ccecb76309903
-https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/w5xh545x5y/out/v1/b716c80fc1a4443c86ac10dda8f5949f/cenc.mpd
-
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Schalke%20vs%20M%27gladbach.jpg" group-title="Cricfy", Schalke vs M'gladbach - beIN ENGLISH FHD
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=335dad778109954503dcbb21dc92015f:24bfd75d436cbf73168a2a2dccd40281
-https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/ghwcl6hv68/out/v1/83536910d8034e9b9895a20fbe1c1687/cenc.mpd
-
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Schalke%20vs%20M%27gladbach.jpg" group-title="Cricfy", Schalke vs M'gladbach - HD SERVER
-https://rrty-sound.hunbiad.cn/rrty/hd-zh-1-4566302_gqzm.m3u8
-
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Schalke%20vs%20M%27gladbach.jpg" group-title="Cricfy", Schalke vs M'gladbach - SD SERVER
-http://193.47.62.50/hls/I666QQQQQAA.m3u8
-
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Buccaneers%20vs%20Saint.jpg" group-title="Cricfy", Buccaneers vs Saint - NFL GAMEPASS FHD
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=d337254506e7975095a6cf6b304fe110:b43bde85645e3ece95d9e01afbf71bd4
-https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/nesqude3as/out/v1/b3b8187c0f7b4a3ebabee1761bc089d2/cenc.mpd
-
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Buccaneers%20vs%20Saint.jpg" group-title="Cricfy", Buccaneers vs Saint - NFL HD
-https://chatgpt.hereisman.net/playlist/63045/load-playlist
-
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Buccaneers%20vs%20Saint.jpg" group-title="Cricfy", Buccaneers vs Saint - NFL (S-2)
-https://chatgpt.hereisman.net/playlist/63046/load-playlist
-
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Cardinals%20vs%20Jet.jpg" group-title="Cricfy", Cardinals vs Jet - Link 1
-https://no.link
-
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Commanders%20vs%20Falcon.jpg" group-title="Cricfy", Commanders vs Falcon - NFL GAMEPASS FHD
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=9e3e56861728ad491720d7fac115c8cb:c8917a5f5dac35296b92307c00906e91
-https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/zpnih5t9yx/out/v1/d2c19471ac0141b5898b58ea52e4a029/cenc.mpd
-
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Commanders%20vs%20Falcon.jpg" group-title="Cricfy", Commanders vs Falcon - NFL HD
-https://chatgpt.hereisman.net/playlist/63048/load-playlist
-
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Commanders%20vs%20Falcon.jpg" group-title="Cricfy", Commanders vs Falcon - NFL (S-2)
-https://chatgpt.hereisman.net/playlist/63047/load-playlist
-
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Commanders%20vs%20Falcon.jpg" group-title="Cricfy", Commanders vs Falcon - SD SERVER
-http://193.47.62.59/hls/MPMPMP.m3u8
-
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Giants%20vs%20Brown.jpg" group-title="Cricfy", Giants vs Brown - NFL GAMEPASS FHD
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=1dc0b31513995035cff3bdc8e3485ee5:3367236d04e4dd99b4109c73fbd92f18
-https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/4b5y9ozrhi/out/v1/54a727a9381b424593f4aace20ccc63b/cenc.mpd
-
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Giants%20vs%20Brown.jpg" group-title="Cricfy", Giants vs Brown - NFL HD
-https://chatgpt.hereisman.net/playlist/63037/load-playlist
-
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Giants%20vs%20Brown.jpg" group-title="Cricfy", Giants vs Brown - NFL (S-2)
-https://chatgpt.hereisman.net/playlist/63036/load-playlist
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Cavaliers%20vs%20Jazz.jpg" group-title="Cricfy", Cavaliers vs Jazz - NBA HD
+https://chatgpt.hereisman.net/playlist/63119/load-playlist
 
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/GOLF%20EVENTOS%20vs%20GOLF%20EVENTOS.jpg" group-title="Cricfy", GOLF EVENTOS vs GOLF EVENTOS - SKY GOLF FHD
 #KODIPROP:inputstream.adaptive.license_type=clearkey
@@ -363,187 +244,57 @@ https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/3eyutz3sbr/
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/GOLF%20EVENTOS%20vs%20GOLF%20EVENTOS.jpg" group-title="Cricfy", GOLF EVENTOS vs GOLF EVENTOS - SD SERVER
 http://193.47.62.59/hls/UUUU.m3u8
 
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Nets%20vs%20Wizard.jpg" group-title="Cricfy", Nets vs Wizard - HD SERVER
-https://chatgpt.hereisman.net/playlist/63085/load-playlist.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Grizzlies%20vs%20Sun.jpg" group-title="Cricfy", Grizzlies vs Sun - NBA HD
+https://chatgpt.hereisman.net/playlist/63100/load-playlist.m3u8
 
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Nets%20vs%20Wizard.jpg" group-title="Cricfy", Nets vs Wizard - NBA LIVE
-https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/c62e9f59-dafc-4bba-83db-a46addf3d99d/master.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Grizzlies%20vs%20Sun.jpg" group-title="Cricfy", Grizzlies vs Sun - SD SERVER
+http://193.47.62.48/hls/UYYYAAAQQA.m3u8
 
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/NFL%20vs%20NFL.jpg" group-title="Cricfy", NFL vs NFL - REDZONE - WEEK 15
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Heat%20vs%20King.jpg" group-title="Cricfy", Heat vs King - NOVA SPORTS FHD
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=1e12b6e197572af405ba509abcb5d8c2:35010e0ac1e09b1dccbd343820e84079
-https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/3vcrspaelo/out/v1/4b0ab5d8d6574e47b578f1d4e97ec096/cenc.mpd
+#KODIPROP:inputstream.adaptive.license_key=11223344556677889900112233445566:4b80724d0ef86bcb2c21f7999d67739d
+https://dash2.antik.sk/stream/nvidia_nova_sport2/playlist_cenc.mpd
 
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/NFL%20vs%20NFL.jpg" group-title="Cricfy", NFL vs NFL - REDZONE FHD
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=85f340146e46533b39d1415d90746352:448aafcc613ddfd448f14d9275eda19b
-https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/dash/enc/tppdoitn9n/out/v1/9828b56372fb434fafdcf88c72052d01/cenc.mpd
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Heat%20vs%20King.jpg" group-title="Cricfy", Heat vs King - NBA HD
+https://chatgpt.hereisman.net/playlist/63115/load-playlist.m3u8
 
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/NFL%20vs%20NFL.jpg" group-title="Cricfy", NFL vs NFL - SKY MIX FHD
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=fa23a7c0d9c82f0c7b113506e202af8c:a883237ef30932b731f71aa59a0805c0
-https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ttguqv2dus/out/v1/10e708fa029549e8807c7a35f4740adf/cenc.mpd
-
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/NFL%20vs%20NFL.jpg" group-title="Cricfy", NFL vs NFL - SKY MIX FHD (2)
-https://bl.rutube.ru/livestream/a8983f2de47db830f6a6977cb71a13df/index.m3u8
-
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/NFL%20vs%20NFL.jpg" group-title="Cricfy", NFL vs NFL - REDZONE FHD
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=f60169a33f5c94aca22d7d93079bbfa1:888e18968c39f6e3b7fcada59b87e857
-https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ym9kbji9jh/out/v1/fddb9964cee64f9a9f5bd97bf0ad668e/cenc.mpd
-
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/NFL%20vs%20NFL.jpg" group-title="Cricfy", NFL vs NFL - NFL REDZONE HD
-https://chatgpt.hereisman.net/playlist/63031/load-playlist
-
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/NFL%20vs%20NFL.jpg" group-title="Cricfy", NFL vs NFL - NFL REDZONE S2
-https://chatgpt.hereisman.net/playlist/63032/load-playlist
-
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/NFL%20vs%20NFL.jpg" group-title="Cricfy", NFL vs NFL - NFL REDZONE S3
-https://chatgpt.hereisman.net/playlist/63033/load-playlist
-
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/NFL%20vs%20NFL.jpg" group-title="Cricfy", NFL vs NFL - SD SERVER
-http://193.47.62.41/hls/HH888AAAA.m3u8
-
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Packers%20vs%20Dolphin.jpg" group-title="Cricfy", Packers vs Dolphin - NFL GAMEPASS FHD
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=c85c0a5e9cdaebbc79692449860be33d:581436a3b40a2fe9fbdef1ff87c3ca2c
-https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/9ujeozwr13/out/v1/d99993fc4e8a4ad486bc2fcfa27800df/cenc.mpd
-
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Packers%20vs%20Dolphin.jpg" group-title="Cricfy", Packers vs Dolphin - TSN 1 FHD
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Raiders%20vs%20Bronco.jpg" group-title="Cricfy", Raiders vs Bronco - TSN 1 FHD
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=14eeabf30c14b7fbf3008c03099ce011:17d2ac8dbc5429bd70af3433aa12158d
 https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/w0rehjjrwe/out/v1/69a2a7041395406b970598f61680e7cf/cenc.mpd
 
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Packers%20vs%20Dolphin.jpg" group-title="Cricfy", Packers vs Dolphin - NFL HD
-https://chatgpt.hereisman.net/playlist/63034/load-playlist
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Raiders%20vs%20Bronco.jpg" group-title="Cricfy", Raiders vs Bronco - NFL HD
+https://chatgpt.hereisman.net/playlist/63093/load-playlist.m3u8
 
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Packers%20vs%20Dolphin.jpg" group-title="Cricfy", Packers vs Dolphin - NFL (S-2)
-https://chatgpt.hereisman.net/playlist/63035/load-playlist&.m3u8
-
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Panthers%20vs%20Bengal.jpg" group-title="Cricfy", Panthers vs Bengal - NFL GAMEPASS FHD
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=05e8ba50b867b2717f904c1f983337ac:ca563d583d9a2b9acea48a2f771e2b26
-https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/kavdr9d0ww/out/v1/e4e095afdddb4e2d87c9f6c711a92b98/cenc.mpd
-
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Panthers%20vs%20Bengal.jpg" group-title="Cricfy", Panthers vs Bengal - NFL HD
-https://chatgpt.hereisman.net/playlist/63039/load-playlist
-
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Panthers%20vs%20Bengal.jpg" group-title="Cricfy", Panthers vs Bengal - NFL (S-2)
-https://chatgpt.hereisman.net/playlist/63038/load-playlist
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Raiders%20vs%20Bronco.jpg" group-title="Cricfy", Raiders vs Bronco - NFL (S-2)
+https://chatgpt.hereisman.net/playlist/63094/load-playlist
 
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Rams%20vs%20Cowboy.jpg" group-title="Cricfy", Rams vs Cowboy - SporTV 2 BR
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=9009b7189e3e68cc09d17811f2beb55a:dd3f96a94c909da48ff40c92aabf8cf3
 https://otte.live.fly.ww.aiv-cdn.net/gru-nitro/live/clients/dash/enc/4yiko4it8k/out/v1/b77dd424c745443aba2f3f88d418f797/cenc-sd.mpd
 
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Raptors%20vs%20Rocket.jpg" group-title="Cricfy", Raptors vs Rocket - TSN SPORTS FHD
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Rams%20vs%20Cowboy.jpg" group-title="Cricfy", Rams vs Cowboy - NFL HD
+https://chatgpt.hereisman.net/playlist/63095/load-playlist.m3u8
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Rams%20vs%20Cowboy.jpg" group-title="Cricfy", Rams vs Cowboy - NFL (S-2)
+https://chatgpt.hereisman.net/playlist/63096/load-playlist.m3u8
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Los%20Angeles%20Rams%20Vs%20Dallas%20Cowboys.jpg" group-title="Cricfy", Los Angeles Rams Vs Dallas Cowboys - SporTV BR - AQ
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=abc5b2883121012850ebda05b528c5ec:e5250924f4b738905f7163a0134587a7
-https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/ihys8nw4wv/out/v1/fde190f369484bc6b6117cc16cd82a9f/cenc.mpd
+#KODIPROP:inputstream.adaptive.license_key=9009b7189e3e68cc09d17811f2beb55a:dd3f96a94c909da48ff40c92aabf8cf3
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/4yiko4it8k/out/v1/b77dd424c745443aba2f3f88d418f797/cenc-sd.mpd
 
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Steelers%20vs%20Raven.jpg" group-title="Cricfy", Steelers vs Raven - NFL GAMEPASS FHD
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/New%20Zealand%20Women%20Vs%20Bangladesh%20Women.jpg" group-title="Cricfy", New Zealand Women Vs Bangladesh Women - SonyLiv
+https://sonymtmnew-akamaized.pages.dev/hls/live/2037143/Criclive1712/ENG/master.m3u8
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/New%20Zealand%20Women%20Vs%20Bangladesh%20Women.jpg" group-title="Cricfy", New Zealand Women Vs Bangladesh Women - TNT SPORTS 2 - AQ
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=b646ab71b720aa0b4e67a7c9306e9e57:157d96bb3c9ad25626bfb7f770cbd9ec
-https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/g29ozb46vw/out/v1/f8252e5b35e14ccea40f4300ed0d0b30/cenc.mpd
+#KODIPROP:inputstream.adaptive.license_key=f3df7843080ae743bf865dc5fdf64c68:567c863bc12eb74788ea74888c042e1b
+https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/puehlftk5j/out/v1/f7f0da1ee112481ca0024e6d4dd97f4a/cenc.mpd
 
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Steelers%20vs%20Raven.jpg" group-title="Cricfy", Steelers vs Raven - NFL HD
-https://chatgpt.hereisman.net/playlist/63050/load-playlist
-
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Steelers%20vs%20Raven.jpg" group-title="Cricfy", Steelers vs Raven - NFL (S-2)
-https://chatgpt.hereisman.net/playlist/63049/load-playlist
-
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Texans%20vs%20Jaguar.jpg" group-title="Cricfy", Texans vs Jaguar - NFL GAMEPASS FHD
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/New%20Zealand%20Women%20Vs%20Bangladesh%20Women.jpg" group-title="Cricfy", New Zealand Women Vs Bangladesh Women - TNT SPORTS 4 - AQ
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=118c9199d68328e3c7749363eed4d67a:3fb7da4acf3bafde89c54d81a46b74c1
-https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/q4yvu7t4cp/out/v1/f53de8e45b044d8f869cd0b2b19a150b/cenc.mpd
-
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Texans%20vs%20Jaguar.jpg" group-title="Cricfy", Texans vs Jaguar - SporTV 3 BR
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=902e5ec0e3d05e665daa32fc23f4f59e:7b2322a273843921a43e2c61dac7cae3
-https://otte.live.fly.ww.aiv-cdn.net/gru-nitro/live/clients/dash/enc/6otiglnptp/out/v1/add7499679b0422cb6791f7701f95ecc/cenc.mpd
-
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Texans%20vs%20Jaguar.jpg" group-title="Cricfy", Texans vs Jaguar - NFL HD
-https://chatgpt.hereisman.net/playlist/63044/load-playlist
-
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Texans%20vs%20Jaguar.jpg" group-title="Cricfy", Texans vs Jaguar - NFL HD (S-2)
-https://chatgpt.hereisman.net/playlist/63043/load-playlist
-
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Titans%20vs%20Colt.jpg" group-title="Cricfy", Titans vs Colt - NFL GAMEPASS FHD
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=e50aff6d1dd1cdab43cfdb4fb07b9a0b:1e6c3613e9b9e0c6c575d6fa2986c187
-https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/csbix1jcyp/out/v1/6165c627202e4692b14985c8ac28df01/cenc.mpd
-
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Titans%20vs%20Colt.jpg" group-title="Cricfy", Titans vs Colt - NFL HD
-https://chatgpt.hereisman.net/playlist/63058/load-playlist
-
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Titans%20vs%20Colt.jpg" group-title="Cricfy", Titans vs Colt - NFL (S-2)
-https://chatgpt.hereisman.net/playlist/63057/load-playlist
-
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Carolina%20Panthers%20Vs%20Cincinnati%20Bengals.jpg" group-title="Cricfy", Carolina Panthers Vs Cincinnati Bengals - NFL GAMEPASS - AQ
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=05e8ba50b867b2717f904c1f983337ac:ca563d583d9a2b9acea48a2f771e2b26
-https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/kavdr9d0ww/out/v1/e4e095afdddb4e2d87c9f6c711a92b98/cenc.mpd
-
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Green%20Bay%20Packers%20Vs%20Miami%20Dolphins.jpg" group-title="Cricfy", Green Bay Packers Vs Miami Dolphins - NFL GAMEPASS - AQ
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=c85c0a5e9cdaebbc79692449860be33d:581436a3b40a2fe9fbdef1ff87c3ca2c
-https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/9ujeozwr13/out/v1/d99993fc4e8a4ad486bc2fcfa27800df/cenc.mpd
-
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Houston%20Texans%20Vs%20Jacksonville%20Jaguars.jpg" group-title="Cricfy", Houston Texans Vs Jacksonville Jaguars - NFL GAMEPASS - AQ
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=118c9199d68328e3c7749363eed4d67a:3fb7da4acf3bafde89c54d81a46b74c1
-https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/q4yvu7t4cp/out/v1/f53de8e45b044d8f869cd0b2b19a150b/cenc.mpd
-
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/New%20York%20Giants%20Vs%20Cleveland%20Browns.jpg" group-title="Cricfy", New York Giants Vs Cleveland Browns - NFL GAMEPASS - AQ
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=1dc0b31513995035cff3bdc8e3485ee5:3367236d04e4dd99b4109c73fbd92f18
-https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/4b5y9ozrhi/out/v1/54a727a9381b424593f4aace20ccc63b/cenc.mpd
-
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Pittsburgh%20Steelers%20Vs%20Baltimore%20Ravens.jpg" group-title="Cricfy", Pittsburgh Steelers Vs Baltimore Ravens - NFL GAMEPASS - AQ
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=b646ab71b720aa0b4e67a7c9306e9e57:157d96bb3c9ad25626bfb7f770cbd9ec
-https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/g29ozb46vw/out/v1/f8252e5b35e14ccea40f4300ed0d0b30/cenc.mpd
-
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Tampa%20Bay%20Buccaneers%20Vs%20New%20Orleans%20Saints.jpg" group-title="Cricfy", Tampa Bay Buccaneers Vs New Orleans Saints - NFL GAMEPASS - AQ
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=d337254506e7975095a6cf6b304fe110:b43bde85645e3ece95d9e01afbf71bd4
-https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/nesqude3as/out/v1/b3b8187c0f7b4a3ebabee1761bc089d2/cenc.mpd
-
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Tennessee%20Titans%20Vs%20Indianapolis%20Colts.jpg" group-title="Cricfy", Tennessee Titans Vs Indianapolis Colts - NFL GAMEPASS - AQ
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=e50aff6d1dd1cdab43cfdb4fb07b9a0b:1e6c3613e9b9e0c6c575d6fa2986c187
-https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/csbix1jcyp/out/v1/6165c627202e4692b14985c8ac28df01/cenc.mpd
-
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Washington%20Commanders%20Vs%20Atlanta%20Falcons.jpg" group-title="Cricfy", Washington Commanders Vs Atlanta Falcons - NFL GAMEPASS - AQ
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=9e3e56861728ad491720d7fac115c8cb:c8917a5f5dac35296b92307c00906e91
-https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/zpnih5t9yx/out/v1/d2c19471ac0141b5898b58ea52e4a029/cenc.mpd
-
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/FC%20Schalke%2004%20Vs%20Borussia%20M%27gladbach.jpg" group-title="Cricfy", FC Schalke 04 Vs Borussia M'gladbach - DAZN SPORTS - AQ
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=75126d45280348ca5f3bbc04df19f8af:be9d906311919f9d806ccecb76309903
-https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/w5xh545x5y/out/v1/b716c80fc1a4443c86ac10dda8f5949f/cenc.mpd
-
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Atalanta%20Vs%20SSC%20Napoli.jpg" group-title="Cricfy", Atalanta Vs SSC Napoli - DAZN SPORTS - AQ
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=be173377ce390f3018572aa529a512e1:aef5627da801345672281aa0c63b5d09
-https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ioxm1c83m9/out/v1/d3dcc20f4b144ab2ad1077256bef36dd/cenc.mpd
-
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Atalanta%20Vs%20SSC%20Napoli.jpg" group-title="Cricfy", Atalanta Vs SSC Napoli - PARAMOUNT+ - AQ
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=766f423d103ead27728ae22f8a3eea49:287de9a34b96831bed14b5546d36d6b3
-https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/s37ojwbf5e/out/v1/94e615b29bb94706a5e26d6cb46660a3/cenc.mpd
-
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Atalanta%20Vs%20SSC%20Napoli.jpg" group-title="Cricfy", Atalanta Vs SSC Napoli - FUBO SPORTS - AQ
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=503e7f828a8abf76a771cc5e20b1b190:966b4760a3964153da5d0cf5f7317b82
-https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/eygaomv4pa/out/v1/312cb5388cd94f7c9c257e86819368e0/cenc.mpd
-
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Deportivo%20de%20A%20Coru%C3%B1a%20Vs%20Real%20Madrid.jpg" group-title="Cricfy", Deportivo de A Coruña Vs Real Madrid - DAZN SPORTS - AQ
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=4c5683e5a7665d851de41c329433c219:29439cad2620c015cc95a2170f30c88c
-https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/so0cjrak5o/out/v1/be81f8641b4f4d32bc5479c48b29d963/cenc.mpd
-
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Deportivo%20de%20A%20Coru%C3%B1a%20Vs%20Real%20Madrid.jpg" group-title="Cricfy", Deportivo de A Coruña Vs Real Madrid - TAPMAD - AQ
-https://tencent-cdn.tapmad.com/v1/01a145abfb3a1ea540a81c2b41b751/01a145ae0ac115fc600b1e3e9683da/main.m3u8
+#KODIPROP:inputstream.adaptive.license_key=fa34fa8c90336dd528c7a23871cad1fe:552a78d1aeb74f1650d68255c5749408
+https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/tdijwiga2k/out/v1/f5fde318678f4f7583bf27b7231bde1f/cenc.mpd
 
