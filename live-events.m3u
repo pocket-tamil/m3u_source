@@ -1,186 +1,79 @@
 #EXTM3U
 
-#EXTINF:-1 tvg-id="1090560170_ENG" tvg-name="2nd ODI - 21 Dec 2026 [ENG]" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000031218/1797495350815945_NZ-W_vs_BAN-W_2nd-ODI_live_landscape_thumb.jpg" group-title="SonyLiv",2nd ODI - 21 Dec 2026 [ENG]
-https://sonydaime.akamaized.net/hls/live/2120300/Criclive2012/ENG/master.m3u8?hdnea=exp=1797875035~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=ffd0927e5db1cce4ab9dbfd13b2d02d5dfb69d3e38edfdd8ee8dd5ee8d1e8ac8
+#EXTINF:-1 tvg-id="4251658" tvg-name="Ganga Warriors Vs Bhagwanpur Heroes" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4251658_53191_GAW_BHW_FC-App.png" group-title="Fancode",Ganga Warriors Vs Bhagwanpur Heroes
+https://in-mc-vod.fancode.com/mumbai/4251658_english_hls_50a1940f5016129_1ta-di_h264/1080p.m3u8
 
-#EXTINF:-1 tvg-id="4250960" tvg-name="New Zealand Vs Australia" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/Australia-vs-New-Zealand-Test-Series-webl_1797415968505.png" group-title="Fancode",New Zealand Vs Australia
-https://in-mc-vod.fancode.com/mumbai/4250960_english_hls_f92c6d849d91969_2ta-di_h264/1080p.m3u8
-
-#EXTINF:-1 tvg-id="4249539" tvg-name="Tasmania Women Vs Victoria Women" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4249539_53075_TAS-W_VCT-W_fc-web.jpg" group-title="Fancode",Tasmania Women Vs Victoria Women
-https://in-mc-vod.fancode.com/mumbai/4249539_english_hls_9d9f3a5d7578273_1ta-di_h264/1080p.m3u8
-
-#EXTINF:-1 tvg-id="4251200" tvg-name="Canada Vs Uganda" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4251200_53172_CAN_UGA_FC-App.png" group-title="Fancode",Canada Vs Uganda
-https://in-mc-vod.fancode.com/mumbai/4251200_english_hls_fc7962e09763969_1ta-di_h264/1080p.m3u8
-
-#EXTINF:-1 tvg-id="4251201" tvg-name="Nepal Vs Kuwait" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4251201_53172_NEP_KUW_FC-App.png" group-title="Fancode",Nepal Vs Kuwait
-https://in-mc-vod.fancode.com/mumbai/4251201_english_hls_1578ab36d687449_1ta-di_h264/1080p.m3u8
-
-#EXTINF:-1 tvg-id="B0HPMK3QCS" tvg-name="New Zealand tour of Australia 2026-27 - 2nd Test - Australia vs New Zealand" tvg-logo="https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.12b18962-e63d-462f-a25f-3a6e7a6c2c79/11/BOXART-16X9/en-US._UR1920,1080_.jpeg" group-title="Willow",New Zealand tour of Australia 2026-27 - 2nd Test - Australia vs New Zealand
+#EXTINF:-1 tvg-id="B0HRMD58Q9" tvg-name="Big Bash League 2026-27 - 8th Match - Melbourne Stars vs Brisbane Heat" tvg-logo="https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.c3845246-ea2f-4076-850b-61b23df58a97/2/BOXART-16X9/en-US._UR1920,1080_.jpeg" group-title="Willow",Big Bash League 2026-27 - 8th Match - Melbourne Stars vs Brisbane Heat
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=804d9f965f24d87f0e6d37312ef7a9dc:4985f8259eceda7a4fd9c29670990b71
-https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/aobrv1pefk/out/v1/cdd72704b2d24176a1a6067502444880/cenc.mpd
+#KODIPROP:inputstream.adaptive.license_key=00ba1246b8dc4783fb36511dc0333e1f:0626f88483f3aec1592f4ef815b92ebc
+https://dash-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/ofvvguo95r/out/v1/ba44a38786294251a32bc59dcc215d2c/cenc.mpd
 
-#EXTINF:-1 tvg-id="B0HSY17QGS" tvg-name="WPT Prime Championship Final Table" tvg-logo="https://images-na.ssl-images-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/S/le-target-images-prod/amzn1.dv.gti.5e04c92f-2438-448d-9efa-7feafd79b1f7/6/BOXART-16X9/en-US._UR1920,1080_CLs%7C1920,1080%7C/G/bundle/BottomRightCardGradient16x9.png,/G/01/digital/video/merch/subs/benefit-id/a-f/freewithads/logos/channels-logo-white.png%7C0,0,1920,1080+0,0,1920,1080+1578,847,263,156_kv053498f62d21803ffcbf28da234cfe9f_SX624_FMjpg_.jpeg" group-title="Prime Video",WPT Prime Championship Final Table
+#EXTINF:-1 tvg-id="B0HRMD58Q9" tvg-name="Big Bash League 2026-27 - 8th Match - Melbourne Stars vs Brisbane Heat" tvg-logo="https://images-na.ssl-images-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/S/le-target-images-prod/amzn1.dv.gti.c3845246-ea2f-4076-850b-61b23df58a97/2/BOXART-16X9/en-US._UR1920,1080_CLs%7C1920,1080%7C/G/bundle/BottomRightCardGradient16x9.png,/G/01/digital/video/merch/subs/benefit-id/s-z/willowtv/logos/channels-logo-white-stacked.png%7C0,0,1920,1080+0,0,1920,1080+1724,885,117,117_kvebed36e78eaa0330f200bb6045a52aca_SX624_FMjpg_.jpeg" group-title="Prime Video",Big Bash League 2026-27 - 8th Match - Melbourne Stars vs Brisbane Heat
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=72c30ce1b2f3afcb4bda73d25866c54f:d67e3b3dbe99e6693a56295e54d313e0
-https://a39live-emt-pv-ta-enf-amazon.akamaized.net/$T$2D3RhEOhAQWhBFgkYWY3NDZlZjAtYzM0OC00MGM1LWFjN2UtYTVhZWIzNjhiNjA0WIimAWpwcmltZXZpZGVvBBprPCUKBhprKF6KA2Zha2FtYWkCeChmaWQ6MDFhMjk1YjEtNGU2OS03NGQyLWJkNWYtZWRhYTZiM2UzZGZjGQE4oQWhAngzL2RqdXZvZjhhczIvb3V0L3YxL2M2NmYyMzQ3MTU0MTQzNDRhMDUyY2YyOWYzOTAxNmNkWCBi9GGYvwykJmZTXMDZ6fUkjf4YzAYY29gs5-wKuF-Caw/IAD/5918655e115844c2b6759d1937cce66c/v1/dash/791992545818/imdb_amagi_amzn1_dv_live_csid_6336badc-8cb2-43b0-8106-8e7dfe05ae41_us-east-1_iad_dash_h264/startover/clients/dash/manipulated-manifest-iad-prod/enc/djuvof8as2/out/v1/c66f234715414344a052cf29f39016cd/42650e56-2104-40af-aac2-a2b0f3004a90-cenc.mpd?aws.sessionId=5e642faf-5a42-4b1e-8f34-5e7501cc03e6
+#KODIPROP:inputstream.adaptive.license_key=00ba1246b8dc4783fb36511dc0333e1f:0626f88483f3aec1592f4ef815b92ebc
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ofvvguo95r/out/v1/ba44a38786294251a32bc59dcc215d2c/cenc.mpd
 
-#EXTINF:-1 tvg-id="B0HPMK3QCS" tvg-name="New Zealand tour of Australia 2026-27 - 2nd Test - Australia vs New Zealand" tvg-logo="https://images-na.ssl-images-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/S/le-target-images-prod/amzn1.dv.gti.12b18962-e63d-462f-a25f-3a6e7a6c2c79/11/BOXART-16X9/en-US._UR1920,1080_CLs%7C1920,1080%7C/G/bundle/BottomRightCardGradient16x9.png,/G/01/digital/video/merch/subs/benefit-id/s-z/willowtv/logos/channels-logo-white-stacked.png%7C0,0,1920,1080+0,0,1920,1080+1724,885,117,117_kvebed36e78eaa0330f200bb6045a52aca_SX624_FMjpg_.jpeg" group-title="Prime Video",New Zealand tour of Australia 2026-27 - 2nd Test - Australia vs New Zealand
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=804d9f965f24d87f0e6d37312ef7a9dc:4985f8259eceda7a4fd9c29670990b71
-https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/aobrv1pefk/out/v1/cdd72704b2d24176a1a6067502444880/cenc.mpd
-
-#EXTINF:-1 tvg-id="998446205" tvg-name="Arsenal vs Manchester United @rtxcric" tvg-logo="https://img1.hotstarext.com/image/upload/sources/r1/cms/prod/2106/1797678122106-h" group-title="Hotstar", ENGLISH 4K 15Mbps 24H
-#HS-CID:1540089825
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=4656dd1b69e7407da4ef53a661320000:8c1acba5169845cb970c1ad9df9b7111
-#EXTVLCOPT:http-user-agent=Hotstar;in.startv.hotstar/25.02.24.8.11169@rtxcric(Android/15)
-#EXTVLCOPT:http-referrer=https://www.hotstar.com/
+#EXTINF:-1 tvg-id="9948127345" tvg-name="BBS13: 24X7 Stream [Deferred] @rtxcric" tvg-logo="https://img1.hotstarext.com/image/upload/sources/r1/cms/prod/5282/1788795265282-h" group-title="Hotstar", KANNADA FHD 4.8Mbps 30M
+#HS-CID:1271698294
+#EXTHTTP:{"Origin":"https://www.hotstar.com","Referer":"https://www.hotstar.com/"}
 #EXTVLCOPT:http-extra-headers=Origin: https://www.hotstar.com
-#EXTVLCOPT:http-cookie=hdntl=exp=1797828007~acl=%2f*~id=c1462410e68a7b575f62aaa81324cf6a~data=hdntl~hmac=33491c6eeb947ccfa792beac7598bd59f3f9962bbcfd92949ca2a4ffded0a52f
-#EXTHTTP:{"Origin":"https://www.hotstar.com","Referer":"https://www.hotstar.com/","Cookie":"hdntl=exp=1797828007~acl=%2f*~id=c1462410e68a7b575f62aaa81324cf6a~data=hdntl~hmac=33491c6eeb947ccfa792beac7598bd59f3f9962bbcfd92949ca2a4ffded0a52f"}
-https://live09p.hotstar.com/mp2/inallow-epl-2026-27-1540089825/01280cfbb4ed4ff6bdafc03da5a97851/index.mpd?|cookie=hdntl=exp=1797828007~acl=%2f*~id=c1462410e68a7b575f62aaa81324cf6a~data=hdntl~hmac=33491c6eeb947ccfa792beac7598bd59f3f9962bbcfd92949ca2a4ffded0a52f&referer=https://www.hotstar.com/&origin=https://www.hotstar.com&user-agent=Hotstar;in.startv.hotstar/25.02.24.8.11169@ambanikabosda(Android/15)&drmScheme=clearkey&drmLicense=4656dd1b69e7407da4ef53a661320000:8c1acba5169845cb970c1ad9df9b7111
-
-#EXTINF:-1 tvg-id="2301211045" tvg-name="Arsenal vs Manchester United @rtxcric" tvg-logo="https://img1.hotstarext.com/image/upload/sources/r1/cms/prod/2106/1797678122106-h" group-title="Hotstar", ENGLISH FHD 4Mbps 24H
-#HS-CID:1540089825
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=4656dd1b69e7407da4ef53a661320000:8c1acba5169845cb970c1ad9df9b7111
-#EXTVLCOPT:http-user-agent=Hotstar;in.startv.hotstar/25.02.24.8.11169@rtxcric(Android/15)
 #EXTVLCOPT:http-referrer=https://www.hotstar.com/
-#EXTVLCOPT:http-extra-headers=Origin: https://www.hotstar.com
-#EXTVLCOPT:http-cookie=hdntl=exp=1797828007~acl=%2f*~id=c1462410e68a7b575f62aaa81324cf6a~data=hdntl~hmac=33491c6eeb947ccfa792beac7598bd59f3f9962bbcfd92949ca2a4ffded0a52f
-#EXTHTTP:{"Origin":"https://www.hotstar.com","Referer":"https://www.hotstar.com/","Cookie":"hdntl=exp=1797828007~acl=%2f*~id=c1462410e68a7b575f62aaa81324cf6a~data=hdntl~hmac=33491c6eeb947ccfa792beac7598bd59f3f9962bbcfd92949ca2a4ffded0a52f"}
-https://live09p.hotstar.com/mp1/inallow-epl-2026-27-1540089825/d1bddb24df4546b09bb3cf95f717dacb/index.mpd?aws.manifestfilter=video_height:0-1080|cookie=hdntl=exp=1797828007~acl=%2f*~id=c1462410e68a7b575f62aaa81324cf6a~data=hdntl~hmac=33491c6eeb947ccfa792beac7598bd59f3f9962bbcfd92949ca2a4ffded0a52f&referer=https://www.hotstar.com/&origin=https://www.hotstar.com&user-agent=Hotstar;in.startv.hotstar/25.02.24.8.11169@ambanikabosda(Android/15)&drmScheme=clearkey&drmLicense=4656dd1b69e7407da4ef53a661320000:8c1acba5169845cb970c1ad9df9b7111
-
-#EXTINF:-1 tvg-id="5366523145" tvg-name="Arsenal vs Manchester United @rtxcric" tvg-logo="https://img1.hotstarext.com/image/upload/sources/r1/cms/prod/2106/1797678122106-h" group-title="Hotstar", HINDI FHD 4Mbps 24H
-#HS-CID:1540089825
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=4656dd1b69e7407da4ef53a661320000:8c1acba5169845cb970c1ad9df9b7111
 #EXTVLCOPT:http-user-agent=Hotstar;in.startv.hotstar/25.02.24.8.11169@rtxcric(Android/15)
-#EXTVLCOPT:http-referrer=https://www.hotstar.com/
-#EXTVLCOPT:http-extra-headers=Origin: https://www.hotstar.com
-#EXTVLCOPT:http-cookie=hdntl=exp=1797828007~acl=%2f*~id=c1462410e68a7b575f62aaa81324cf6a~data=hdntl~hmac=33491c6eeb947ccfa792beac7598bd59f3f9962bbcfd92949ca2a4ffded0a52f
-#EXTHTTP:{"Origin":"https://www.hotstar.com","Referer":"https://www.hotstar.com/","Cookie":"hdntl=exp=1797828007~acl=%2f*~id=c1462410e68a7b575f62aaa81324cf6a~data=hdntl~hmac=33491c6eeb947ccfa792beac7598bd59f3f9962bbcfd92949ca2a4ffded0a52f"}
-https://live09p.hotstar.com/mp2/inallow-epl-2026-27-1540089825/02c26f85688f4ac39716c2e0c7b7f407/index.mpd?aws.manifestfilter=video_height:0-1080|cookie=hdntl=exp=1797828007~acl=%2f*~id=c1462410e68a7b575f62aaa81324cf6a~data=hdntl~hmac=33491c6eeb947ccfa792beac7598bd59f3f9962bbcfd92949ca2a4ffded0a52f&referer=https://www.hotstar.com/&origin=https://www.hotstar.com&user-agent=Hotstar;in.startv.hotstar/25.02.24.8.11169@ambanikabosda(Android/15)&drmScheme=clearkey&drmLicense=4656dd1b69e7407da4ef53a661320000:8c1acba5169845cb970c1ad9df9b7111
+https://live13mp.hotstar.com/out/v1/kan/1540082125_kannada_eaa18dac/incagbsgallow-biggboss-kan-2026_hls_unencrypted/master-ap.m3u8?a=ns&hdnea=exp=1797856670~acl=/out/v1/kan/1540082125_kannada_eaa18dac/incagbsgallow-biggboss-kan-2026_hls_unencrypted/**~data=ip=USr9Wr6ZH2tAkIXWuYMYEm-userid=uqXAnB3Y3k4LRQcKQOLZ4my8B4c3xsx5psb7lqouqMii-did=UT1OppNgCmBvQy0UQKt6MWaysngjVD8imX1v6xjnIXge-cc=in-bl=jhs-sp=HotstarBundle-ctype=show_live-de=6-pl=androidtv-ap=24.04.19.6-ut=paid-ttl=1800-type=paid-raf=1797855470-~hmac=22995b378f38acfe6f77afbcb398c040627686e7a677bf3be91f31eebfa29c65
 
-#EXTINF:-1 tvg-id="4117949483" tvg-name="Arsenal vs Manchester United @rtxcric" tvg-logo="https://img1.hotstarext.com/image/upload/sources/r1/cms/prod/2106/1797678122106-h" group-title="Hotstar", MALAYALAM FHD 4Mbps 24H
-#HS-CID:1540089825
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=4656dd1b69e7407da4ef53a661320000:8c1acba5169845cb970c1ad9df9b7111
+#EXTINF:-1 tvg-id="2144023847" tvg-name="Ahmedabad Lions vs Bengaluru Strikers @rtxcric" tvg-logo="https://img1.hotstarext.com/image/upload/sources/r1/cms/prod/4597/1797763614597-h" group-title="Hotstar", HINDI FHD 6Mbps 24H
+#HS-CID:1540089422
+#EXTHTTP:{"Origin":"https://www.hotstar.com","Referer":"https://www.hotstar.com/"}
+#EXTVLCOPT:http-extra-headers=Origin: https://www.hotstar.com
+#EXTVLCOPT:http-referrer=https://www.hotstar.com/
 #EXTVLCOPT:http-user-agent=Hotstar;in.startv.hotstar/25.02.24.8.11169@rtxcric(Android/15)
-#EXTVLCOPT:http-referrer=https://www.hotstar.com/
-#EXTVLCOPT:http-extra-headers=Origin: https://www.hotstar.com
-#EXTVLCOPT:http-cookie=hdntl=exp=1797828007~acl=%2f*~id=c1462410e68a7b575f62aaa81324cf6a~data=hdntl~hmac=33491c6eeb947ccfa792beac7598bd59f3f9962bbcfd92949ca2a4ffded0a52f
-#EXTHTTP:{"Origin":"https://www.hotstar.com","Referer":"https://www.hotstar.com/","Cookie":"hdntl=exp=1797828007~acl=%2f*~id=c1462410e68a7b575f62aaa81324cf6a~data=hdntl~hmac=33491c6eeb947ccfa792beac7598bd59f3f9962bbcfd92949ca2a4ffded0a52f"}
-https://live09p.hotstar.com/mp2/inallow-epl-2026-27-1540089825/d81b792177154fb1bf5f28d753310b86/index.mpd?aws.manifestfilter=video_height:0-1080|cookie=hdntl=exp=1797828007~acl=%2f*~id=c1462410e68a7b575f62aaa81324cf6a~data=hdntl~hmac=33491c6eeb947ccfa792beac7598bd59f3f9962bbcfd92949ca2a4ffded0a52f&referer=https://www.hotstar.com/&origin=https://www.hotstar.com&user-agent=Hotstar;in.startv.hotstar/25.02.24.8.11169@ambanikabosda(Android/15)&drmScheme=clearkey&drmLicense=4656dd1b69e7407da4ef53a661320000:8c1acba5169845cb970c1ad9df9b7111
+https://live14p.hotstar.com/hls/live/2123156/inallow-ispl-2026/hin/1540089422/15mindvrm01f405ebab5dd945a3a35304e121d7f15c21december2026/master_ap.m3u8?a=ns&hdnea=exp=1797941253~acl=/hls/live/2123156/inallow-ispl-2026/hin/1540089422/15mindvrm01f405ebab5dd945a3a35304e121d7f15c21december2026/master_ap*~data=ip=USr9Wr6ZH2tAkIXWuYMYEm-userid=7i5zZGPN5WAseQMiuLpqtokRaC0rOkHRJNbJO2H9dM8p-did=haLnviur9KEMa7sFcrQMwRcnzKoo2Nq4zZ9uTfT8hqCp-cc=in-bl=jhs-sp=HotstarBundle-ctype=sport_live-de=7-pl=androidtv-ap=26.12.04.5-ut=paid-ttl=86400-type=free-~hmac=e00aa5cacb7ab583ad126c293a447febb33c2e9f5f03eca30aa7ad9a7829c41d
 
-#EXTINF:-1 tvg-id="1939519503" tvg-name="Arsenal vs Manchester United @rtxcric" tvg-logo="https://img1.hotstarext.com/image/upload/sources/r1/cms/prod/2106/1797678122106-h" group-title="Hotstar", BENGALI FHD 4Mbps 24H
-#HS-CID:1540089825
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=4656dd1b69e7407da4ef53a661320000:8c1acba5169845cb970c1ad9df9b7111
+#EXTINF:-1 tvg-id="3646865406" tvg-name="Ahmedabad Lions vs Bengaluru Strikers @rtxcric" tvg-logo="https://img1.hotstarext.com/image/upload/sources/r1/cms/prod/4597/1797763614597-h" group-title="Hotstar", TAMIL FHD 6Mbps 24H
+#HS-CID:1540089422
+#EXTHTTP:{"Origin":"https://www.hotstar.com","Referer":"https://www.hotstar.com/"}
+#EXTVLCOPT:http-extra-headers=Origin: https://www.hotstar.com
+#EXTVLCOPT:http-referrer=https://www.hotstar.com/
 #EXTVLCOPT:http-user-agent=Hotstar;in.startv.hotstar/25.02.24.8.11169@rtxcric(Android/15)
-#EXTVLCOPT:http-referrer=https://www.hotstar.com/
-#EXTVLCOPT:http-extra-headers=Origin: https://www.hotstar.com
-#EXTVLCOPT:http-cookie=hdntl=exp=1797828007~acl=%2f*~id=c1462410e68a7b575f62aaa81324cf6a~data=hdntl~hmac=33491c6eeb947ccfa792beac7598bd59f3f9962bbcfd92949ca2a4ffded0a52f
-#EXTHTTP:{"Origin":"https://www.hotstar.com","Referer":"https://www.hotstar.com/","Cookie":"hdntl=exp=1797828007~acl=%2f*~id=c1462410e68a7b575f62aaa81324cf6a~data=hdntl~hmac=33491c6eeb947ccfa792beac7598bd59f3f9962bbcfd92949ca2a4ffded0a52f"}
-https://live09p.hotstar.com/mp2/inallow-epl-2026-27-1540089825/786c197775f64f189c87da113225e0e1/index.mpd?aws.manifestfilter=video_height:0-1080|cookie=hdntl=exp=1797828007~acl=%2f*~id=c1462410e68a7b575f62aaa81324cf6a~data=hdntl~hmac=33491c6eeb947ccfa792beac7598bd59f3f9962bbcfd92949ca2a4ffded0a52f&referer=https://www.hotstar.com/&origin=https://www.hotstar.com&user-agent=Hotstar;in.startv.hotstar/25.02.24.8.11169@ambanikabosda(Android/15)&drmScheme=clearkey&drmLicense=4656dd1b69e7407da4ef53a661320000:8c1acba5169845cb970c1ad9df9b7111
+https://live14p.hotstar.com/hls/live/2123138/inallow-ispl-2026/tam/1540089422/15mindvrm01f405ebab5dd945a3a35304e121d7f15c21december2026/master_ap.m3u8?a=ns&hdnea=exp=1797941257~acl=/hls/live/2123138/inallow-ispl-2026/tam/1540089422/15mindvrm01f405ebab5dd945a3a35304e121d7f15c21december2026/master_ap*~data=ip=USr9Wr6ZH2tAkIXWuYMYEm-userid=7i5zZGPN5WAseQMiuLpqtokRaC0rOkHRJNbJO2H9dM8p-did=haLnviur9KEMa7sFcrQMwRcnzKoo2Nq4zZ9uTfT8hqCp-cc=in-bl=jhs-sp=HotstarBundle-ctype=sport_live-de=7-pl=androidtv-ap=24.02.21.3-ut=paid-ttl=86400-type=free-~hmac=b0263f1abd5775285008824c3f1a0275acb4eac6baeab9255d443f1cd4ff33c9
 
-#EXTINF:-1 tvg-id="1954231419" tvg-name="Arsenal vs Manchester United @rtxcric" tvg-logo="https://img1.hotstarext.com/image/upload/sources/r1/cms/prod/2106/1797678122106-h" group-title="Hotstar", CABLECAM FHD 4Mbps 24H
-#HS-CID:1540089825
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=4656dd1b69e7407da4ef53a661320000:8c1acba5169845cb970c1ad9df9b7111
+#EXTINF:-1 tvg-id="4672565435" tvg-name="Ahmedabad Lions vs Bengaluru Strikers @rtxcric" tvg-logo="https://img1.hotstarext.com/image/upload/sources/r1/cms/prod/4597/1797763614597-h" group-title="Hotstar", MARATHI FHD 6Mbps 24H
+#HS-CID:1540089422
+#EXTHTTP:{"Origin":"https://www.hotstar.com","Referer":"https://www.hotstar.com/"}
+#EXTVLCOPT:http-extra-headers=Origin: https://www.hotstar.com
+#EXTVLCOPT:http-referrer=https://www.hotstar.com/
 #EXTVLCOPT:http-user-agent=Hotstar;in.startv.hotstar/25.02.24.8.11169@rtxcric(Android/15)
-#EXTVLCOPT:http-referrer=https://www.hotstar.com/
-#EXTVLCOPT:http-extra-headers=Origin: https://www.hotstar.com
-#EXTVLCOPT:http-cookie=hdntl=exp=1797828007~acl=%2f*~id=c1462410e68a7b575f62aaa81324cf6a~data=hdntl~hmac=33491c6eeb947ccfa792beac7598bd59f3f9962bbcfd92949ca2a4ffded0a52f
-#EXTHTTP:{"Origin":"https://www.hotstar.com","Referer":"https://www.hotstar.com/","Cookie":"hdntl=exp=1797828007~acl=%2f*~id=c1462410e68a7b575f62aaa81324cf6a~data=hdntl~hmac=33491c6eeb947ccfa792beac7598bd59f3f9962bbcfd92949ca2a4ffded0a52f"}
-https://live09p.hotstar.com/mp1/inallow-epl-2026-27-1540089825/a7b9e4834097426d8a3ef5e6e0358cc7/index.mpd?aws.manifestfilter=video_height:0-1080|cookie=hdntl=exp=1797828007~acl=%2f*~id=c1462410e68a7b575f62aaa81324cf6a~data=hdntl~hmac=33491c6eeb947ccfa792beac7598bd59f3f9962bbcfd92949ca2a4ffded0a52f&referer=https://www.hotstar.com/&origin=https://www.hotstar.com&user-agent=Hotstar;in.startv.hotstar/25.02.24.8.11169@ambanikabosda(Android/15)&drmScheme=clearkey&drmLicense=4656dd1b69e7407da4ef53a661320000:8c1acba5169845cb970c1ad9df9b7111
+https://live15p.hotstar.com/hls/live/2123216/inallow-ispl-2026/mar/1540089422/15mindvrm01f405ebab5dd945a3a35304e121d7f15c21december2026/master_ap.m3u8?a=ns&hdnea=exp=1797941254~acl=/hls/live/2123216/inallow-ispl-2026/mar/1540089422/15mindvrm01f405ebab5dd945a3a35304e121d7f15c21december2026/master_ap*~data=ip=USr9Wr6ZH2tAkIXWuYMYEm-userid=7i5zZGPN5WAseQMiuLpqtokRaC0rOkHRJNbJO2H9dM8p-did=haLnviur9KEMa7sFcrQMwRcnzKoo2Nq4zZ9uTfT8hqCp-cc=in-bl=jhs-sp=HotstarBundle-ctype=sport_live-de=7-pl=androidtv-ap=26.09.08.8-ut=paid-ttl=86400-type=free-~hmac=f1777d935ea2bdd2b72a3b88a240f5c35637d0222975a24c0b1f816576e545b5
 
-#EXTINF:-1 tvg-id="1487477666" tvg-name="Arsenal vs Manchester United @rtxcric" tvg-logo="https://img1.hotstarext.com/image/upload/sources/r1/cms/prod/2106/1797678122106-h" group-title="Hotstar", DATAZONE FHD 4Mbps 24H
-#HS-CID:1540089825
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=4656dd1b69e7407da4ef53a661320000:8c1acba5169845cb970c1ad9df9b7111
+#EXTINF:-1 tvg-id="8272700221" tvg-name="Ahmedabad Lions vs Bengaluru Strikers @rtxcric" tvg-logo="https://img1.hotstarext.com/image/upload/sources/r1/cms/prod/4597/1797763614597-h" group-title="Hotstar", BHOJPURI FHD 6Mbps 24H
+#HS-CID:1540089422
+#EXTHTTP:{"Origin":"https://www.hotstar.com","Referer":"https://www.hotstar.com/"}
+#EXTVLCOPT:http-extra-headers=Origin: https://www.hotstar.com
+#EXTVLCOPT:http-referrer=https://www.hotstar.com/
 #EXTVLCOPT:http-user-agent=Hotstar;in.startv.hotstar/25.02.24.8.11169@rtxcric(Android/15)
-#EXTVLCOPT:http-referrer=https://www.hotstar.com/
-#EXTVLCOPT:http-extra-headers=Origin: https://www.hotstar.com
-#EXTVLCOPT:http-cookie=hdntl=exp=1797828007~acl=%2f*~id=c1462410e68a7b575f62aaa81324cf6a~data=hdntl~hmac=33491c6eeb947ccfa792beac7598bd59f3f9962bbcfd92949ca2a4ffded0a52f
-#EXTHTTP:{"Origin":"https://www.hotstar.com","Referer":"https://www.hotstar.com/","Cookie":"hdntl=exp=1797828007~acl=%2f*~id=c1462410e68a7b575f62aaa81324cf6a~data=hdntl~hmac=33491c6eeb947ccfa792beac7598bd59f3f9962bbcfd92949ca2a4ffded0a52f"}
-https://live09p.hotstar.com/mp2/inallow-epl-2026-27-1540089825/ef36658a21504c9593f1942d833cd9d3/index.mpd?aws.manifestfilter=video_height:0-1080|cookie=hdntl=exp=1797828007~acl=%2f*~id=c1462410e68a7b575f62aaa81324cf6a~data=hdntl~hmac=33491c6eeb947ccfa792beac7598bd59f3f9962bbcfd92949ca2a4ffded0a52f&referer=https://www.hotstar.com/&origin=https://www.hotstar.com&user-agent=Hotstar;in.startv.hotstar/25.02.24.8.11169@ambanikabosda(Android/15)&drmScheme=clearkey&drmLicense=4656dd1b69e7407da4ef53a661320000:8c1acba5169845cb970c1ad9df9b7111
+https://live13p.hotstar.com/hls/live/2123084/inallow-ispl-2026/bho/1540089422/15mindvrm01f405ebab5dd945a3a35304e121d7f15c21december2026/master_ap.m3u8?a=ns&hdnea=exp=1797941257~acl=/hls/live/2123084/inallow-ispl-2026/bho/1540089422/15mindvrm01f405ebab5dd945a3a35304e121d7f15c21december2026/master_ap*~data=ip=USr9Wr6ZH2tAkIXWuYMYEm-userid=7i5zZGPN5WAseQMiuLpqtokRaC0rOkHRJNbJO2H9dM8p-did=haLnviur9KEMa7sFcrQMwRcnzKoo2Nq4zZ9uTfT8hqCp-cc=in-bl=jhs-sp=HotstarBundle-ctype=sport_live-de=7-pl=androidtv-ap=24.08.22.5-ut=paid-ttl=86400-type=free-~hmac=79ee9a2e5a4cfb53961d168bc23bd2e31141bde28c275fbf047c0f146951c7a2
 
-#EXTINF:-1 tvg-id="8079555960" tvg-name="Arsenal vs Manchester United @rtxcric" tvg-logo="https://img1.hotstarext.com/image/upload/sources/r1/cms/prod/2106/1797678122106-h" group-title="Hotstar", HANGOUTS FHD 4Mbps 24H
-#HS-CID:1540089825
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=4656dd1b69e7407da4ef53a661320000:8c1acba5169845cb970c1ad9df9b7111
+#EXTINF:-1 tvg-id="1517874431" tvg-name="Jammu and Kashmir vs Hyderabad @rtxcric" tvg-logo="https://img1.hotstarext.com/image/upload/sources/r1/cms/prod/7338/1797765197338-h" group-title="Hotstar", HINDI FHD 30M
+#HS-CID:1540089902
+#EXTHTTP:{"Origin":"https://www.hotstar.com","Referer":"https://www.hotstar.com/"}
+#EXTVLCOPT:http-extra-headers=Origin: https://www.hotstar.com
+#EXTVLCOPT:http-referrer=https://www.hotstar.com/
 #EXTVLCOPT:http-user-agent=Hotstar;in.startv.hotstar/25.02.24.8.11169@rtxcric(Android/15)
-#EXTVLCOPT:http-referrer=https://www.hotstar.com/
-#EXTVLCOPT:http-extra-headers=Origin: https://www.hotstar.com
-#EXTVLCOPT:http-cookie=hdntl=exp=1797828007~acl=%2f*~id=c1462410e68a7b575f62aaa81324cf6a~data=hdntl~hmac=33491c6eeb947ccfa792beac7598bd59f3f9962bbcfd92949ca2a4ffded0a52f
-#EXTHTTP:{"Origin":"https://www.hotstar.com","Referer":"https://www.hotstar.com/","Cookie":"hdntl=exp=1797828007~acl=%2f*~id=c1462410e68a7b575f62aaa81324cf6a~data=hdntl~hmac=33491c6eeb947ccfa792beac7598bd59f3f9962bbcfd92949ca2a4ffded0a52f"}
-https://live09p.hotstar.com/mp2/inallow-epl-2026-27-1540089825/f16f07bf22eb483294500dff292be9ca/index.mpd?aws.manifestfilter=video_height:0-1080|cookie=hdntl=exp=1797828007~acl=%2f*~id=c1462410e68a7b575f62aaa81324cf6a~data=hdntl~hmac=33491c6eeb947ccfa792beac7598bd59f3f9962bbcfd92949ca2a4ffded0a52f&referer=https://www.hotstar.com/&origin=https://www.hotstar.com&user-agent=Hotstar;in.startv.hotstar/25.02.24.8.11169@ambanikabosda(Android/15)&drmScheme=clearkey&drmLicense=4656dd1b69e7407da4ef53a661320000:8c1acba5169845cb970c1ad9df9b7111
+https://live15p.hotstar.com/hls/live/2123165/inallow-vijayht-2026/hin/1540089902/15mindvrm029dc51938d751413893530aed5a0ecbb121december2026/master_ap.m3u8?a=ns&hdnea=exp=1797856671~acl=/hls/live/2123165/inallow-vijayht-2026/hin/1540089902/15mindvrm029dc51938d751413893530aed5a0ecbb121december2026/master_ap*~data=ip=USr9Wr6ZH2tAkIXWuYMYEm-userid=e0HpfQhxL30MocSKSUPKk9mZpUFIlZcghUdBjgYWC36J-did=u0VucvRy0M6RZ6TGjl2XqXy8GxuOCmTIFOcnKMOcnWsS-cc=in-bl=jhs-sp=HotstarPremiumSmp-ctype=sport_live-de=5-pl=androidtv-ap=24.06.12.1-ut=paid-ttl=1800-type=paid-raf=1797855471-~hmac=8708c4a42864eafaad36ccfe87b87bb30d57eec6b581999f8d76dece8e22b401
 
-#EXTINF:-1 tvg-id="3462259863" tvg-name="Arsenal vs Manchester United @rtxcric" tvg-logo="https://img1.hotstarext.com/image/upload/sources/r1/cms/prod/2106/1797678122106-h" group-title="Hotstar", HEROCAM FHD 4Mbps 24H
-#HS-CID:1540089825
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=4656dd1b69e7407da4ef53a661320000:8c1acba5169845cb970c1ad9df9b7111
+#EXTINF:-1 tvg-id="7659453697" tvg-name="Follow The Blues Live: Team India Press Conference @rtxcric" tvg-logo="https://img1.hotstarext.com/image/upload/sources/r1/cms/prod/4604/1797766404604-h" group-title="Hotstar", HINDI FHD 30M
+#HS-CID:1540090280
+#EXTHTTP:{"Origin":"https://www.hotstar.com","Referer":"https://www.hotstar.com/"}
+#EXTVLCOPT:http-extra-headers=Origin: https://www.hotstar.com
+#EXTVLCOPT:http-referrer=https://www.hotstar.com/
 #EXTVLCOPT:http-user-agent=Hotstar;in.startv.hotstar/25.02.24.8.11169@rtxcric(Android/15)
-#EXTVLCOPT:http-referrer=https://www.hotstar.com/
-#EXTVLCOPT:http-extra-headers=Origin: https://www.hotstar.com
-#EXTVLCOPT:http-cookie=hdntl=exp=1797828007~acl=%2f*~id=c1462410e68a7b575f62aaa81324cf6a~data=hdntl~hmac=33491c6eeb947ccfa792beac7598bd59f3f9962bbcfd92949ca2a4ffded0a52f
-#EXTHTTP:{"Origin":"https://www.hotstar.com","Referer":"https://www.hotstar.com/","Cookie":"hdntl=exp=1797828007~acl=%2f*~id=c1462410e68a7b575f62aaa81324cf6a~data=hdntl~hmac=33491c6eeb947ccfa792beac7598bd59f3f9962bbcfd92949ca2a4ffded0a52f"}
-https://live09p.hotstar.com/mp2/inallow-epl-2026-27-1540089825/7905002d696f40c1976818bedf958d99/index.mpd?aws.manifestfilter=video_height:0-1080|cookie=hdntl=exp=1797828007~acl=%2f*~id=c1462410e68a7b575f62aaa81324cf6a~data=hdntl~hmac=33491c6eeb947ccfa792beac7598bd59f3f9962bbcfd92949ca2a4ffded0a52f&referer=https://www.hotstar.com/&origin=https://www.hotstar.com&user-agent=Hotstar;in.startv.hotstar/25.02.24.8.11169@ambanikabosda(Android/15)&drmScheme=clearkey&drmLicense=4656dd1b69e7407da4ef53a661320000:8c1acba5169845cb970c1ad9df9b7111
+https://live13p.hotstar.com/hls/live/2116714/inallow-ftb-2025/hin/1540090280/15mindvrm0173bcd2be4e414206a1687e79590a16a921december2026/master_ap.m3u8?a=ns&hdnea=exp=1797856670~acl=/hls/live/2116714/inallow-ftb-2025/hin/1540090280/15mindvrm0173bcd2be4e414206a1687e79590a16a921december2026/master_ap*~data=ip=USr9Wr6ZH2tAkIXWuYMYEm-userid=H4UM0gLJL8xV2Rc2SGN4u7SGSHOzVyMZlgxHFJy7nDr5-did=yaVwF70TNEvFkgVHdlACi2gKoz1iwi3hkUlkHQVoBS5S-cc=in-bl=jhs-sp=HotstarSuper-ctype=show_live-de=3-pl=androidtv-ap=25.04.14.9-ut=paid-ttl=1800-type=paid-raf=1797855470-~hmac=e551fa2b6ce229267dcd0042ee542f298b4a4a696849329fea8c1dfb84c3ea47
 
-#EXTINF:-1 tvg-id="6865778444" tvg-name="Arsenal vs Manchester United @rtxcric" tvg-logo="https://img1.hotstarext.com/image/upload/sources/r1/cms/prod/2106/1797678122106-h" group-title="Hotstar", TACTICALSIDECAM FHD 4Mbps 24H
-#HS-CID:1540089825
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=4656dd1b69e7407da4ef53a661320000:8c1acba5169845cb970c1ad9df9b7111
-#EXTVLCOPT:http-user-agent=Hotstar;in.startv.hotstar/25.02.24.8.11169@rtxcric(Android/15)
-#EXTVLCOPT:http-referrer=https://www.hotstar.com/
-#EXTVLCOPT:http-extra-headers=Origin: https://www.hotstar.com
-#EXTVLCOPT:http-cookie=hdntl=exp=1797828007~acl=%2f*~id=c1462410e68a7b575f62aaa81324cf6a~data=hdntl~hmac=33491c6eeb947ccfa792beac7598bd59f3f9962bbcfd92949ca2a4ffded0a52f
-#EXTHTTP:{"Origin":"https://www.hotstar.com","Referer":"https://www.hotstar.com/","Cookie":"hdntl=exp=1797828007~acl=%2f*~id=c1462410e68a7b575f62aaa81324cf6a~data=hdntl~hmac=33491c6eeb947ccfa792beac7598bd59f3f9962bbcfd92949ca2a4ffded0a52f"}
-https://live09p.hotstar.com/mp2/inallow-epl-2026-27-1540089825/6edda8cec7394461b56e2c32d8571217/index.mpd?aws.manifestfilter=video_height:0-1080|cookie=hdntl=exp=1797828007~acl=%2f*~id=c1462410e68a7b575f62aaa81324cf6a~data=hdntl~hmac=33491c6eeb947ccfa792beac7598bd59f3f9962bbcfd92949ca2a4ffded0a52f&referer=https://www.hotstar.com/&origin=https://www.hotstar.com&user-agent=Hotstar;in.startv.hotstar/25.02.24.8.11169@ambanikabosda(Android/15)&drmScheme=clearkey&drmLicense=4656dd1b69e7407da4ef53a661320000:8c1acba5169845cb970c1ad9df9b7111
-
-#EXTINF:-1 tvg-id="5406705725" tvg-name="Matchday Hangout: Arsenal vs Manchester United @rtxcric" tvg-logo="https://img1.hotstarext.com/image/upload/sources/r1/cms/prod/461/1797678400461-h" group-title="Hotstar", ENGLISH 4K 15Mbps 24H
-#HS-CID:1540089845
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=befc2d84662c439382cf717241a40000:544b5b3985da4757a0f0292426a58b2b
-#EXTVLCOPT:http-user-agent=Hotstar;in.startv.hotstar/25.02.24.8.11169@rtxcric(Android/15)
-#EXTVLCOPT:http-referrer=https://www.hotstar.com/
-#EXTVLCOPT:http-extra-headers=Origin: https://www.hotstar.com
-#EXTVLCOPT:http-cookie=hdntl=exp=1797828007~acl=%2f*~id=c1462410e68a7b575f62aaa81324cf6a~data=hdntl~hmac=33491c6eeb947ccfa792beac7598bd59f3f9962bbcfd92949ca2a4ffded0a52f
-#EXTHTTP:{"Origin":"https://www.hotstar.com","Referer":"https://www.hotstar.com/","Cookie":"hdntl=exp=1797828007~acl=%2f*~id=c1462410e68a7b575f62aaa81324cf6a~data=hdntl~hmac=33491c6eeb947ccfa792beac7598bd59f3f9962bbcfd92949ca2a4ffded0a52f"}
-https://live09p.hotstar.com/mp2/inallow-epl-2026-27-1540089845/fa01bbf2106941afae703bbf4bba3dce/index.mpd?|cookie=hdntl=exp=1797828007~acl=%2f*~id=c1462410e68a7b575f62aaa81324cf6a~data=hdntl~hmac=33491c6eeb947ccfa792beac7598bd59f3f9962bbcfd92949ca2a4ffded0a52f&referer=https://www.hotstar.com/&origin=https://www.hotstar.com&user-agent=Hotstar;in.startv.hotstar/25.02.24.8.11169@ambanikabosda(Android/15)&drmScheme=clearkey&drmLicense=befc2d84662c439382cf717241a40000:544b5b3985da4757a0f0292426a58b2b
-
-#EXTINF:-1 tvg-id="3853037389" tvg-name="Matchday Hangout: Arsenal vs Manchester United @rtxcric" tvg-logo="https://img1.hotstarext.com/image/upload/sources/r1/cms/prod/461/1797678400461-h" group-title="Hotstar", ENGLISH FHD 4Mbps 24H
-#HS-CID:1540089845
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=befc2d84662c439382cf717241a40000:544b5b3985da4757a0f0292426a58b2b
-#EXTVLCOPT:http-user-agent=Hotstar;in.startv.hotstar/25.02.24.8.11169@rtxcric(Android/15)
-#EXTVLCOPT:http-referrer=https://www.hotstar.com/
-#EXTVLCOPT:http-extra-headers=Origin: https://www.hotstar.com
-#EXTVLCOPT:http-cookie=hdntl=exp=1797828007~acl=%2f*~id=c1462410e68a7b575f62aaa81324cf6a~data=hdntl~hmac=33491c6eeb947ccfa792beac7598bd59f3f9962bbcfd92949ca2a4ffded0a52f
-#EXTHTTP:{"Origin":"https://www.hotstar.com","Referer":"https://www.hotstar.com/","Cookie":"hdntl=exp=1797828007~acl=%2f*~id=c1462410e68a7b575f62aaa81324cf6a~data=hdntl~hmac=33491c6eeb947ccfa792beac7598bd59f3f9962bbcfd92949ca2a4ffded0a52f"}
-https://live09p.hotstar.com/mp2/inallow-epl-2026-27-1540089845/48aa59a61ad645aead5049073f83f673/index.mpd?aws.manifestfilter=video_height:0-1080|cookie=hdntl=exp=1797828007~acl=%2f*~id=c1462410e68a7b575f62aaa81324cf6a~data=hdntl~hmac=33491c6eeb947ccfa792beac7598bd59f3f9962bbcfd92949ca2a4ffded0a52f&referer=https://www.hotstar.com/&origin=https://www.hotstar.com&user-agent=Hotstar;in.startv.hotstar/25.02.24.8.11169@ambanikabosda(Android/15)&drmScheme=clearkey&drmLicense=befc2d84662c439382cf717241a40000:544b5b3985da4757a0f0292426a58b2b
-
-#EXTINF:-1 tvg-id="9a2b426c-1cd5-4be5-8101-79925807b6a2" tvg-logo="https://images.icc-cricket.com/image/upload/t_ratio16_9-size20/prd/px4zfcgogweknb0kodaq" tvg-lang="English" group-title="ICC TV",English | Nepal v Kuwait (1st Innings) (NEPALI)
+#EXTINF:-1 tvg-id="e8a2a594-095b-4d70-abb3-08f7b26a0fb4" tvg-logo="https://images.icc-cricket.com/image/upload/t_ratio16_9-size20/prd/mvvnmzrjzawqpi17eapj" tvg-lang="English" group-title="ICC TV",English | Canada v Uganda (2nd Innings)
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=com.clearkey.alpha
@@ -189,69 +82,35 @@ https://live09p.hotstar.com/mp2/inallow-epl-2026-27-1540089845/48aa59a61ad645aea
 #EXTVLCOPT:http-referrer=https://www.icc-cricket.com/
 #EXTVLCOPT:http-origin=https://www.icc-cricket.com
 #EXTHTTP:{"referer":"https://www.icc-cricket.com/","origin":"https://www.icc-cricket.com"}
-https://live-d-01-icc-we.akamaized.net/variant/v1blackout/vcg-01-d/DASH_DASH/Live/channel(vcg-01-ch-hd-09)/hdntl=exp=1797851067~acl=*%2fchannel(vcg-01-ch-hd-09)%2f*~id=2ac03f6e-df86-481e-a05f-ec1015c944ac~data=hdntl,QjtJTixOUA%3d%3d~hmac=8ffd2f61e8e5b3fae619f11526c43be9db4bdf568f077bef7903881a9b2bbaaa/manifest.mpd?vcfilter=9a2b426c-1cd5-4be5-8101-79925807b6a2&
+https://live-d-01-icc-we.akamaized.net/variant/v1blackout/vcg-01-d/DASH_DASH/Live/channel(vcg-01-ch-hd-07)/hdntl=exp=1797865476~acl=*%2fchannel(vcg-01-ch-hd-07)%2f*~id=2ac03f6e-df86-481e-a05f-ec1015c944ac~data=hdntl,QjtJTg%3d%3d~hmac=3a354b56a503b58168d7e901af0fec227bfdd3a57bc687c11695348ee64d81f7/manifest.mpd?vcfilter=e8a2a594-095b-4d70-abb3-08f7b26a0fb4&
 
-#EXTINF:-1 tvg-id="421ed29b-76d2-4d03-b243-03d35de0a6a0" tvg-logo="https://images.icc-cricket.com/image/upload/t_ratio16_9-size20/prd/zp3nxtg7wtvuack9l09h" tvg-lang="English" group-title="ICC TV",English | Canada v Uganda (1st Innings)
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=com.clearkey.alpha
-#KODIPROP:inputstream.adaptive.license_key={"keys":[{"kty":"oct","k":"mGn4BLoY1-UIy_94GCkiHA","kid":"Ob0wLN7tNxCon7AE0jKrZw"}],"type":"temporary"}
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:162.0) Gecko/20100101 Firefox/162.0
-#EXTVLCOPT:http-referrer=https://www.icc-cricket.com/
-#EXTVLCOPT:http-origin=https://www.icc-cricket.com
-#EXTHTTP:{"referer":"https://www.icc-cricket.com/","origin":"https://www.icc-cricket.com"}
-https://live-d-01-icc-we.akamaized.net/variant/v1blackout/vcg-01-d/DASH_DASH/Live/channel(vcg-01-ch-hd-07)/hdntl=exp=1797851070~acl=*%2fchannel(vcg-01-ch-hd-07)%2f*~id=2ac03f6e-df86-481e-a05f-ec1015c944ac~data=hdntl,QjtJTg%3d%3d~hmac=a757cfcfa128ec66cf63977ade3d1a586c7b34fc62f534a639d23930d5e83df0/manifest.mpd?vcfilter=421ed29b-76d2-4d03-b243-03d35de0a6a0&
-
-#EXTINF:-1 tvg-id="a7b18a6d-9660-44a2-8695-92189d0a00b6" tvg-logo="https://images.icc-cricket.com/image/upload/t_ratio16_9-size20/prd/gxlwgjcheoa37iewa2yq" tvg-lang="English" group-title="ICC TV",English | Nepal v Kuwait (1st Innings)
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=com.clearkey.alpha
-#KODIPROP:inputstream.adaptive.license_key={"keys":[{"kty":"oct","k":"mGn4BLoY1-UIy_94GCkiHA","kid":"Ob0wLN7tNxCon7AE0jKrZw"}],"type":"temporary"}
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:162.0) Gecko/20100101 Firefox/162.0
-#EXTVLCOPT:http-referrer=https://www.icc-cricket.com/
-#EXTVLCOPT:http-origin=https://www.icc-cricket.com
-#EXTHTTP:{"referer":"https://www.icc-cricket.com/","origin":"https://www.icc-cricket.com"}
-https://live-d-01-icc-we.akamaized.net/variant/v1blackout/vcg-01-d/DASH_DASH/Live/channel(vcg-01-ch-hd-06)/hdntl=exp=1797851073~acl=*%2fchannel(vcg-01-ch-hd-06)%2f*~id=2ac03f6e-df86-481e-a05f-ec1015c944ac~data=hdntl,QjtJTixOUA%3d%3d~hmac=1c283db4e75b295e94e94052d638e71978c20f7d272369b48cf790c6545944dc/manifest.mpd?vcfilter=a7b18a6d-9660-44a2-8695-92189d0a00b6&
-
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/AUS%20vs%20NZ.jpg" group-title="Cricfy", AUS vs NZ - WILLOW FHD
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/STA%20vs%20HEA.jpg" group-title="Cricfy", STA vs HEA - WILLOW FHD
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=27e083ef98a45cda55bb4f4b81c9f771:20a8d0e14748b2e334f087298f23d73e
-https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/xpbn7rbg96/out/v1/c0b5816b8776464a99dfcfa26cf6dda4/cenc.mpd
+#KODIPROP:inputstream.adaptive.license_key=ce9ed6327283800ba15d04f215906084:b9e0ce8befa3c427df393476f18047e1
+https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rfdnkkirbc/out/v1/eec7c7ea0b5a40ae8c15562a1579b5f3/cenc.mpd
 
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/AUS%20vs%20NZ.jpg" group-title="Cricfy", AUS vs NZ - TNT SPORTS FHD
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/STA%20vs%20HEA.jpg" group-title="Cricfy", STA vs HEA - WILLOW ALT
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=69a5aa835a061ce64a630d1046727e40:d02feac8a999bd06bf4059bf33411749
-https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rhf2dwosdt/out/v1/ee550d2a68d846c797e6ce4de2e8b76d/cenc.mpd
+#KODIPROP:inputstream.adaptive.license_key=ce9ed6327283800ba15d04f215906084:b9e0ce8befa3c427df393476f18047e1
+https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/rfdnkkirbc/out/v1/eec7c7ea0b5a40ae8c15562a1579b5f3/cenc.mpd
 
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/AUS%20vs%20NZ.jpg" group-title="Cricfy", AUS vs NZ - FANCODE FHD
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=0e47c9f3fc42508890477a3c08bdbefa:f2886951de89b084ef21e4281ec20ab6
-https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ns4tpxmwt9/out/v1/1084d5c9a97a4c5b9f9554c88f486646/cenc.mpd
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/STA%20vs%20HEA.jpg" group-title="Cricfy", STA vs HEA - SKY CRICKET FHD
+https://bl.rutube.ru/livestream/7c13a51576b9ff2601f08f5d57dd5169/index.m3u8
 
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/AUS%20vs%20NZ.jpg" group-title="Cricfy", AUS vs NZ - WILLOW ALT
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=27e083ef98a45cda55bb4f4b81c9f771:20a8d0e14748b2e334f087298f23d73e
-https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/xpbn7rbg96/out/v1/c0b5816b8776464a99dfcfa26cf6dda4/cenc.mpd
-
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/AUS%20vs%20NZ.jpg" group-title="Cricfy", AUS vs NZ - TAPMAD FHD
-https://tencent-cdn.tapmad.com/v1/01a14abbcff31ea540a81c2b41b760/01a14abc06421567ee931e109fa577/main.m3u8
-
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/AUS%20vs%20NZ.jpg" group-title="Cricfy", AUS vs NZ - PTV SPORTS HD
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/STA%20vs%20HEA.jpg" group-title="Cricfy", STA vs HEA - PTV SPORTS HD
 https://live.msnetworks.net/ptv-sports/master.m3u8
 
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/AUS%20vs%20NZ.jpg" group-title="Cricfy", AUS vs NZ - TEN SPORTS HD
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/STA%20vs%20HEA.jpg" group-title="Cricfy", STA vs HEA - SandBrix HD
+https://amssandbrix.sandbrix.live/sandbrix/streams/BPWA36ltljjzj8gs783428367599.m3u8
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/STA%20vs%20HEA.jpg" group-title="Cricfy", STA vs HEA - TEN SPORTS HD
 https://live.msnetworks.net/ten-sports/master.m3u8
 
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/AUS%20vs%20NZ.jpg" group-title="Cricfy", AUS vs NZ - SD SERVER
-http://193.47.62.55/hls/55GGG.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/STA%20vs%20HEA.jpg" group-title="Cricfy", STA vs HEA - TAPMAD FHD
+https://tencent-cdn.tapmad.com/v1/01a14ab8af8915fc600b1e3e9683f0/01a14ab953dd1ea540a81c2b41b75f/main.m3u8
 
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/NZ-W%20vs%20BAN-W.jpg" group-title="Cricfy", NZ-W vs BAN-W - TNT SPORTS FHD
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=cc91508324ce9dcaf425a43d58f1d9d4:643e5474d9edd87c7d9091c8c97994ca
-https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/dev1hjwzh9/out/v1/a5f0ee7ad7b24906b14f43bebbbe4678/cenc.mpd
-
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/NZ-W%20vs%20BAN-W.jpg" group-title="Cricfy", NZ-W vs BAN-W - SonyLiv (Asia)
-https://sonyeventsglobal.akamaized.net/hls/live/2120300/Criclive2012/ENG/std_lrh-800300010.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/STA%20vs%20HEA.jpg" group-title="Cricfy", STA vs HEA - SD SERVER
+http://193.47.62.41/hls/IIIIA.m3u8
 
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/GOLF%20EVENTOS%20vs%20GOLF%20EVENTOS.jpg" group-title="Cricfy", GOLF EVENTOS vs GOLF EVENTOS - SKY GOLF FHD
 #KODIPROP:inputstream.adaptive.license_type=clearkey
@@ -265,67 +124,4 @@ https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/3eyutz3sbr/
 
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/GOLF%20EVENTOS%20vs%20GOLF%20EVENTOS.jpg" group-title="Cricfy", GOLF EVENTOS vs GOLF EVENTOS - SD SERVER
 http://193.47.62.59/hls/UUUU.m3u8
-
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Vikings%20vs%20Lion.jpg" group-title="Cricfy", Vikings vs Lion - TSN 1 FHD
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=14eeabf30c14b7fbf3008c03099ce011:17d2ac8dbc5429bd70af3433aa12158d
-https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/w0rehjjrwe/out/v1/69a2a7041395406b970598f61680e7cf/cenc.mpd
-
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Vikings%20vs%20Lion.jpg" group-title="Cricfy", Vikings vs Lion - TSN 3 FHD
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=d3250252765347a0c2603c6cb4869f8c:0c19319460da7e9ed816db46ce839b37
-https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/lsibpqruq1/out/v1/748887d614a84913ba8bcdf3c82823e6/cenc.mpd
-
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Vikings%20vs%20Lion.jpg" group-title="Cricfy", Vikings vs Lion - TSN 4 FHD
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=abc5b2883121012850ebda05b528c5ec:e5250924f4b738905f7163a0134587a7
-https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/ihys8nw4wv/out/v1/fde190f369484bc6b6117cc16cd82a9f/cenc.mpd
-
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Vikings%20vs%20Lion.jpg" group-title="Cricfy", Vikings vs Lion - TSN 5 FHD
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=385ceb9714b75e0cef61254f80b31002:18dce92a2891fee68d21ede5173230f8
-https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/cscevwljkq/out/v1/972185041b244140860b7d56398e9aaf/cenc.mpd
-
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Vikings%20vs%20Lion.jpg" group-title="Cricfy", Vikings vs Lion - SporTV 2 BR
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=9009b7189e3e68cc09d17811f2beb55a:dd3f96a94c909da48ff40c92aabf8cf3
-https://otte.live.fly.ww.aiv-cdn.net/gru-nitro/live/clients/dash/enc/4yiko4it8k/out/v1/b77dd424c745443aba2f3f88d418f797/cenc-sd.mpd
-
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Vikings%20vs%20Lion.jpg" group-title="Cricfy", Vikings vs Lion - SKY TOP EVENT DE
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=368bd4ebe301406897324bc777650411:69d27c2c2b7de927d67aacc973259901
-https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/gjsukewpxp/out/v1/ef14aacf858248839b9867eec5caf563/cenc.mpd
-
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/New%20Zealand%20Women%20Vs%20Bangladesh%20Women.jpg" group-title="Cricfy", New Zealand Women Vs Bangladesh Women - SonyLiv
-https://sonymtmnew-akamaized.pages.dev/hls/live/2120300/Criclive2012/ENG/master.m3u8
-
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Australia%20Vs%20New%20Zealand.jpg" group-title="Cricfy", Australia Vs New Zealand - WILLOW - AQ
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=27e083ef98a45cda55bb4f4b81c9f771:20a8d0e14748b2e334f087298f23d73e
-https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/xpbn7rbg96/out/v1/c0b5816b8776464a99dfcfa26cf6dda4/cenc.mpd
-
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Minnesota%20Vikings%20Vs%20Detroit%20Lions.jpg" group-title="Cricfy", Minnesota Vikings Vs Detroit Lions - TSN SPORTS 3 - AQ
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=d3250252765347a0c2603c6cb4869f8c:0c19319460da7e9ed816db46ce839b37
-https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/lsibpqruq1/out/v1/748887d614a84913ba8bcdf3c82823e6/cenc.mpd
-
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Minnesota%20Vikings%20Vs%20Detroit%20Lions.jpg" group-title="Cricfy", Minnesota Vikings Vs Detroit Lions - SporTV BR - AQ
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=9009b7189e3e68cc09d17811f2beb55a:dd3f96a94c909da48ff40c92aabf8cf3
-https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/4yiko4it8k/out/v1/b77dd424c745443aba2f3f88d418f797/cenc-sd.mpd
-
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Minnesota%20Vikings%20Vs%20Detroit%20Lions.jpg" group-title="Cricfy", Minnesota Vikings Vs Detroit Lions - SKY TOP EVENT - AQ
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=368bd4ebe301406897324bc777650411:69d27c2c2b7de927d67aacc973259901
-https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/gjsukewpxp/out/v1/ef14aacf858248839b9867eec5caf563/cenc.mpd
-
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/2nd%20ODI%20-%2021%20Dec%202026.jpg" group-title="Cricfy", 2nd ODI - 21 Dec 2026 - Fistly (Alpha)
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=bb2d448138f2344deeb8f549065aed93:7ac22b1929b5686652c40105bdedb073
-https://otte.live.fly.ww.aiv-cdn.net/fra-nitro/live/clients/dash/enc/bihilhomhu/out/v1/74d10023b03f49faa166c1ac5505aa01/cenc.mpd
-
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/2nd%20ODI%20-%2021%20Dec%202026.jpg" group-title="Cricfy", 2nd ODI - 21 Dec 2026 - Amazon (Alpha)
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=bb2d448138f2344deeb8f549065aed93:7ac22b1929b5686652c40105bdedb073
-https://otte.cache.aiv-cdn.net/fra-nitro/live/clients/dash/enc/bihilhomhu/out/v1/74d10023b03f49faa166c1ac5505aa01/cenc.mpd
 
