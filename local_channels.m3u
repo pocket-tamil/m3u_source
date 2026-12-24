@@ -745,7 +745,7 @@ https://applelive.in/cgntv/cgntv/index.m3u8
 https://joshuatv-hs1.tamilstream.in/joshuatv/joshuatv/playlist.m3u8
 
 #EXTINF:-1 tvg-name="kingdom channel" tvg-logo="https://livetv.ashokadigital.net/upload/logo/1789927049_qUntitled-1s.png" group-title="Local TV",kingdom channel
-https://rtmp.applelive.in/kingdomtv/kingdomtv/index.m3u8
+http://136.185.6.12/playout/channel/KINGDOM_TV/hls/stream.m3u8
 
 #EXTINF:-1 tvg-name="TIFC TV" tvg-logo="https://livetv.ashokadigital.net/upload/logo/1790226217_WhatsApp Image 2026-09-24 at 7.26.44 AM.jpeg" group-title="Local TV",TIFC TV
 http://198.144.149.206:8080/DINESH/TIFCTV/index.m3u8?token=YAAL
