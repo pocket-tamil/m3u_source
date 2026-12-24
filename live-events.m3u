@@ -1,15 +1,23 @@
 #EXTM3U
 
-#EXTINF:-1 tvg-id="4250625" tvg-name="Ny Vs Det" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/7_web.png" group-title="Fancode",Ny Vs Det
-https://in-mc-vod.fancode.com/mumbai/4250625_english_hls_738cfed0a499097_1ta-di_h264/1080p.m3u8
+#EXTINF:-1 tvg-id="4251686" tvg-name="Walton Vs Fortune" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4251686_53196_WAL_FRT_fc-App.jpg" group-title="Fancode",Walton Vs Fortune
+https://in-mc-vod.fancode.com/mumbai/4251686_english_hls_e31599890766587_1ta-di_h264/1080p.m3u8
 
-#EXTINF:-1 tvg-id="6369690092" tvg-name="BBS13: 24X7 Stream [Deferred]" tvg-logo="https://img1.hotstarext.com/image/upload/sources/r1/cms/prod/5282/1788795265282-h" group-title="Hotstar", KANNADA FHD 4.8Mbps 30M
-#HS-CID:1271698294
+#EXTINF:-1 tvg-id="4050051292" tvg-name="Tripura vs Odisha" tvg-logo="https://img1.hotstarext.com/image/upload/sources/r1/cms/prod/8565/1798027818565-h" group-title="Hotstar", HINDI FHD 6Mbps 30M
+#HS-CID:1540089905
 #EXTHTTP:{"Origin":"https://www.hotstar.com","Referer":"https://www.hotstar.com/"}
 #EXTVLCOPT:http-extra-headers=Origin: https://www.hotstar.com
 #EXTVLCOPT:http-referrer=https://www.hotstar.com/
 #EXTVLCOPT:http-user-agent=Hotstar;in.startv.hotstar/25.02.24.8.11169@ambanikabosda(Android/15)
-https://live13mp.hotstar.com/out/v1/kan/1540082125_kannada_eaa18dac/incagbsgallow-biggboss-kan-2026_hls_unencrypted/master-ap.m3u8?a=ns&hdnea=exp=1798057157~acl=/out/v1/kan/1540082125_kannada_eaa18dac/incagbsgallow-biggboss-kan-2026_hls_unencrypted/**~data=ip=UeN4N4J196UqHLLRVM8ijt-userid=jHN8snkvA6ZMiG0tSgGkHyFMk84G4EeKqsxfVnBQHLFX-did=1P9Rw3eu9N18IUixP9m2rGgZfGiVxtxwTw5fe1JNQt54-cc=in-bl=jhs-sp=HotstarBundle-ctype=show_live-de=6-pl=androidtv-ap=24.11.17.2-ut=paid-ttl=1800-type=paid-raf=1798055957-~hmac=00472ee535c0837908f2fcbe6596657506394f8dd3ca87b22940befd9af5b67f
+https://live13p.hotstar.com/hls/live/2123042/inallow-vijayht-2026/hin/1540089905/15mindvrm0139c6428b29a144779bda1353f05c34b824december2026/master_ap.m3u8?a=ns&hdnea=exp=1798100315~acl=/hls/live/2123042/inallow-vijayht-2026/hin/1540089905/15mindvrm0139c6428b29a144779bda1353f05c34b824december2026/master_ap*~data=ip=Gw1xmEXuxrMVdRJvVVfOxp-userid=uFsMcvoLAutGM3chclOyRLW4Nvwut5wMtlaIekdU4Jt9-did=3sND54jOmfy29ArJQS07IVIuUKdg83IvuWdiIUBVl1QR-cc=in-bl=jhs-sp=HotstarBundle-ctype=sport_live-de=7-pl=androidtv-ap=26.12.12.5-ut=paid-ttl=1800-type=paid-raf=1798099115-~hmac=860bd40ff04d8c416b07ba5838559de105c4a64caf75794f7177f5554b6ea905
+
+#EXTINF:-1 tvg-id="7032433899" tvg-name="Gujarat vs Jharkhand" tvg-logo="https://img1.hotstarext.com/image/upload/sources/r1/cms/prod/9910/1798028309910-h" group-title="Hotstar", HINDI FHD 4.5Mbps 30M
+#HS-CID:1540089908
+#EXTHTTP:{"Origin":"https://www.hotstar.com","Referer":"https://www.hotstar.com/"}
+#EXTVLCOPT:http-extra-headers=Origin: https://www.hotstar.com
+#EXTVLCOPT:http-referrer=https://www.hotstar.com/
+#EXTVLCOPT:http-user-agent=Hotstar;in.startv.hotstar/25.02.24.8.11169@ambanikabosda(Android/15)
+https://live15p.hotstar.com/hls/live/2123165/inallow-vijayht-2026/hin/1540089908/15mindvrm02e770e6a2be394b099ffe1745eb7519e424december2026/master_ap.m3u8?a=ns&hdnea=exp=1798100317~acl=/hls/live/2123165/inallow-vijayht-2026/hin/1540089908/15mindvrm02e770e6a2be394b099ffe1745eb7519e424december2026/master_ap*~data=ip=Gw1xmEXuxrMVdRJvVVfOxp-userid=410CmQdKXTtkbwC6xLimtDDnNrNT0DwzFNiWY4DAWUxc-did=LxJsmkpn2Mlgm3mmazIw2hiKeli7amtRrLNwbxinTg23-cc=in-bl=jhs-ctype=sport_live-de=1-pl=androidtv-ap=26.08.19.4-ut=free-fpassv2-ttl=1800-type=paid-raf=1798099117-rd=7200-ad=7200-ce=1798098517-~hmac=572d1c7df7c71ac1c5e4404644f921c95f57acf5c9f3b799b442cb35ee4cc5c2
 
 #EXTINF:-1 tvg-id="e8a2a594-095b-4d70-abb3-08f7b26a0fb4" tvg-logo="https://images.icc-cricket.com/image/upload/t_ratio16_9-size20/prd/mvvnmzrjzawqpi17eapj" tvg-lang="English" group-title="ICC TV",English | Canada v Uganda (2nd Innings)
 #KODIPROP:inputstream=inputstream.adaptive
@@ -22,115 +30,15 @@ https://live13mp.hotstar.com/out/v1/kan/1540082125_kannada_eaa18dac/incagbsgallo
 #EXTHTTP:{"referer":"https://www.icc-cricket.com/","origin":"https://www.icc-cricket.com"}
 https://live-d-01-icc-we.akamaized.net/variant/v1blackout/vcg-01-d/DASH_DASH/Live/channel(vcg-01-ch-hd-07)/hdntl=exp=1797865476~acl=*%2fchannel(vcg-01-ch-hd-07)%2f*~id=2ac03f6e-df86-481e-a05f-ec1015c944ac~data=hdntl,QjtJTg%3d%3d~hmac=3a354b56a503b58168d7e901af0fec227bfdd3a57bc687c11695348ee64d81f7/manifest.mpd?vcfilter=e8a2a594-095b-4d70-abb3-08f7b26a0fb4&
 
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Air%20Force%20Falcons%20vs%20UTSA%20Roadrunners.jpg" group-title="Cricfy", Air Force Falcons vs UTSA Roadrunners - SM IPTV Live
-https://playztv.pages.dev/sss/index.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/D3%20Trophy%20T20%20vs%20D3%20Trophy%20T20.jpg" group-title="Cricfy", D3 Trophy T20 vs D3 Trophy T20 - T SPORTS HD
+https://tvsen5.aynaott.com/TndtrtnuAfsdg/index.m3u8
 
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Orlando%20Magic%20vs%20Charlotte%20Hornets.jpg" group-title="Cricfy", Orlando Magic vs Charlotte Hornets - HD SERVER
-https://live1.zelvarmediatransit.com/live/channel41.flv?wsSecret=518160ef26ea9b6555b9a2d51376babc&wsABSTime=1798097429
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/D3%20Trophy%20T20%20vs%20D3%20Trophy%20T20.jpg" group-title="Cricfy", D3 Trophy T20 vs D3 Trophy T20 - T SPORTS - AQ
+https://swapnofilx.duckdns.org/api/live/tsports/live.m3u8
 
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Orlando%20Magic%20vs%20Charlotte%20Hornets.jpg" group-title="Cricfy", Orlando Magic vs Charlotte Hornets - HD SERVER
-https://live1.zelvarmediatransit.com/live/channel45.flv?wsSecret=e96c439514d6ae1bab18ae7a57c805ac&wsABSTime=1798097190
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/D3%20Trophy%20T20%20vs%20D3%20Trophy%20T20.jpg" group-title="Cricfy", D3 Trophy T20 vs D3 Trophy T20 - T SPORTS FHD
+http://103.209.196.22:84/feed1001/index.m3u8
 
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Washington%20Wizards%20vs%20Cleveland%20Cavaliers.jpg" group-title="Cricfy", Washington Wizards vs Cleveland Cavaliers - SM IPTV Live
-http://193.47.62.59/hls/DEDEDE.m3u8
-
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Washington%20Wizards%20vs%20Cleveland%20Cavaliers.jpg" group-title="Cricfy", Washington Wizards vs Cleveland Cavaliers - HD SERVER
-https://live1.zelvarmediatransit.com/live/channel42.flv?wsSecret=e85ea390bd72e2debc42228fc5d7dae4&wsABSTime=1798097543
-
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Washington%20Wizards%20vs%20Cleveland%20Cavaliers.jpg" group-title="Cricfy", Washington Wizards vs Cleveland Cavaliers - HD SERVER
-https://live1.zelvarmediatransit.com/live/channel40.flv?wsSecret=a80f00d4ed521f92d8936126509a4a2f&wsABSTime=1798097546
-
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Atlanta%20Hawks%20vs%20Detroit%20Pistons.jpg" group-title="Cricfy", Atlanta Hawks vs Detroit Pistons - SM IPTV Live
-http://193.47.62.41/hls/ATTT.m3u8
-
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Atlanta%20Hawks%20vs%20Detroit%20Pistons.jpg" group-title="Cricfy", Atlanta Hawks vs Detroit Pistons - HD SERVER
-https://live1080.nyxelledgepipeline.com/live/channel25.flv
-
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Miami%20Heat%20vs%20Chicago%20Bulls.jpg" group-title="Cricfy", Miami Heat vs Chicago Bulls - SM IPTV Live
-http://193.47.62.41/hls/ATTTA.m3u8
-
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Miami%20Heat%20vs%20Chicago%20Bulls.jpg" group-title="Cricfy", Miami Heat vs Chicago Bulls - HD SERVER
-https://live1080.nyxelledgepipeline.com/live/channel31.flv
-
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Philadelphia%2076ers%20vs%20Houston%20Rockets.jpg" group-title="Cricfy", Philadelphia 76ers vs Houston Rockets - SM IPTV Live
-http://193.47.62.59/hls/DEDEDEA.m3u8
-
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Philadelphia%2076ers%20vs%20Houston%20Rockets.jpg" group-title="Cricfy", Philadelphia 76ers vs Houston Rockets - HD SERVER
-https://live1.zelvarmediatransit.com/live/channel45.flv?wsSecret=9e2f12b6f074960e782b23823b686d86&wsABSTime=1798097449
-
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/New%20York%20Knicks%20vs%20Utah%20Jazz.jpg" group-title="Cricfy", New York Knicks vs Utah Jazz - SM IPTV Live
-http://193.47.62.44/hls/KIKIKIA.m3u8
-
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/New%20York%20Knicks%20vs%20Utah%20Jazz.jpg" group-title="Cricfy", New York Knicks vs Utah Jazz - HD SERVER
-https://live1.zelvarmediatransit.com/live/channel48.flv?wsSecret=3c81d71a4acfc822ae902d9874fe8f1e&wsABSTime=1798097389
-
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Brooklyn%20Nets%20vs%20San%20Antonio%20Spurs.jpg" group-title="Cricfy", Brooklyn Nets vs San Antonio Spurs - SM IPTV Live
-http://193.47.62.55/hls/RRRR.m3u8
-
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Brooklyn%20Nets%20vs%20San%20Antonio%20Spurs.jpg" group-title="Cricfy", Brooklyn Nets vs San Antonio Spurs - HD SERVER
-https://live1.zelvarmediatransit.com/live/channel47.flv?wsSecret=7e45872012c79478907644ce45c481c0&wsABSTime=1798097224
-
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Boston%20Celtics%20vs%20Portland%20Trail%20Blazers.jpg" group-title="Cricfy", Boston Celtics vs Portland Trail Blazers - SM IPTV Live
-http://193.47.62.50/hls/POPOPO.m3u8
-
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Boston%20Celtics%20vs%20Portland%20Trail%20Blazers.jpg" group-title="Cricfy", Boston Celtics vs Portland Trail Blazers - HD SERVER
-https://live1080.nyxelledgepipeline.com/live/channel27.flv
-
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/DYNAMITE%20vs%20DYNAMITE.jpg" group-title="Cricfy", DYNAMITE vs DYNAMITE - TSN SPORTS AQ
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=66e14add60c30be992503fa9a0ae5e20:8c736ae52ce3cab1e918d5f9e8ed6c62
-https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/5xrogwf1bx/out/v1/d67356c474724ecc9ced667c7630dcab/cenc.mpd
-
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/DYNAMITE%20vs%20DYNAMITE.jpg" group-title="Cricfy", DYNAMITE vs DYNAMITE - WWE LIVE FHD
-https://ubuntu.fromthyheart.site/dailymotion/live/playlist/4.m3u8
-
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/DYNAMITE%20vs%20DYNAMITE.jpg" group-title="Cricfy", DYNAMITE vs DYNAMITE - FOX SPORTS ES AQ
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=9f327d24c66fbd84e15ab5c9ead7c7a4:83837185529c0c4048f81386c2d36426
-https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/fdx74zqzhu/out/v1/7d7a8c6981a842b98a683e9fbfe51d17/cenc.mpd
-
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/DYNAMITE%20vs%20DYNAMITE.jpg" group-title="Cricfy", DYNAMITE vs DYNAMITE - EUROSPORT - AQ
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=12ed56d780abcfebcd23aa27e4ac5015:6784567890abcfebcd23aa27e4ac2814
-https://wbd.skandha.tv/EuroSport_HD/EuroSport_HD.isml/.mpd
-
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/DYNAMITE%20vs%20DYNAMITE.jpg" group-title="Cricfy", DYNAMITE vs DYNAMITE - AEW TV AQ
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=90ea3ce17c88e287c41edc55f5d08073:99542fa51629e7ece3f934388c0e954d
-https://otte.live.fly.ww.aiv-cdn.net/syd-nitro/live/clients/dash/enc/m8slb42wwl/out/v1/2670a89c18a64dba9a38e6985df2ce85/cenc.mpd
-
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Milwaukee%20Bucks%20vs%20Minnesota%20Timberwolves.jpg" group-title="Cricfy", Milwaukee Bucks vs Minnesota Timberwolves - SM IPTV Live
-http://193.47.62.55/hls/RRRRA.m3u8
-
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Milwaukee%20Bucks%20vs%20Minnesota%20Timberwolves.jpg" group-title="Cricfy", Milwaukee Bucks vs Minnesota Timberwolves - HD SERVER
-https://live1080.nyxelledgepipeline.com/live/channel29.flv
-
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Memphis%20Grizzlies%20vs%20Toronto%20Raptors.jpg" group-title="Cricfy", Memphis Grizzlies vs Toronto Raptors - TSN SPORTS - AQ
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=14eeabf30c14b7fbf3008c03099ce011:17d2ac8dbc5429bd70af3433aa12158d
-https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/w0rehjjrwe/out/v1/69a2a7041395406b970598f61680e7cf/cenc.mpd
-
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Memphis%20Grizzlies%20vs%20Toronto%20Raptors.jpg" group-title="Cricfy", Memphis Grizzlies vs Toronto Raptors - SM IPTV Live
-http://193.47.62.50/hls/POPOPOA.m3u8
-
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Memphis%20Grizzlies%20vs%20Toronto%20Raptors.jpg" group-title="Cricfy", Memphis Grizzlies vs Toronto Raptors - HD SERVER
-https://live1.zelvarmediatransit.com/live/channel49.flv?wsSecret=e0f31c2ba6030b10ec5ce6b2fc5fbe4e&wsABSTime=1798097362
-
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Memphis%20Grizzlies%20vs%20Toronto%20Raptors.jpg" group-title="Cricfy", Memphis Grizzlies vs Toronto Raptors - HD SERVER
-https://live1.zelvarmediatransit.com/live/channel42.flv?wsSecret=cff06c0b5f4294c63991ddccf41c1184&wsABSTime=1798097432
-
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/New%20Orleans%20Pelicans%20vs%20Oklahoma%20City%20Thunder.jpg" group-title="Cricfy", New Orleans Pelicans vs Oklahoma City Thunder - SM IPTV Live
-http://193.47.62.41/hls/ATTTAA.m3u8
-
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/New%20Orleans%20Pelicans%20vs%20Oklahoma%20City%20Thunder.jpg" group-title="Cricfy", New Orleans Pelicans vs Oklahoma City Thunder - HD SERVER
-https://live1.zelvarmediatransit.com/live/channel50.flv?wsSecret=8c9ea150b41d3829e2c3dd9afdaa0456&wsABSTime=1798097385
-
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Phoenix%20Suns%20vs%20Indiana%20Pacers.jpg" group-title="Cricfy", Phoenix Suns vs Indiana Pacers - SM IPTV Live
-http://193.47.62.44/hls/KIKIKIAA.m3u8
-
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Phoenix%20Suns%20vs%20Indiana%20Pacers.jpg" group-title="Cricfy", Phoenix Suns vs Indiana Pacers - HD SERVER
-https://live1.zelvarmediatransit.com/live/channel40.flv?wsSecret=fb076728353a40b9f00c6a171232872f&wsABSTime=1798097453
-
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/New%20Mexico%20Lobos%20vs%20Liberty%20Flames.jpg" group-title="Cricfy", New Mexico Lobos vs Liberty Flames - SM IPTV Live
-http://193.47.62.48/hls/LFFF.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/D3%20Trophy%20T20%20vs%20D3%20Trophy%20T20.jpg" group-title="Cricfy", D3 Trophy T20 vs D3 Trophy T20 - FANCODE [IND]
+https://in-mc-vod.fancode.com/mumbai/4251686_english_hls_e31599890766587_1ta-di_h264/index.m3u8
 
