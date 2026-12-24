@@ -1,23 +1,198 @@
 #EXTM3U
 
-#EXTINF:-1 tvg-id="4251686" tvg-name="Walton Vs Fortune" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4251686_53196_WAL_FRT_fc-App.jpg" group-title="Fancode",Walton Vs Fortune
-https://in-mc-vod.fancode.com/mumbai/4251686_english_hls_e31599890766587_1ta-di_h264/1080p.m3u8
+#EXTINF:-1 tvg-id="4251687" tvg-name="Citizens Bank Vs Acme" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4251687_53196_ACM_CIB_fc-App.jpg" group-title="Fancode",Citizens Bank Vs Acme
+https://in-mc-vod.fancode.com/mumbai/4251687_english_hls_d31e618a5759730_1ta-di_h264/1080p.m3u8
 
-#EXTINF:-1 tvg-id="4050051292" tvg-name="Tripura vs Odisha" tvg-logo="https://img1.hotstarext.com/image/upload/sources/r1/cms/prod/8565/1798027818565-h" group-title="Hotstar", HINDI FHD 6Mbps 30M
-#HS-CID:1540089905
+#EXTINF:-1 tvg-id="B0HVPMM585" tvg-name="India vs. Sri Lanka" tvg-logo="https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.5b6982da-42e1-4ab0-9758-7fba682d9159/3/BOXART-16X9/en-US._UR1920,1080_.jpeg" group-title="Willow",India vs. Sri Lanka
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=0715129714edf048e953ce89d53f53db:ebbd9f709f4748b8e21a947098f54e5f
+https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/1sdmi9lmmy/out/v1/079f8e0c6699442c9de4ad5c5bbd3f35/cenc.mpd
+
+#EXTINF:-1 tvg-id="1540089749" tvg-name="India vs Sri Lanka: 2nd T20I" tvg-logo="https://img1.hotstarext.com/image/upload/sources/r1/cms/prod/7462/1798118397462-h" group-title="Hotstar", ENGLISH 4K HDR BACK-UP 30M
+#HS-CID:1540089749
 #EXTHTTP:{"Origin":"https://www.hotstar.com","Referer":"https://www.hotstar.com/"}
 #EXTVLCOPT:http-extra-headers=Origin: https://www.hotstar.com
 #EXTVLCOPT:http-referrer=https://www.hotstar.com/
-#EXTVLCOPT:http-user-agent=Hotstar;in.startv.hotstar/25.02.24.8.11169@ambanikabosda(Android/15)
-https://live13p.hotstar.com/hls/live/2123042/inallow-vijayht-2026/hin/1540089905/15mindvrm0139c6428b29a144779bda1353f05c34b824december2026/master_ap.m3u8?a=ns&hdnea=exp=1798100315~acl=/hls/live/2123042/inallow-vijayht-2026/hin/1540089905/15mindvrm0139c6428b29a144779bda1353f05c34b824december2026/master_ap*~data=ip=Gw1xmEXuxrMVdRJvVVfOxp-userid=uFsMcvoLAutGM3chclOyRLW4Nvwut5wMtlaIekdU4Jt9-did=3sND54jOmfy29ArJQS07IVIuUKdg83IvuWdiIUBVl1QR-cc=in-bl=jhs-sp=HotstarBundle-ctype=sport_live-de=7-pl=androidtv-ap=26.12.12.5-ut=paid-ttl=1800-type=paid-raf=1798099115-~hmac=860bd40ff04d8c416b07ba5838559de105c4a64caf75794f7177f5554b6ea905
+#EXTVLCOPT:http-user-agent=Hotstar;in.startv.hotstar/26.12.07.0.4767 (Android/16)
+https://live11mp.hotstar.com/out/v1/eng/1540089749_english4khdr10ssai_150fb393/inallow-indvssl-2026_cmaf_hls_unencrypted/master-a.m3u8?a=s&asn_id=tffsz&content_id=1540089749&language=english&layer=master&media_codec=codec%3Dh265%3Adr%3Dhdr10&playback_host=live11mp-pristine-akt.cdn.hotstar.com&playback_proto=http&random=inallow-indvssl-2026&si_match_id=728163&hdnea=exp=1798123275~acl=/out/v1/eng/1540089749_english4khdr10ssai_150fb393/inallow-indvssl-2026_cmaf_hls_unencrypted/master-a*~data=ip=Q6jxBurZfVAv1OzyrHhXfCfK6Xc0tQFuMMeWDcVpuiJO6Wji0D8Jstp-userid=qyMmsNqGhaHLm6ccvy6oYST0YPdzx4FjWTPGLZqUbA3F-did=mC54U75s4DO384ocCUDWrMqYbwfS1w7Gp5DXz94talYb-cc=in-bl=jhs-sp=HotstarPremiumSmp-ctype=sport_live-de=5-pl=androidtv-ap=26.12.07.0-ut=paid-ttl=1800-type=paid-raf=1798122075-~hmac=b41b5a297c2431571797a16a529e10bc1e060afa254075ada74dc4ad99043178
 
-#EXTINF:-1 tvg-id="7032433899" tvg-name="Gujarat vs Jharkhand" tvg-logo="https://img1.hotstarext.com/image/upload/sources/r1/cms/prod/9910/1798028309910-h" group-title="Hotstar", HINDI FHD 4.5Mbps 30M
-#HS-CID:1540089908
+#EXTINF:-1 tvg-id="1540089749" tvg-name="India vs Sri Lanka: 2nd T20I" tvg-logo="https://img1.hotstarext.com/image/upload/sources/r1/cms/prod/7462/1798118397462-h" group-title="Hotstar", ENGLISH 4K SDR ADSFREE 30M
+#HS-CID:1540089749
 #EXTHTTP:{"Origin":"https://www.hotstar.com","Referer":"https://www.hotstar.com/"}
 #EXTVLCOPT:http-extra-headers=Origin: https://www.hotstar.com
 #EXTVLCOPT:http-referrer=https://www.hotstar.com/
-#EXTVLCOPT:http-user-agent=Hotstar;in.startv.hotstar/25.02.24.8.11169@ambanikabosda(Android/15)
-https://live15p.hotstar.com/hls/live/2123165/inallow-vijayht-2026/hin/1540089908/15mindvrm02e770e6a2be394b099ffe1745eb7519e424december2026/master_ap.m3u8?a=ns&hdnea=exp=1798100317~acl=/hls/live/2123165/inallow-vijayht-2026/hin/1540089908/15mindvrm02e770e6a2be394b099ffe1745eb7519e424december2026/master_ap*~data=ip=Gw1xmEXuxrMVdRJvVVfOxp-userid=410CmQdKXTtkbwC6xLimtDDnNrNT0DwzFNiWY4DAWUxc-did=LxJsmkpn2Mlgm3mmazIw2hiKeli7amtRrLNwbxinTg23-cc=in-bl=jhs-ctype=sport_live-de=1-pl=androidtv-ap=26.08.19.4-ut=free-fpassv2-ttl=1800-type=paid-raf=1798099117-rd=7200-ad=7200-ce=1798098517-~hmac=572d1c7df7c71ac1c5e4404644f921c95f57acf5c9f3b799b442cb35ee4cc5c2
+#EXTVLCOPT:http-user-agent=Hotstar;in.startv.hotstar/26.12.07.0.4767 (Android/16)
+https://live11p-pristine-akt.cdn.hotstar.com/cmaf/live/2108387/inallow-indvssl-2026/eng/1540089749/15mindvrm010807340e43fd486dbc9edc7289901e4a24december2026/master_a.m3u8?a=s&asn_id=tffsz&content_id=1540089749&language=english&layer=master&media_codec=codec%3Dh265%3Adr%3Dsdr&playback_host=live11p-pristine-akt.cdn.hotstar.com&playback_proto=http&random=inallow-indvssl-2026&si_match_id=728163&hdnea=exp=1798123275~acl=/cmaf/live/2108387/inallow-indvssl-2026/eng/1540089749/15mindvrm010807340e43fd486dbc9edc7289901e4a24december2026/master_a*~data=ip=Q6jxBurZfVAv1OzyrHhXfCfK6Xc0tQFuMMeWDcVpuiJO6Wji0D8Jstp-userid=ADlLzVcr2OmAo6orUeNR6ideU29LyEn8o1rO3fhxAhVS-did=KKlDViCiU5hqoE7obRU0L7FTiNfAYQuXhPSGJT6DkIN4-cc=in-bl=jhs-sp=HotstarPremiumSmp-ctype=sport_live-de=11-pl=androidtv-ap=26.12.07.0-ut=paid-ttl=1800-type=paid-raf=1798122075-~hmac=7b01177ff4d134fc2f1c4c6f047caef7f88ac47db23be1a0239ac5f479984311
+
+#EXTINF:-1 tvg-id="1540089749" tvg-name="India vs Sri Lanka: 2nd T20I" tvg-logo="https://img1.hotstarext.com/image/upload/sources/r1/cms/prod/7462/1798118397462-h" group-title="Hotstar", ENGLISH 4K SDR BACK-UP 30M
+#HS-CID:1540089749
+#EXTHTTP:{"Origin":"https://www.hotstar.com","Referer":"https://www.hotstar.com/"}
+#EXTVLCOPT:http-extra-headers=Origin: https://www.hotstar.com
+#EXTVLCOPT:http-referrer=https://www.hotstar.com/
+#EXTVLCOPT:http-user-agent=Hotstar;in.startv.hotstar/26.12.07.0.4767 (Android/16)
+https://live11p.hotstar.com/cmaf/live/2108387/inallow-indvssl-2026/eng/1540089749/15mindvrm010807340e43fd486dbc9edc7289901e4a24december2026/master_a.m3u8?a=s&asn_id=tffsz&content_id=1540089749&language=english&layer=master&media_codec=codec%3Dh265%3Adr%3Dsdr&playback_host=live11p-pristine-akt.cdn.hotstar.com&playback_proto=http&random=inallow-indvssl-2026&si_match_id=728163&hdnea=exp=1798123275~acl=/cmaf/live/2108387/inallow-indvssl-2026/eng/1540089749/15mindvrm010807340e43fd486dbc9edc7289901e4a24december2026/master_a*~data=ip=Q6jxBurZfVAv1OzyrHhXfCfK6Xc0tQFuMMeWDcVpuiJO6Wji0D8Jstp-userid=ADlLzVcr2OmAo6orUeNR6ideU29LyEn8o1rO3fhxAhVS-did=KKlDViCiU5hqoE7obRU0L7FTiNfAYQuXhPSGJT6DkIN4-cc=in-bl=jhs-sp=HotstarPremiumSmp-ctype=sport_live-de=11-pl=androidtv-ap=26.12.07.0-ut=paid-ttl=1800-type=paid-raf=1798122075-~hmac=7b01177ff4d134fc2f1c4c6f047caef7f88ac47db23be1a0239ac5f479984311
+
+#EXTINF:-1 tvg-id="1540089749" tvg-name="India vs Sri Lanka: 2nd T20I" tvg-logo="https://img1.hotstarext.com/image/upload/sources/r1/cms/prod/7462/1798118397462-h" group-title="Hotstar", ENGLISH 4K DV ADSFREE 30M
+#HS-CID:1540089749
+#EXTHTTP:{"Origin":"https://www.hotstar.com","Referer":"https://www.hotstar.com/"}
+#EXTVLCOPT:http-extra-headers=Origin: https://www.hotstar.com
+#EXTVLCOPT:http-referrer=https://www.hotstar.com/
+#EXTVLCOPT:http-user-agent=Hotstar;in.startv.hotstar/26.12.07.0.4767 (Android/16)
+https://live11p-pristine-akt.cdn.hotstar.com/cmaf/live/2122742/inallow-indvssl-2026/eng/1540089749/15mindvrm010807340e43fd486dbc9edc7289901e4a24december2026/master_a.m3u8?a=s&asn_id=tffsz&content_id=1540089749&language=english&layer=master&media_codec=codec%3Ddvh265%3Adr%3Ddv&playback_host=live11p-pristine-akt.cdn.hotstar.com&playback_proto=http&random=inallow-indvssl-2026&si_match_id=728163&hdnea=exp=1798123275~acl=/cmaf/live/2122742/inallow-indvssl-2026/eng/1540089749/15mindvrm010807340e43fd486dbc9edc7289901e4a24december2026/master_a*~data=ip=Q6jxBurZfVAv1OzyrHhXfCfK6Xc0tQFuMMeWDcVpuiJO6Wji0D8Jstp-userid=8T2hkUFTDFr4lo7aBfFuQF3omug2zRXkvYW466laRnNA-did=2JY00EDsFOz37KOr1pxmajfmq5jfA2JPxUz3XrmOMo18-cc=in-bl=jhs-sp=HotstarPremiumSmp-ctype=sport_live-de=5-pl=androidtv-ap=26.12.07.0-ut=paid-ttl=1800-type=paid-raf=1798122075-~hmac=dc3ce1a380374482c49c34c54294cac96943b54172baa4e6bc0c563be2ecfe43
+
+#EXTINF:-1 tvg-id="1540089749" tvg-name="India vs Sri Lanka: 2nd T20I" tvg-logo="https://img1.hotstarext.com/image/upload/sources/r1/cms/prod/7462/1798118397462-h" group-title="Hotstar", ENGLISH 4K DV BACK-UP 30M
+#HS-CID:1540089749
+#EXTHTTP:{"Origin":"https://www.hotstar.com","Referer":"https://www.hotstar.com/"}
+#EXTVLCOPT:http-extra-headers=Origin: https://www.hotstar.com
+#EXTVLCOPT:http-referrer=https://www.hotstar.com/
+#EXTVLCOPT:http-user-agent=Hotstar;in.startv.hotstar/26.12.07.0.4767 (Android/16)
+https://live11p.hotstar.com/cmaf/live/2122742/inallow-indvssl-2026/eng/1540089749/15mindvrm010807340e43fd486dbc9edc7289901e4a24december2026/master_a.m3u8?a=s&asn_id=tffsz&content_id=1540089749&language=english&layer=master&media_codec=codec%3Ddvh265%3Adr%3Ddv&playback_host=live11p-pristine-akt.cdn.hotstar.com&playback_proto=http&random=inallow-indvssl-2026&si_match_id=728163&hdnea=exp=1798123275~acl=/cmaf/live/2122742/inallow-indvssl-2026/eng/1540089749/15mindvrm010807340e43fd486dbc9edc7289901e4a24december2026/master_a*~data=ip=Q6jxBurZfVAv1OzyrHhXfCfK6Xc0tQFuMMeWDcVpuiJO6Wji0D8Jstp-userid=8T2hkUFTDFr4lo7aBfFuQF3omug2zRXkvYW466laRnNA-did=2JY00EDsFOz37KOr1pxmajfmq5jfA2JPxUz3XrmOMo18-cc=in-bl=jhs-sp=HotstarPremiumSmp-ctype=sport_live-de=5-pl=androidtv-ap=26.12.07.0-ut=paid-ttl=1800-type=paid-raf=1798122075-~hmac=dc3ce1a380374482c49c34c54294cac96943b54172baa4e6bc0c563be2ecfe43
+
+#EXTINF:-1 tvg-id="1540089749" tvg-name="India vs Sri Lanka: 2nd T20I" tvg-logo="https://img1.hotstarext.com/image/upload/sources/r1/cms/prod/7462/1798118397462-h" group-title="Hotstar", HINDI 4K DV ADSFREE 30M
+#HS-CID:1540089749
+#EXTHTTP:{"Origin":"https://www.hotstar.com","Referer":"https://www.hotstar.com/"}
+#EXTVLCOPT:http-extra-headers=Origin: https://www.hotstar.com
+#EXTVLCOPT:http-referrer=https://www.hotstar.com/
+#EXTVLCOPT:http-user-agent=Hotstar;in.startv.hotstar/26.12.07.0.4767 (Android/16)
+https://live12p-pristine-akt.cdn.hotstar.com/cmaf/live/2024714/inallow-indvssl-2026/hin/1540089749/15mindvrm010807340e43fd486dbc9edc7289901e4a24december2026/master_a.m3u8?a=ns&hdnea=exp=1798123276~acl=/cmaf/live/2024714/inallow-indvssl-2026/hin/1540089749/15mindvrm010807340e43fd486dbc9edc7289901e4a24december2026/master_a*~data=ip=Q6jxBurZfVAv1OzyrHhXfCfK6Xc0tQFuMMeWDcVpuiJO6Wji0D8Jstp-userid=SCZFr09UzIhWI9rpAMzuqF90BZgRIi5CgpTkgmBhaPuo-did=E3y4EJMi4wTWa7SDZjpkEdCdflchAlCQBzNcDuiqXdKG-cc=in-bl=jhs-sp=HotstarPremiumSmp-ctype=sport_live-de=5-pl=androidtv-ap=26.12.07.0-ut=paid-ttl=1800-type=paid-raf=1798122076-~hmac=296bc9c234ff7ac31d1225c9e508574a890f5b7eb6b39c757bcf448a014d701f
+
+#EXTINF:-1 tvg-id="1540089749" tvg-name="India vs Sri Lanka: 2nd T20I" tvg-logo="https://img1.hotstarext.com/image/upload/sources/r1/cms/prod/7462/1798118397462-h" group-title="Hotstar", HINDI 4K DV BACK-UP 30M
+#HS-CID:1540089749
+#EXTHTTP:{"Origin":"https://www.hotstar.com","Referer":"https://www.hotstar.com/"}
+#EXTVLCOPT:http-extra-headers=Origin: https://www.hotstar.com
+#EXTVLCOPT:http-referrer=https://www.hotstar.com/
+#EXTVLCOPT:http-user-agent=Hotstar;in.startv.hotstar/26.12.07.0.4767 (Android/16)
+https://live12mp.hotstar.com/out/v1/hin/1540089749_hindi4kdvssai_a581775d/inallow-indvssl-2026_cmaf_hls_unencrypted/master-a.m3u8?a=s&asn_id=tffsz&content_id=1540089749&language=hindi&layer=master&media_codec=codec%3Ddvh265%3Adr%3Ddv&playback_host=live12mp-pristine-akt.cdn.hotstar.com&playback_proto=http&random=inallow-indvssl-2026&si_match_id=728163&hdnea=exp=1798123276~acl=/out/v1/hin/1540089749_hindi4kdvssai_a581775d/inallow-indvssl-2026_cmaf_hls_unencrypted/master-a*~data=ip=Q6jxBurZfVAv1OzyrHhXfCfK6Xc0tQFuMMeWDcVpuiJO6Wji0D8Jstp-userid=SCZFr09UzIhWI9rpAMzuqF90BZgRIi5CgpTkgmBhaPuo-did=E3y4EJMi4wTWa7SDZjpkEdCdflchAlCQBzNcDuiqXdKG-cc=in-bl=jhs-sp=HotstarPremiumSmp-ctype=sport_live-de=5-pl=androidtv-ap=26.12.07.0-ut=paid-ttl=1800-type=paid-raf=1798122076-~hmac=30fce873d05c1209ed8fd4a0ba0b12cfc579b62815007e056a4c6c711b42f4ae
+
+#EXTINF:-1 tvg-id="1540089749" tvg-name="India vs Sri Lanka: 2nd T20I" tvg-logo="https://img1.hotstarext.com/image/upload/sources/r1/cms/prod/7462/1798118397462-h" group-title="Hotstar", HINDI 4K SDR ADSFREE 30M
+#HS-CID:1540089749
+#EXTHTTP:{"Origin":"https://www.hotstar.com","Referer":"https://www.hotstar.com/"}
+#EXTVLCOPT:http-extra-headers=Origin: https://www.hotstar.com
+#EXTVLCOPT:http-referrer=https://www.hotstar.com/
+#EXTVLCOPT:http-user-agent=Hotstar;in.startv.hotstar/26.12.07.0.4767 (Android/16)
+https://live12p-pristine-akt.cdn.hotstar.com/cmaf/live/2108404/inallow-indvssl-2026/hin/1540089749/15mindvrm010807340e43fd486dbc9edc7289901e4a24december2026/master_a.m3u8?a=s&asn_id=tffsz&content_id=1540089749&language=hindi&layer=master&media_codec=codec%3Dh265%3Adr%3Dsdr&playback_host=live12p-pristine-akt.cdn.hotstar.com&playback_proto=http&random=inallow-indvssl-2026&si_match_id=728163&hdnea=exp=1798123275~acl=/cmaf/live/2108404/inallow-indvssl-2026/hin/1540089749/15mindvrm010807340e43fd486dbc9edc7289901e4a24december2026/master_a*~data=ip=Q6jxBurZfVAv1OzyrHhXfCfK6Xc0tQFuMMeWDcVpuiJO6Wji0D8Jstp-userid=FbvWWDs5imwJ1uvMMN761Br2RBlXuHuEYKcEeeZ74qC9-did=FCs4BXa4QZwnLZGbcJZUbVI7tDNOzIvGFnhZ4GS1JlFs-cc=in-bl=jhs-sp=HotstarPremiumSmp-ctype=sport_live-de=5-pl=androidtv-ap=26.12.07.0-ut=paid-ttl=1800-type=paid-raf=1798122075-~hmac=4ab3e367785bbb3a8d37b13360da98d85cf8263d2d51ddc42040e597007cb440
+
+#EXTINF:-1 tvg-id="1540089749" tvg-name="India vs Sri Lanka: 2nd T20I" tvg-logo="https://img1.hotstarext.com/image/upload/sources/r1/cms/prod/7462/1798118397462-h" group-title="Hotstar", HINDI 4K SDR BACK-UP 30M
+#HS-CID:1540089749
+#EXTHTTP:{"Origin":"https://www.hotstar.com","Referer":"https://www.hotstar.com/"}
+#EXTVLCOPT:http-extra-headers=Origin: https://www.hotstar.com
+#EXTVLCOPT:http-referrer=https://www.hotstar.com/
+#EXTVLCOPT:http-user-agent=Hotstar;in.startv.hotstar/26.12.07.0.4767 (Android/16)
+https://live12p.hotstar.com/cmaf/live/2108404/inallow-indvssl-2026/hin/1540089749/15mindvrm010807340e43fd486dbc9edc7289901e4a24december2026/master_a.m3u8?a=s&asn_id=tffsz&content_id=1540089749&language=hindi&layer=master&media_codec=codec%3Dh265%3Adr%3Dsdr&playback_host=live12p-pristine-akt.cdn.hotstar.com&playback_proto=http&random=inallow-indvssl-2026&si_match_id=728163&hdnea=exp=1798123275~acl=/cmaf/live/2108404/inallow-indvssl-2026/hin/1540089749/15mindvrm010807340e43fd486dbc9edc7289901e4a24december2026/master_a*~data=ip=Q6jxBurZfVAv1OzyrHhXfCfK6Xc0tQFuMMeWDcVpuiJO6Wji0D8Jstp-userid=FbvWWDs5imwJ1uvMMN761Br2RBlXuHuEYKcEeeZ74qC9-did=FCs4BXa4QZwnLZGbcJZUbVI7tDNOzIvGFnhZ4GS1JlFs-cc=in-bl=jhs-sp=HotstarPremiumSmp-ctype=sport_live-de=5-pl=androidtv-ap=26.12.07.0-ut=paid-ttl=1800-type=paid-raf=1798122075-~hmac=4ab3e367785bbb3a8d37b13360da98d85cf8263d2d51ddc42040e597007cb440
+
+#EXTINF:-1 tvg-id="1540089749" tvg-name="India vs Sri Lanka: 2nd T20I" tvg-logo="https://img1.hotstarext.com/image/upload/sources/r1/cms/prod/7462/1798118397462-h" group-title="Hotstar", HINDI 4K HDR ADSFREE 30M
+#HS-CID:1540089749
+#EXTHTTP:{"Origin":"https://www.hotstar.com","Referer":"https://www.hotstar.com/"}
+#EXTVLCOPT:http-extra-headers=Origin: https://www.hotstar.com
+#EXTVLCOPT:http-referrer=https://www.hotstar.com/
+#EXTVLCOPT:http-user-agent=Hotstar;in.startv.hotstar/26.12.07.0.4767 (Android/16)
+https://live12p-pristine-akt.cdn.hotstar.com/cmaf/live/2024711/inallow-indvssl-2026/hin/1540089749/15mindvrm010807340e43fd486dbc9edc7289901e4a24december2026/master_a.m3u8?a=ns&hdnea=exp=1798123276~acl=/cmaf/live/2024711/inallow-indvssl-2026/hin/1540089749/15mindvrm010807340e43fd486dbc9edc7289901e4a24december2026/master_a*~data=ip=Q6jxBurZfVAv1OzyrHhXfCfK6Xc0tQFuMMeWDcVpuiJO6Wji0D8Jstp-userid=q7dURIH44hXUGvw1Kb2uwoBt9WdsfxIOdgKHnTZqyaRp-did=4wAHwEuMyjeitJIxg07ZOboWxw8JJqZS4mFI5WJPMh8q-cc=in-bl=jhs-sp=HotstarPremiumSmp-ctype=sport_live-de=6-pl=androidtv-ap=26.12.07.0-ut=paid-ttl=1800-type=paid-raf=1798122076-~hmac=b3790958ea26d545f9b16c2f79b2bc8c79e0a80692840df5d7800f2d7dbe3251
+
+#EXTINF:-1 tvg-id="1540089749" tvg-name="India vs Sri Lanka: 2nd T20I" tvg-logo="https://img1.hotstarext.com/image/upload/sources/r1/cms/prod/7462/1798118397462-h" group-title="Hotstar", HINDI 4K HDR BACK-UP 30M
+#HS-CID:1540089749
+#EXTHTTP:{"Origin":"https://www.hotstar.com","Referer":"https://www.hotstar.com/"}
+#EXTVLCOPT:http-extra-headers=Origin: https://www.hotstar.com
+#EXTVLCOPT:http-referrer=https://www.hotstar.com/
+#EXTVLCOPT:http-user-agent=Hotstar;in.startv.hotstar/26.12.07.0.4767 (Android/16)
+https://live12p.hotstar.com/cmaf/live/2024711/inallow-indvssl-2026/hin/1540089749/15mindvrm010807340e43fd486dbc9edc7289901e4a24december2026/master_a.m3u8?a=ns&hdnea=exp=1798123276~acl=/cmaf/live/2024711/inallow-indvssl-2026/hin/1540089749/15mindvrm010807340e43fd486dbc9edc7289901e4a24december2026/master_a*~data=ip=Q6jxBurZfVAv1OzyrHhXfCfK6Xc0tQFuMMeWDcVpuiJO6Wji0D8Jstp-userid=q7dURIH44hXUGvw1Kb2uwoBt9WdsfxIOdgKHnTZqyaRp-did=4wAHwEuMyjeitJIxg07ZOboWxw8JJqZS4mFI5WJPMh8q-cc=in-bl=jhs-sp=HotstarPremiumSmp-ctype=sport_live-de=6-pl=androidtv-ap=26.12.07.0-ut=paid-ttl=1800-type=paid-raf=1798122076-~hmac=b3790958ea26d545f9b16c2f79b2bc8c79e0a80692840df5d7800f2d7dbe3251
+
+#EXTINF:-1 tvg-id="1540089749" tvg-name="India vs Sri Lanka: 2nd T20I" tvg-logo="https://img1.hotstarext.com/image/upload/sources/r1/cms/prod/7462/1798118397462-h" group-title="Hotstar", TELUGU 4K SDR ADSFREE 30M
+#HS-CID:1540089749
+#EXTHTTP:{"Origin":"https://www.hotstar.com","Referer":"https://www.hotstar.com/"}
+#EXTVLCOPT:http-extra-headers=Origin: https://www.hotstar.com
+#EXTVLCOPT:http-referrer=https://www.hotstar.com/
+#EXTVLCOPT:http-user-agent=Hotstar;in.startv.hotstar/26.12.07.0.4767 (Android/16)
+https://live14p-pristine-akt.cdn.hotstar.com/cmaf/live/2024716/inallow-indvssl-2026/tel/1540089749/15mindvrm010807340e43fd486dbc9edc7289901e4a24december2026/master_a.m3u8?a=s&asn_id=tffsz&content_id=1540089749&language=telugu&layer=master&media_codec=codec%3Dh265%3Adr%3Dsdr&playback_host=live14p-pristine-akt.cdn.hotstar.com&playback_proto=http&random=inallow-indvssl-2026&si_match_id=728163&hdnea=exp=1798123276~acl=/cmaf/live/2024716/inallow-indvssl-2026/tel/1540089749/15mindvrm010807340e43fd486dbc9edc7289901e4a24december2026/master_a*~data=ip=Q6jxBurZfVAv1OzyrHhXfCfK6Xc0tQFuMMeWDcVpuiJO6Wji0D8Jstp-userid=3MOPpRAbRnYijOE3vRx4119sFYEX0mk9R1f32CL4YvQc-did=pobIRwmOeR9PayPfXuqAIdUMYdaH6QNuOSXtMVG1p0QE-cc=in-bl=jhs-sp=HotstarPremiumSmp-ctype=sport_live-de=5-pl=androidtv-ap=26.12.07.0-ut=paid-ttl=1800-type=paid-raf=1798122076-~hmac=3b844f85e990f60a41ed0bfb6f060fdc7234a54a632e1749e4971f76d2ee55a6
+
+#EXTINF:-1 tvg-id="1540089749" tvg-name="India vs Sri Lanka: 2nd T20I" tvg-logo="https://img1.hotstarext.com/image/upload/sources/r1/cms/prod/7462/1798118397462-h" group-title="Hotstar", TELUGU 4K SDR BACK-UP 30M
+#HS-CID:1540089749
+#EXTHTTP:{"Origin":"https://www.hotstar.com","Referer":"https://www.hotstar.com/"}
+#EXTVLCOPT:http-extra-headers=Origin: https://www.hotstar.com
+#EXTVLCOPT:http-referrer=https://www.hotstar.com/
+#EXTVLCOPT:http-user-agent=Hotstar;in.startv.hotstar/26.12.07.0.4767 (Android/16)
+https://live14p.hotstar.com/cmaf/live/2024716/inallow-indvssl-2026/tel/1540089749/15mindvrm010807340e43fd486dbc9edc7289901e4a24december2026/master_a.m3u8?a=s&asn_id=tffsz&content_id=1540089749&language=telugu&layer=master&media_codec=codec%3Dh265%3Adr%3Dsdr&playback_host=live14p-pristine-akt.cdn.hotstar.com&playback_proto=http&random=inallow-indvssl-2026&si_match_id=728163&hdnea=exp=1798123276~acl=/cmaf/live/2024716/inallow-indvssl-2026/tel/1540089749/15mindvrm010807340e43fd486dbc9edc7289901e4a24december2026/master_a*~data=ip=Q6jxBurZfVAv1OzyrHhXfCfK6Xc0tQFuMMeWDcVpuiJO6Wji0D8Jstp-userid=3MOPpRAbRnYijOE3vRx4119sFYEX0mk9R1f32CL4YvQc-did=pobIRwmOeR9PayPfXuqAIdUMYdaH6QNuOSXtMVG1p0QE-cc=in-bl=jhs-sp=HotstarPremiumSmp-ctype=sport_live-de=5-pl=androidtv-ap=26.12.07.0-ut=paid-ttl=1800-type=paid-raf=1798122076-~hmac=3b844f85e990f60a41ed0bfb6f060fdc7234a54a632e1749e4971f76d2ee55a6
+
+#EXTINF:-1 tvg-id="1540089749" tvg-name="India vs Sri Lanka: 2nd T20I" tvg-logo="https://img1.hotstarext.com/image/upload/sources/r1/cms/prod/7462/1798118397462-h" group-title="Hotstar", BHOJPURI 4K SDR ADSFREE 30M
+#HS-CID:1540089749
+#EXTHTTP:{"Origin":"https://www.hotstar.com","Referer":"https://www.hotstar.com/"}
+#EXTVLCOPT:http-extra-headers=Origin: https://www.hotstar.com
+#EXTVLCOPT:http-referrer=https://www.hotstar.com/
+#EXTVLCOPT:http-user-agent=Hotstar;in.startv.hotstar/26.12.07.0.4767 (Android/16)
+https://live14p-pristine-akt.cdn.hotstar.com/cmaf/live/2117794/inallow-indvssl-2026/bho/1540089749/15mindvrm010807340e43fd486dbc9edc7289901e4a24december2026/master_a.m3u8?a=s&asn_id=tffsz&content_id=1540089749&language=bhojpuri&layer=master&media_codec=codec%3Dh265%3Adr%3Dsdr&playback_host=live14p-pristine-akt.cdn.hotstar.com&playback_proto=http&random=inallow-indvssl-2026&si_match_id=728163&hdnea=exp=1798123276~acl=/cmaf/live/2117794/inallow-indvssl-2026/bho/1540089749/15mindvrm010807340e43fd486dbc9edc7289901e4a24december2026/master_a*~data=ip=Q6jxBurZfVAv1OzyrHhXfCfK6Xc0tQFuMMeWDcVpuiJO6Wji0D8Jstp-userid=VLpkDl4ZPIHHgKLKv04tz2y6dB3wuHhxLlPHLsmn9R8E-did=AyCroh1dmdza3bDkr9NXcFRz4qGdnpeeJSCi7MBCw0bj-cc=in-bl=jhs-sp=HotstarPremiumSmp-ctype=sport_live-de=5-pl=androidtv-ap=26.12.07.0-ut=paid-ttl=1800-type=paid-raf=1798122076-~hmac=9b542ad5977f232f383db8fe18f474d8a3cc23fa24ec96bfda06bd92a7b51302
+
+#EXTINF:-1 tvg-id="1540089749" tvg-name="India vs Sri Lanka: 2nd T20I" tvg-logo="https://img1.hotstarext.com/image/upload/sources/r1/cms/prod/7462/1798118397462-h" group-title="Hotstar", BHOJPURI 4K SDR BACK-UP 30M
+#HS-CID:1540089749
+#EXTHTTP:{"Origin":"https://www.hotstar.com","Referer":"https://www.hotstar.com/"}
+#EXTVLCOPT:http-extra-headers=Origin: https://www.hotstar.com
+#EXTVLCOPT:http-referrer=https://www.hotstar.com/
+#EXTVLCOPT:http-user-agent=Hotstar;in.startv.hotstar/26.12.07.0.4767 (Android/16)
+https://live14p.hotstar.com/cmaf/live/2117794/inallow-indvssl-2026/bho/1540089749/15mindvrm010807340e43fd486dbc9edc7289901e4a24december2026/master_a.m3u8?a=s&asn_id=tffsz&content_id=1540089749&language=bhojpuri&layer=master&media_codec=codec%3Dh265%3Adr%3Dsdr&playback_host=live14p-pristine-akt.cdn.hotstar.com&playback_proto=http&random=inallow-indvssl-2026&si_match_id=728163&hdnea=exp=1798123276~acl=/cmaf/live/2117794/inallow-indvssl-2026/bho/1540089749/15mindvrm010807340e43fd486dbc9edc7289901e4a24december2026/master_a*~data=ip=Q6jxBurZfVAv1OzyrHhXfCfK6Xc0tQFuMMeWDcVpuiJO6Wji0D8Jstp-userid=VLpkDl4ZPIHHgKLKv04tz2y6dB3wuHhxLlPHLsmn9R8E-did=AyCroh1dmdza3bDkr9NXcFRz4qGdnpeeJSCi7MBCw0bj-cc=in-bl=jhs-sp=HotstarPremiumSmp-ctype=sport_live-de=5-pl=androidtv-ap=26.12.07.0-ut=paid-ttl=1800-type=paid-raf=1798122076-~hmac=9b542ad5977f232f383db8fe18f474d8a3cc23fa24ec96bfda06bd92a7b51302
+
+#EXTINF:-1 tvg-id="1540089749" tvg-name="India vs Sri Lanka: 2nd T20I" tvg-logo="https://img1.hotstarext.com/image/upload/sources/r1/cms/prod/7462/1798118397462-h" group-title="Hotstar", TAMIL 4K SDR ADSFREE 30M
+#HS-CID:1540089749
+#EXTHTTP:{"Origin":"https://www.hotstar.com","Referer":"https://www.hotstar.com/"}
+#EXTVLCOPT:http-extra-headers=Origin: https://www.hotstar.com
+#EXTVLCOPT:http-referrer=https://www.hotstar.com/
+#EXTVLCOPT:http-user-agent=Hotstar;in.startv.hotstar/26.12.07.0.4767 (Android/16)
+https://live13p-pristine-akt.cdn.hotstar.com/cmaf/live/2024712/inallow-indvssl-2026/tam/1540089749/15mindvrm010807340e43fd486dbc9edc7289901e4a24december2026/master_a.m3u8?a=ns&hdnea=exp=1798123276~acl=/cmaf/live/2024712/inallow-indvssl-2026/tam/1540089749/15mindvrm010807340e43fd486dbc9edc7289901e4a24december2026/master_a*~data=ip=Q6jxBurZfVAv1OzyrHhXfCfK6Xc0tQFuMMeWDcVpuiJO6Wji0D8Jstp-userid=aCFNJ4fHTruV3GP6VIMZr5NDA0gqExPeocGDjKIQZOpl-did=5ENIr7McuAE4kHNE1yX0sqjDPhTldUascZ0dCNehmGPt-cc=in-bl=jhs-sp=HotstarPremiumSmp-ctype=sport_live-de=7-pl=androidtv-ap=26.12.07.0-ut=paid-ttl=1800-type=paid-raf=1798122076-~hmac=bc329f2c6ad1f91e7563317692f48edc90a1e76c256d538745e43a6f804597a5
+
+#EXTINF:-1 tvg-id="1540089749" tvg-name="India vs Sri Lanka: 2nd T20I" tvg-logo="https://img1.hotstarext.com/image/upload/sources/r1/cms/prod/7462/1798118397462-h" group-title="Hotstar", TAMIL 4K SDR BACK-UP 30M
+#HS-CID:1540089749
+#EXTHTTP:{"Origin":"https://www.hotstar.com","Referer":"https://www.hotstar.com/"}
+#EXTVLCOPT:http-extra-headers=Origin: https://www.hotstar.com
+#EXTVLCOPT:http-referrer=https://www.hotstar.com/
+#EXTVLCOPT:http-user-agent=Hotstar;in.startv.hotstar/26.12.07.0.4767 (Android/16)
+https://live13p.hotstar.com/cmaf/live/2024712/inallow-indvssl-2026/tam/1540089749/15mindvrm010807340e43fd486dbc9edc7289901e4a24december2026/master_a.m3u8?a=ns&hdnea=exp=1798123276~acl=/cmaf/live/2024712/inallow-indvssl-2026/tam/1540089749/15mindvrm010807340e43fd486dbc9edc7289901e4a24december2026/master_a*~data=ip=Q6jxBurZfVAv1OzyrHhXfCfK6Xc0tQFuMMeWDcVpuiJO6Wji0D8Jstp-userid=aCFNJ4fHTruV3GP6VIMZr5NDA0gqExPeocGDjKIQZOpl-did=5ENIr7McuAE4kHNE1yX0sqjDPhTldUascZ0dCNehmGPt-cc=in-bl=jhs-sp=HotstarPremiumSmp-ctype=sport_live-de=7-pl=androidtv-ap=26.12.07.0-ut=paid-ttl=1800-type=paid-raf=1798122076-~hmac=bc329f2c6ad1f91e7563317692f48edc90a1e76c256d538745e43a6f804597a5
+
+#EXTINF:-1 tvg-id="1540089749" tvg-name="India vs Sri Lanka: 2nd T20I" tvg-logo="https://img1.hotstarext.com/image/upload/sources/r1/cms/prod/7462/1798118397462-h" group-title="Hotstar", KANNADA 4K SDR ADSFREE 30M
+#HS-CID:1540089749
+#EXTHTTP:{"Origin":"https://www.hotstar.com","Referer":"https://www.hotstar.com/"}
+#EXTVLCOPT:http-extra-headers=Origin: https://www.hotstar.com
+#EXTVLCOPT:http-referrer=https://www.hotstar.com/
+#EXTVLCOPT:http-user-agent=Hotstar;in.startv.hotstar/26.12.07.0.4767 (Android/16)
+https://live15p-pristine-akt.cdn.hotstar.com/cmaf/live/2024718/inallow-indvssl-2026/kan/1540089749/15mindvrm010807340e43fd486dbc9edc7289901e4a24december2026/master_a.m3u8?a=ns&hdnea=exp=1798123277~acl=/cmaf/live/2024718/inallow-indvssl-2026/kan/1540089749/15mindvrm010807340e43fd486dbc9edc7289901e4a24december2026/master_a*~data=ip=Q6jxBurZfVAv1OzyrHhXfCfK6Xc0tQFuMMeWDcVpuiJO6Wji0D8Jstp-userid=EhmxYJgYUNxdaUWiNhq217P7ENcXx3epiNFrgw6MKLTP-did=XVwISpEmb6UOk5kEcgDv7t9F6Bkr0sjKGXaWqWCmGCKh-cc=in-bl=jhs-sp=HotstarPremiumSmp-ctype=sport_live-de=5-pl=androidtv-ap=26.12.07.0-ut=paid-ttl=1800-type=paid-raf=1798122077-~hmac=ffbd3156cfd0060d01ef72ea208d6e161c51d237be2a7afad803ba8f628d8c6a
+
+#EXTINF:-1 tvg-id="1540089749" tvg-name="India vs Sri Lanka: 2nd T20I" tvg-logo="https://img1.hotstarext.com/image/upload/sources/r1/cms/prod/7462/1798118397462-h" group-title="Hotstar", KANNADA 4K SDR BACK-UP 30M
+#HS-CID:1540089749
+#EXTHTTP:{"Origin":"https://www.hotstar.com","Referer":"https://www.hotstar.com/"}
+#EXTVLCOPT:http-extra-headers=Origin: https://www.hotstar.com
+#EXTVLCOPT:http-referrer=https://www.hotstar.com/
+#EXTVLCOPT:http-user-agent=Hotstar;in.startv.hotstar/26.12.07.0.4767 (Android/16)
+https://live15p.hotstar.com/cmaf/live/2024718/inallow-indvssl-2026/kan/1540089749/15mindvrm010807340e43fd486dbc9edc7289901e4a24december2026/master_a.m3u8?a=ns&hdnea=exp=1798123277~acl=/cmaf/live/2024718/inallow-indvssl-2026/kan/1540089749/15mindvrm010807340e43fd486dbc9edc7289901e4a24december2026/master_a*~data=ip=Q6jxBurZfVAv1OzyrHhXfCfK6Xc0tQFuMMeWDcVpuiJO6Wji0D8Jstp-userid=EhmxYJgYUNxdaUWiNhq217P7ENcXx3epiNFrgw6MKLTP-did=XVwISpEmb6UOk5kEcgDv7t9F6Bkr0sjKGXaWqWCmGCKh-cc=in-bl=jhs-sp=HotstarPremiumSmp-ctype=sport_live-de=5-pl=androidtv-ap=26.12.07.0-ut=paid-ttl=1800-type=paid-raf=1798122077-~hmac=ffbd3156cfd0060d01ef72ea208d6e161c51d237be2a7afad803ba8f628d8c6a
+
+#EXTINF:-1 tvg-id="1540089749" tvg-name="India vs Sri Lanka: 2nd T20I" tvg-logo="https://img1.hotstarext.com/image/upload/sources/r1/cms/prod/7462/1798118397462-h" group-title="Hotstar", BENGALI 4K SDR ADSFREE 30M
+#HS-CID:1540089749
+#EXTHTTP:{"Origin":"https://www.hotstar.com","Referer":"https://www.hotstar.com/"}
+#EXTVLCOPT:http-extra-headers=Origin: https://www.hotstar.com
+#EXTVLCOPT:http-referrer=https://www.hotstar.com/
+#EXTVLCOPT:http-user-agent=Hotstar;in.startv.hotstar/26.12.07.0.4767 (Android/16)
+https://live13p-pristine-akt.cdn.hotstar.com/cmaf/live/2024715/inallow-indvssl-2026/ben/1540089749/15mindvrm010807340e43fd486dbc9edc7289901e4a24december2026/master_a.m3u8?a=s&asn_id=tffsz&content_id=1540089749&language=bengali&layer=master&media_codec=codec%3Dh265%3Adr%3Dsdr&playback_host=live13p-pristine-akt.cdn.hotstar.com&playback_proto=http&random=inallow-indvssl-2026&si_match_id=728163&hdnea=exp=1798123276~acl=/cmaf/live/2024715/inallow-indvssl-2026/ben/1540089749/15mindvrm010807340e43fd486dbc9edc7289901e4a24december2026/master_a*~data=ip=Q6jxBurZfVAv1OzyrHhXfCfK6Xc0tQFuMMeWDcVpuiJO6Wji0D8Jstp-userid=O1TXyLkbPlsPDcCmB4NV3Fv0ukQidIbc4362Br7WDX8i-did=FvGVG2XDSvHuMz3IqEIIx9Augq03sLUVnzhYywQx8FFP-cc=in-bl=jhs-sp=HotstarPremiumSmp-ctype=sport_live-de=5-pl=androidtv-ap=26.12.07.0-ut=paid-ttl=1800-type=paid-raf=1798122076-~hmac=24d6d821ea16b4491c4d6fec885e68c2912fc0bbf0cacbd9523e08dd8b6c62aa
+
+#EXTINF:-1 tvg-id="1540089749" tvg-name="India vs Sri Lanka: 2nd T20I" tvg-logo="https://img1.hotstarext.com/image/upload/sources/r1/cms/prod/7462/1798118397462-h" group-title="Hotstar", BENGALI 4K SDR BACK-UP 30M
+#HS-CID:1540089749
+#EXTHTTP:{"Origin":"https://www.hotstar.com","Referer":"https://www.hotstar.com/"}
+#EXTVLCOPT:http-extra-headers=Origin: https://www.hotstar.com
+#EXTVLCOPT:http-referrer=https://www.hotstar.com/
+#EXTVLCOPT:http-user-agent=Hotstar;in.startv.hotstar/26.12.07.0.4767 (Android/16)
+https://live13p.hotstar.com/cmaf/live/2024715/inallow-indvssl-2026/ben/1540089749/15mindvrm010807340e43fd486dbc9edc7289901e4a24december2026/master_a.m3u8?a=s&asn_id=tffsz&content_id=1540089749&language=bengali&layer=master&media_codec=codec%3Dh265%3Adr%3Dsdr&playback_host=live13p-pristine-akt.cdn.hotstar.com&playback_proto=http&random=inallow-indvssl-2026&si_match_id=728163&hdnea=exp=1798123276~acl=/cmaf/live/2024715/inallow-indvssl-2026/ben/1540089749/15mindvrm010807340e43fd486dbc9edc7289901e4a24december2026/master_a*~data=ip=Q6jxBurZfVAv1OzyrHhXfCfK6Xc0tQFuMMeWDcVpuiJO6Wji0D8Jstp-userid=O1TXyLkbPlsPDcCmB4NV3Fv0ukQidIbc4362Br7WDX8i-did=FvGVG2XDSvHuMz3IqEIIx9Augq03sLUVnzhYywQx8FFP-cc=in-bl=jhs-sp=HotstarPremiumSmp-ctype=sport_live-de=5-pl=androidtv-ap=26.12.07.0-ut=paid-ttl=1800-type=paid-raf=1798122076-~hmac=24d6d821ea16b4491c4d6fec885e68c2912fc0bbf0cacbd9523e08dd8b6c62aa
+
+#EXTINF:-1 tvg-id="1540089749" tvg-name="India vs Sri Lanka: 2nd T20I" tvg-logo="https://img1.hotstarext.com/image/upload/sources/r1/cms/prod/7462/1798118397462-h" group-title="Hotstar", HARYANVI 4K SDR ADSFREE 30M
+#HS-CID:1540089749
+#EXTHTTP:{"Origin":"https://www.hotstar.com","Referer":"https://www.hotstar.com/"}
+#EXTVLCOPT:http-extra-headers=Origin: https://www.hotstar.com
+#EXTVLCOPT:http-referrer=https://www.hotstar.com/
+#EXTVLCOPT:http-user-agent=Hotstar;in.startv.hotstar/26.12.07.0.4767 (Android/16)
+https://live14p-pristine-akt.cdn.hotstar.com/cmaf/live/2024717/inallow-indvssl-2026/har/1540089749/15mindvrm010807340e43fd486dbc9edc7289901e4a24december2026/master_a.m3u8?a=s&asn_id=tffsz&content_id=1540089749&language=haryanvi&layer=master&media_codec=codec%3Dh265%3Adr%3Dsdr&playback_host=live14p-pristine-akt.cdn.hotstar.com&playback_proto=http&random=inallow-indvssl-2026&si_match_id=728163&hdnea=exp=1798123276~acl=/cmaf/live/2024717/inallow-indvssl-2026/har/1540089749/15mindvrm010807340e43fd486dbc9edc7289901e4a24december2026/master_a*~data=ip=Q6jxBurZfVAv1OzyrHhXfCfK6Xc0tQFuMMeWDcVpuiJO6Wji0D8Jstp-userid=Tucfr9Q3PrOYVT3Nn0CFgsMXD3lxQmHpakDzsKTvjbxU-did=PZicIEx5Yl5OwVk1PtYe38nE1NK0RIBOrNmdn0Z7GUGc-cc=in-bl=jhs-sp=HotstarPremiumSmp-ctype=sport_live-de=11-pl=androidtv-ap=26.12.07.0-ut=paid-ttl=1800-type=paid-raf=1798122076-~hmac=b7853b858000b7849bd8ef32b1715690e9b8869d323e12193e1705c25dff22ea
+
+#EXTINF:-1 tvg-id="1540089749" tvg-name="India vs Sri Lanka: 2nd T20I" tvg-logo="https://img1.hotstarext.com/image/upload/sources/r1/cms/prod/7462/1798118397462-h" group-title="Hotstar", HARYANVI 4K SDR BACK-UP 30M
+#HS-CID:1540089749
+#EXTHTTP:{"Origin":"https://www.hotstar.com","Referer":"https://www.hotstar.com/"}
+#EXTVLCOPT:http-extra-headers=Origin: https://www.hotstar.com
+#EXTVLCOPT:http-referrer=https://www.hotstar.com/
+#EXTVLCOPT:http-user-agent=Hotstar;in.startv.hotstar/26.12.07.0.4767 (Android/16)
+https://live14p.hotstar.com/cmaf/live/2024717/inallow-indvssl-2026/har/1540089749/15mindvrm010807340e43fd486dbc9edc7289901e4a24december2026/master_a.m3u8?a=s&asn_id=tffsz&content_id=1540089749&language=haryanvi&layer=master&media_codec=codec%3Dh265%3Adr%3Dsdr&playback_host=live14p-pristine-akt.cdn.hotstar.com&playback_proto=http&random=inallow-indvssl-2026&si_match_id=728163&hdnea=exp=1798123276~acl=/cmaf/live/2024717/inallow-indvssl-2026/har/1540089749/15mindvrm010807340e43fd486dbc9edc7289901e4a24december2026/master_a*~data=ip=Q6jxBurZfVAv1OzyrHhXfCfK6Xc0tQFuMMeWDcVpuiJO6Wji0D8Jstp-userid=Tucfr9Q3PrOYVT3Nn0CFgsMXD3lxQmHpakDzsKTvjbxU-did=PZicIEx5Yl5OwVk1PtYe38nE1NK0RIBOrNmdn0Z7GUGc-cc=in-bl=jhs-sp=HotstarPremiumSmp-ctype=sport_live-de=11-pl=androidtv-ap=26.12.07.0-ut=paid-ttl=1800-type=paid-raf=1798122076-~hmac=b7853b858000b7849bd8ef32b1715690e9b8869d323e12193e1705c25dff22ea
 
 #EXTINF:-1 tvg-id="e8a2a594-095b-4d70-abb3-08f7b26a0fb4" tvg-logo="https://images.icc-cricket.com/image/upload/t_ratio16_9-size20/prd/mvvnmzrjzawqpi17eapj" tvg-lang="English" group-title="ICC TV",English | Canada v Uganda (2nd Innings)
 #KODIPROP:inputstream=inputstream.adaptive
@@ -40,5 +215,148 @@ https://swapnofilx.duckdns.org/api/live/tsports/live.m3u8
 http://103.209.196.22:84/feed1001/index.m3u8
 
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/D3%20Trophy%20T20%20vs%20D3%20Trophy%20T20.jpg" group-title="Cricfy", D3 Trophy T20 vs D3 Trophy T20 - FANCODE [IND]
-https://in-mc-vod.fancode.com/mumbai/4251686_english_hls_e31599890766587_1ta-di_h264/index.m3u8
+https://in-mc-vod.fancode.com/mumbai/4251687_english_hls_d31e618a5759730_1ta-di_h264/index.m3u8
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Al-Nasr%20Dubai%20vs%20Khor%20Fakkan.jpg" group-title="Cricfy", Al-Nasr Dubai vs Khor Fakkan - FHD STREAM
+https://gckc0525.edgemaxcdn.org/live/troctru/playlist.m3u8
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Al-Nasr%20Dubai%20vs%20Khor%20Fakkan.jpg" group-title="Cricfy", Al-Nasr Dubai vs Khor Fakkan - HD SERVER
+https://live1080.nyxelledgepipeline.com/live/channel21.flv
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Al-Nasr%20Dubai%20vs%20Khor%20Fakkan.jpg" group-title="Cricfy", Al-Nasr Dubai vs Khor Fakkan - SM IPTV Live
+https://playztv.pages.dev/sss/index.m3u8
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Al-Nasr%20Dubai%20vs%20Khor%20Fakkan.jpg" group-title="Cricfy", Al-Nasr Dubai vs Khor Fakkan - SD STREAM
+http://193.47.62.41/hls/YYYYAA.m3u8
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/India%20vs%20Sri%20Lanka.jpg" group-title="Cricfy", India vs Sri Lanka - WILLOW - AQ
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=dce366b0b7bffab14be4297bda4e8d07:8fbce3270553e25a95bf281de4b5ece5
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/f95tu57kj6/out/v1/ac67e0b3c82146d3a51211d40a7ca055/cenc.mpd
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/India%20vs%20Sri%20Lanka.jpg" group-title="Cricfy", India vs Sri Lanka - TNT SPORTS - AQ
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=69a5aa835a061ce64a630d1046727e40:d02feac8a999bd06bf4059bf33411749
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rhf2dwosdt/out/v1/ee550d2a68d846c797e6ce4de2e8b76d/cenc.mpd
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/India%20vs%20Sri%20Lanka.jpg" group-title="Cricfy", India vs Sri Lanka - TAPMAD - AQ
+https://tencent-cdn.tapmad.com/v1/01a14abbcff31ea540a81c2b41b760/01a14abc06421567ee931e109fa577/main.m3u8
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/India%20vs%20Sri%20Lanka.jpg" group-title="Cricfy", India vs Sri Lanka - WILLOW SPORTS
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=290e09c837da78d5cd961978d390515c:b748836c71e6a4ca68ef5b5652db6247
+https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/tll6uwepxa/out/v1/a7f67cbb33df46539312956427343886/cenc.mpd
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/India%20vs%20Sri%20Lanka.jpg" group-title="Cricfy", India vs Sri Lanka - WILLOW S2 - AQ
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=0715129714edf048e953ce89d53f53db:ebbd9f709f4748b8e21a947098f54e5f
+https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/1sdmi9lmmy/out/v1/079f8e0c6699442c9de4ad5c5bbd3f35/cenc.mpd
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/India%20vs%20Sri%20Lanka.jpg" group-title="Cricfy", India vs Sri Lanka - HOTSTAR EN - [IND]
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=e85897bf6e594d698b7c82646c8e0000:d2dda31234ae40538843e871cd4dcc2a
+https://livetv.hotstar.com/mp1/gec-india-1540068247/9a6e7c30f9194cc1a6a6250cedb115fb/index.mpd?
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/India%20vs%20Sri%20Lanka.jpg" group-title="Cricfy", India vs Sri Lanka - HOTSTAR HINDI - [IND]
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=b9f1cb8a1361457bbd8097f8c2590000:1960274b7ba344cb899eba2e80916774
+https://livetv.hotstar.com/mp1/gec-india-1540068295/5a4eb3ac6e424eef8a30962d2232f80f/index.mpd?
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/India%20vs%20Sri%20Lanka.jpg" group-title="Cricfy", India vs Sri Lanka - HOTSTAR KAN - [IND]
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=eb2f9710abf44bb1bcf51400ccc00000:5f29f372823346e78934431f2a924065
+https://livetv.hotstar.com/mp1/gec-india-1540068322/6409ab04235d4a0886656913f360c0a7/index.mpd?
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/India%20vs%20Sri%20Lanka.jpg" group-title="Cricfy", India vs Sri Lanka - HOTSTAR TAM - [IND]
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=01cc63d414394296bb3e6cfaffee0000:c1fba587fc8b4218ade5ace1e62e5aaf
+https://livetv.hotstar.com/mp2/gec-india-1540068334/3468fd902b12418598cabe63585e7efe/index.mpd?
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/India%20vs%20Sri%20Lanka.jpg" group-title="Cricfy", India vs Sri Lanka - HOTSTAR TEL - [IND]
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=4634b32328f242e3be51c3e06cde0000:42e90ab215bf4a438b55851b5e0f50dc
+https://livetv.hotstar.com/mp2/gec-india-1540068280/e8c0ed405e544793a1f827c477839581/index.mpd?
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/India%20vs%20Sri%20Lanka.jpg" group-title="Cricfy", India vs Sri Lanka - SS SPORTS HINDI - [IND]
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=11073b8f426e5092a2effada3bfaf721:5d1c59a8052956bd056810f260161e5f,a1ce6b9514f35174bda80ddd425bfd88:5c5e158724eced92f92ca8286fb28fd9
+https://jiotvpllive.cdn.jio.com/bpk-tv/Star_Sports_HD1_Hindi_BTS/WDVLive/index.mpd?
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/India%20vs%20Sri%20Lanka.jpg" group-title="Cricfy", India vs Sri Lanka - SS SPORTS EN - [IND]
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=45825561f4ef516691a9e16d1d35dd1d:3951fe7fbf4b0b33e6246fc401f76797,bf95222d9be85d85a91281e796e99481:bc932276031b3e63758cf67b147c3557,f217e9fe133e5b948c323abef1e39b47:63640dc4430d14003def0c97a2dbab4d,eda3132244745c10920b01536bc8a75b:2b5f8bdba279032943a040078bb22b35,06dd6287c4b956419d15d6c8e513aeed:a82d6b850b5c281c0054fc6d55e1c6ba
+https://jiotvpllive.cdn.jio.com/bpk-tv/Star_Sports_HD1_BTS/WDVLive/index.mpd?
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/India%20vs%20Sri%20Lanka.jpg" group-title="Cricfy", India vs Sri Lanka - HOTSTAR EN FHD [IND]
+https://live-jiol.cdn.hotstar.com/hls/live/2024725/inallow-indvssl-2026/hin/1540089749/15mindvrm010807340e43fd486dbc9edc7289901e4a24december2026/master_ap.m3u8?a=ns&hdnea=exp=1798198988~acl=/hls/live/2024725/inallow-indvssl-2026/hin/1540089749/15mindvrm010807340e43fd486dbc9edc7289901e4a24december2026~ttl=86400~type=free~data=ip=XaNF2EjDqbeE0GBLIH2lyH-userid=8W4KWRqOhibYtWscoDJbGC2iz5ialLi35dIXGQqbFbfw-did=bYm7mpPZh1EPNLq8IreK7L-cc=in-bl=jhs-ctype=sport_live-de=1-ut=guest-~hmac=a8a64b1b8c71409951272c42a5da023b2d92b162f8312a23a0d0bd194cbeb1a7
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/India%20vs%20Sri%20Lanka.jpg" group-title="Cricfy", India vs Sri Lanka - WILLOW SP - [IND]
+https://amg01269-amg01269c1-sportstribal-emea-5204.playouts.now.amagi.tv/ts-eu-w1-n2/playlist/amg01269-willowtvfast-willowplus-sportstribalemea/playlist.m3u8
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/India%20vs%20Sri%20Lanka.jpg" group-title="Cricfy", India vs Sri Lanka - STAR SPORTS FHD
+https://spchown.bondsplive.site/852142/logosp.webp?&e=.m3u8
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/India%20vs%20Sri%20Lanka.jpg" group-title="Cricfy", India vs Sri Lanka - SM IPTV Live
+https://khala.futvivosk.com/global/nba12/index.m3u8?token=2119005ef64730938f61a87b96d12d61f1841dd3-ef-1798162215-1798108215
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/India%20vs%20Sri%20Lanka.jpg" group-title="Cricfy", India vs Sri Lanka - WILLOW - AQ
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=3630a97ffaca4d3c0583544bea59ceab:de1207365f0e033854e6320284c46436
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/lpma4bgdgw/out/v1/02cd0765d7ab4486a74a716836471b09/cenc.mpd
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/India%20vs%20Sri%20Lanka.jpg" group-title="Cricfy", India vs Sri Lanka - TNT SPORTS - AQ
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=cc91508324ce9dcaf425a43d58f1d9d4:643e5474d9edd87c7d9091c8c97994ca
+https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/dev1hjwzh9/out/v1/a5f0ee7ad7b24906b14f43bebbbe4678/cenc.mpd?
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/India%20vs%20Sri%20Lanka.jpg" group-title="Cricfy", India vs Sri Lanka - WILLOW S2 - AQ
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=ea624855d71fa25142c38707f3c84f6a:3949dce507866d6f6a90884828b3092f
+https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/f4pm4mh8bt/out/v1/1816160ed1f84e608959b848490b5e2e/cenc.mpd
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/India%20vs%20Sri%20Lanka.jpg" group-title="Cricfy", India vs Sri Lanka - TAPMAD - AQ
+https://multiregion-asia-cdn.tapmad.com/v1/01a14a9fb90c15fc60e91e1786b061/01a14a9feb881ea540a81c2b41b75e/main.m3u8
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/India%20vs%20Sri%20Lanka.jpg" group-title="Cricfy", India vs Sri Lanka - HOTSTAR EN - [IND]
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=14d0c8ee09944c32bafea44a987d0000:74d35f4034b14854bd3ca83dd3aa2fb1
+https://livetv.hotstar.com/mp1/gec-india-1540068250/1d0752e2f605404886fec4ab49cc3350/index.mpd?
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/India%20vs%20Sri%20Lanka.jpg" group-title="Cricfy", India vs Sri Lanka - HOTSTAR HINDI - [IND]
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=effcadcbcc634296a6cf65e231f10000:569c794c69ea496e9ad1887f557ea4dc
+https://livetv.hotstar.com/mp2/gec-india-1540068298/9f99e1af0bdc465b8a3015e3a1a689d8/index.mpd?
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/India%20vs%20Sri%20Lanka.jpg" group-title="Cricfy", India vs Sri Lanka - HOTSTAR KAN - [IND]
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=ae315fa52d544372a525f8b947a50000:8224183f754244c09664e825535aea4e
+https://livetv.hotstar.com/mp2/gec-india-1540068325/822fe9161d924f25a8f14d9a4e6f1b34/index.mpd?
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/India%20vs%20Sri%20Lanka.jpg" group-title="Cricfy", India vs Sri Lanka - HOTSTAR TAM - [IND]
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=8cecd7ec1ee04eecb49ddbdc8c420000:499ea72b59f14337a0acb057cd9dffc0
+https://livetv.hotstar.com/mp2/gec-india-1540068337/9e957d4aa8054fdfa75a02de6c38e8d0/index.mpd?
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/India%20vs%20Sri%20Lanka.jpg" group-title="Cricfy", India vs Sri Lanka - HOTSTAR TEL - [IND]
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=4de245d511444b37a263c1d86ce70000:b326780ffb3d4dcf8d30fbc0f3008a22
+https://livetv.hotstar.com/mp1/gec-india-1540068283/9fdb797729344658957bd7382590c557/index.mpd?
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/India%20vs%20Sri%20Lanka.jpg" group-title="Cricfy", India vs Sri Lanka - TAPMAD S2 - AQ
+https://serieAleague.akamaized.net/hls/live/2107107/A1@25853-tapmad/master.m3u8
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/India%20vs%20Sri%20Lanka.jpg" group-title="Cricfy", India vs Sri Lanka - SS HINDI - IN
+https://jcevents.hotstar.com/bpk-tv/3e2fc1dd48093e6be356a1120c941e84/JioHotstar/3e2fc1dd48093e6be356a1120c941e84.m3u8?
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/India%20vs%20Sri%20Lanka.jpg" group-title="Cricfy", India vs Sri Lanka - SS HINDI HD - IN
+https://jcevents.hotstar.com/bpk-tv/082c75fa2fec61647e9192140d488d30/JioHotstar/082c75fa2fec61647e9192140d488d30.m3u8?
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/India%20vs%20Sri%20Lanka.jpg" group-title="Cricfy", India vs Sri Lanka - SS TAMIL - iN
+https://jcevents.hotstar.com/bpk-tv/ee610073191492bdc18f85cafadf2751/JioHotstar/ee610073191492bdc18f85cafadf2751.m3u8?
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/India%20vs%20Sri%20Lanka.jpg" group-title="Cricfy", India vs Sri Lanka - SS TELUGU - IN
+https://jcevents.hotstar.com/bpk-tv/b4c84678b55d580d7a9037d265be102f/JioHotstar/b4c84678b55d580d7a9037d265be102f.m3u8?
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/G%C3%B6ztepe%20vs%20%C3%87orum%20FK.jpg" group-title="Cricfy", Göztepe vs Çorum FK - SM IPTV Live
+http://193.47.62.41/hls/YYYYAAA.m3u8
 
