@@ -171,26 +171,3 @@ https://live14p.hotstar.com/cmaf/live/2024717/inallow-indvssl-2026/har/154008974
 #EXTHTTP:{"referer":"https://www.icc-cricket.com/","origin":"https://www.icc-cricket.com"}
 https://live-d-01-icc-we.akamaized.net/variant/v1blackout/vcg-01-d/DASH_DASH/Live/channel(vcg-01-ch-hd-07)/hdntl=exp=1797865476~acl=*%2fchannel(vcg-01-ch-hd-07)%2f*~id=2ac03f6e-df86-481e-a05f-ec1015c944ac~data=hdntl,QjtJTg%3d%3d~hmac=3a354b56a503b58168d7e901af0fec227bfdd3a57bc687c11695348ee64d81f7/manifest.mpd?vcfilter=e8a2a594-095b-4d70-abb3-08f7b26a0fb4&
 
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Jack%20Paul%20vs%20Cedric%20Doumbe.jpg" group-title="Cricfy", Jack Paul vs Cedric Doumbe - DAZN PPV HD
-https://chatgpt.hereisman.net/playlist/63383/load-playlist-multi?&.m3u8
-
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Jack%20Paul%20vs%20Cedric%20Doumbe.jpg" group-title="Cricfy", Jack Paul vs Cedric Doumbe - SERVER 1 HD
-https://chatgpt.hereisman.net/playlist/63381/load-playlist-multi?&.m3u8
-
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Jack%20Paul%20vs%20Cedric%20Doumbe.jpg" group-title="Cricfy", Jack Paul vs Cedric Doumbe - SERVER 2 HD
-https://chatgpt.hereisman.net/playlist/63382/load-playlist-multi?&.m3u8
-
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Jack%20Paul%20vs%20Cedric%20Doumbe.jpg" group-title="Cricfy", Jack Paul vs Cedric Doumbe - SD STREAM
-http://193.47.62.44/hls/LLLL.m3u8
-
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Tulane%20Green%20Wave%20vs%20Wyoming%20Cowboys.jpg" group-title="Cricfy", Tulane Green Wave vs Wyoming Cowboys - TSN SPORTS FHD
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=85b277daf5aae05833fe43a68f587968:d52d7e9bc0bcd98787efd547ac91eca0
-https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/cjglydxghe/out/v1/8977baf175da4b94873194613dd3fe55/cenc.mpd
-
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Tulane%20Green%20Wave%20vs%20Wyoming%20Cowboys.jpg" group-title="Cricfy", Tulane Green Wave vs Wyoming Cowboys - SERVER 1 HD
-https://chatgpt.hereisman.net/playlist/63384/load-playlist-multi?&.m3u8
-
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Tulane%20Green%20Wave%20vs%20Wyoming%20Cowboys.jpg" group-title="Cricfy", Tulane Green Wave vs Wyoming Cowboys - LOW QUALITY
-http://193.47.62.41/hls/MMMMAAAa.m3u8
-
