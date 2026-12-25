@@ -1020,6 +1020,12 @@ https://live.newsmpd.com/newsmpd/newsmpd/index.m3u8
 #EXTINF:-1 tvg-name="DAT NEWS" tvg-logo="https://livetv.ashokadigital.net/upload/logo/1787848339_dat.png" group-title="Local TV",DAT NEWS
 https://live.dainikayodhyatimes.com/datnews/datnews/index.m3u8
 
+#EXTINF:-1 tvg-name="news plus" tvg-logo="https://livetv.ashokadigital.net/upload/logo/1798164718_news ples.png" group-title="Local TV",news plus
+https://live.newsplus24x7.com/newsplus/newsplus/index.m3u8
+
+#EXTINF:-1 tvg-name="up crime alert" tvg-logo="https://livetv.ashokadigital.net/upload/logo/1798164671_up crime alart.png" group-title="Local TV",up crime alert
+https://upcrimealertnews.in/upcrimealert/news/index.m3u8
+
 #EXTINF:-1 tvg-name="AGASHAM TV" tvg-logo="https://livetv.ashokadigital.net/upload/logo/1787145831_file_00000000df288208984131c6f69dc32d.png" group-title="Local TV",AGASHAM TV
 https://agashamtv.stream.ipcloud.live/agashamtv/livestream/index.m3u8
 
