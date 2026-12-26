@@ -831,6 +831,9 @@ https://desitashantv.livebox.co.in/kmnewshls/kmnews.m3u8
 #EXTINF:-1 tvg-name="News 16 Tv Digital Bengaluru" tvg-logo="https://livetv.ashokadigital.net/upload/logo/1795800334_WhatsApp Image 2026-11-27 at 9.48.02 PM.jpeg" group-title="Local TV",News 16 Tv Digital Bengaluru
 https://playlist.streambox24.in/hls/live/news16digital/index.m3u8
 
+#EXTINF:-1 tvg-name="NOOR-E-QURAN" tvg-logo="https://livetv.ashokadigital.net/upload/logo/1798295711_aaaaa.png" group-title="Local TV",NOOR-E-QURAN
+https://livestream.streambox24.in/hls/live/bayannaat/index.m3u8
+
 #EXTINF:-1 tvg-name="అశోక తెలుగు" tvg-logo="https://livetv.ashokadigital.net/upload/logo/1788414638_7bc9b907-5cfd-472f-ab68-20e4677c6004-Photoroom (1).png" group-title="Local TV",అశోక తెలుగు
 https://app.ashokadigital.net/app/ce705f4a/index.m3u8
 
@@ -942,7 +945,7 @@ https://vvsolutions.in/ktimes/ktimes.m3u8
 #EXTINF:-1 tvg-name="Tv 6" tvg-logo="https://livetv.ashokadigital.net/upload/logo/1797064478_TV 6.png" group-title="Local TV",Tv 6
 rtmp://mars.streambridge.link:8051/telugu/tv6
 
-#EXTINF:-1 tvg-name="ds news 9" tvg-logo="https://livetv.ashokadigital.net/upload/logo/1798129256_ds tv png.png" group-title="Local TV",ds news 9
+#EXTINF:-1 tvg-name="DS9 NEWS" tvg-logo="https://livetv.ashokadigital.net/upload/logo/1798129256_ds tv png.png" group-title="Local TV",DS9 NEWS
 https://mumbai-edge.smartplaytv.in/DS9/index.m3u8
 
 #EXTINF:-1 tvg-name="krs tv" tvg-logo="https://livetv.ashokadigital.net/upload/logo/1798129103_krs tv logo png.png" group-title="Local TV",krs tv
@@ -950,6 +953,9 @@ https://mumbai-edge.smartplaytv.in/ds9e/index.m3u8
 
 #EXTINF:-1 tvg-name="k music" tvg-logo="https://livetv.ashokadigital.net/upload/logo/1798129130_k music logo png andhar.png" group-title="Local TV",k music
 https://mumbai-edge.smartplaytv.in/Ds9music/index.m3u8
+
+#EXTINF:-1 tvg-name="hudatv" tvg-logo="https://livetv.ashokadigital.net/upload/logo/1798296439_3333.png" group-title="Local TV",hudatv
+https://hudatv.in/hudatv/hudatv/index.m3u8
 
 #EXTINF:-1 tvg-name="upuncut 24x7" tvg-logo="https://livetv.ashokadigital.net/upload/logo/1798130253_24496c74-c478-47d5-afcd-eabea7593d97-Photoroom.png" group-title="Local TV",upuncut 24x7
 https://live.upuncut24x7.com/upuncut/upuncut/index.m3u8
