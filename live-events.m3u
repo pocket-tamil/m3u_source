@@ -1,12 +1,68 @@
 #EXTM3U
 
-#EXTINF:-1 tvg-id="7840954303" tvg-name="BBS13: 24X7 Stream [Deferred]" tvg-logo="https://img1.hotstarext.com/image/upload/sources/r1/cms/prod/5282/1788795265282-h" group-title="Hotstar", KANNADA FHD 4.8Mbps 30M
+#EXTINF:-1 tvg-id="8550443073" tvg-name="BBS13: 24X7 Stream [Deferred]" tvg-logo="https://img1.hotstarext.com/image/upload/sources/r1/cms/prod/5282/1788795265282-h" group-title="Hotstar", KANNADA FHD 4.8Mbps 30M
 #HS-CID:1271698294
 #EXTHTTP:{"Origin":"https://www.hotstar.com","Referer":"https://www.hotstar.com/"}
 #EXTVLCOPT:http-extra-headers=Origin: https://www.hotstar.com
 #EXTVLCOPT:http-referrer=https://www.hotstar.com/
 #EXTVLCOPT:http-user-agent=Hotstar;in.startv.hotstar/25.02.24.8.11169@ambanikabosda(Android/15)
-https://live13mp.hotstar.com/out/v1/kan/1540082125_kannada_eaa18dac/incagbsgallow-biggboss-kan-2026_hls_unencrypted/master-ap.m3u8?a=ns&hdnea=exp=1798268212~acl=/out/v1/kan/1540082125_kannada_eaa18dac/incagbsgallow-biggboss-kan-2026_hls_unencrypted/**~data=ip=52XK9PyLaMVeHqJOlpZzlj-userid=HDzvDLI2aCm4hQEKUeKFMZUlGP9TyoUjq8Dzh8mTzbte-did=e8ujZuzUhAx5eLi42BvkQMaoNDpgAxDORdMKRqmJmMZS-cc=in-bl=jhs-sp=HotstarBundle-ctype=show_live-de=7-pl=androidtv-ap=26.11.07.1-ut=paid-ttl=1800-type=paid-raf=1798267012-~hmac=8f8414de36eac19559234704aaa25f0a1fdc34544d72dc2467c0864ba48c61aa
+https://live13mp.hotstar.com/out/v1/kan/1540082125_kannada_eaa18dac/incagbsgallow-biggboss-kan-2026_hls_unencrypted/master-ap.m3u8?a=ns&hdnea=exp=1798293840~acl=/out/v1/kan/1540082125_kannada_eaa18dac/incagbsgallow-biggboss-kan-2026_hls_unencrypted/**~data=ip=52XK9PyLaMVeHqJOlpZzlj-userid=YmDrlDXkUZrWvENNNeYCxGrxyIxhzyaaMKjNO0DiTdwj-did=5q2cSEpHtitgoQKbF9nxFOsWZ6x3MBD9Fwg8CsdgrjBN-cc=in-bl=jhs-sp=HotstarBundle-ctype=show_live-de=7-pl=androidtv-ap=25.04.09.2-ut=paid-ttl=1800-type=paid-raf=1798292640-~hmac=820c18ac82c61b4dbbd28fa354afd8eb43bea2c6cf089d3bb68ba49246aa44fd
+
+#EXTINF:-1 tvg-id="3942416976" tvg-name="Ahmedabad Lions vs Falcon Risers Hyderabad" tvg-logo="https://img1.hotstarext.com/image/upload/sources/r1/cms/prod/2947/1798197662947-h" group-title="Hotstar", HINDI FHD 6Mbps 24H
+#HS-CID:1540089460
+#EXTHTTP:{"Origin":"https://www.hotstar.com","Referer":"https://www.hotstar.com/"}
+#EXTVLCOPT:http-extra-headers=Origin: https://www.hotstar.com
+#EXTVLCOPT:http-referrer=https://www.hotstar.com/
+#EXTVLCOPT:http-user-agent=Hotstar;in.startv.hotstar/25.02.24.8.11169@ambanikabosda(Android/15)
+https://live14p.hotstar.com/hls/live/2123156/inallow-ispl-2026/hin/1540089460/15mindvrm01b01dca92af524125909750f3ec4b357226december2026/master_ap.m3u8?a=ns&hdnea=exp=1798375669~acl=/hls/live/2123156/inallow-ispl-2026/hin/1540089460/15mindvrm01b01dca92af524125909750f3ec4b357226december2026/master_ap*~data=ip=52XK9PyLaMVeHqJOlpZzlj-userid=EX25AT3PfTteEDMKzAkKQqmnVujoErCOC1XGrAhJVbxq-did=gdBOjyLgo67umwwSDc3V7GUjGp7cSW9ZsrRuXNYvLX3z-cc=in-bl=jhs-sp=HotstarBundle-ctype=sport_live-de=6-pl=androidtv-ap=25.10.26.2-ut=paid-ttl=86400-type=free-~hmac=babb3d1d6337ebbed77b9d0a2aefd138cd356aae70b75ab9b844fc6c5c1fcd34
+
+#EXTINF:-1 tvg-id="1707944802" tvg-name="Ahmedabad Lions vs Falcon Risers Hyderabad" tvg-logo="https://img1.hotstarext.com/image/upload/sources/r1/cms/prod/2947/1798197662947-h" group-title="Hotstar", TAMIL FHD 6Mbps 24H
+#HS-CID:1540089460
+#EXTHTTP:{"Origin":"https://www.hotstar.com","Referer":"https://www.hotstar.com/"}
+#EXTVLCOPT:http-extra-headers=Origin: https://www.hotstar.com
+#EXTVLCOPT:http-referrer=https://www.hotstar.com/
+#EXTVLCOPT:http-user-agent=Hotstar;in.startv.hotstar/25.02.24.8.11169@ambanikabosda(Android/15)
+https://live14p.hotstar.com/hls/live/2123138/inallow-ispl-2026/tam/1540089460/15mindvrm01b01dca92af524125909750f3ec4b357226december2026/master_ap.m3u8?a=ns&hdnea=exp=1798370373~acl=/hls/live/2123138/inallow-ispl-2026/tam/1540089460/15mindvrm01b01dca92af524125909750f3ec4b357226december2026/master_ap*~data=ip=52XK9PyLaMVeHqJOlpZzlj-userid=hs7Cki3WgoM10ZdpUT91L7JpxRUWbWDR0tXcPObIVlQH-did=iU69T2t8hIigWyoQuZQCydzAHdqe4wliO8yJgPNNtHwt-cc=in-bl=jhs-sp=HotstarBundle-ctype=sport_live-de=6-pl=androidtv-ap=26.01.05.1-ut=paid-ttl=86400-type=free-~hmac=cf391e1dad8221290af986a2b66e0367e7fdb00b3338244ca7b86aba67a9f46d
+
+#EXTINF:-1 tvg-id="222101067" tvg-name="Ahmedabad Lions vs Falcon Risers Hyderabad" tvg-logo="https://img1.hotstarext.com/image/upload/sources/r1/cms/prod/2947/1798197662947-h" group-title="Hotstar", MARATHI FHD 6Mbps 24H
+#HS-CID:1540089460
+#EXTHTTP:{"Origin":"https://www.hotstar.com","Referer":"https://www.hotstar.com/"}
+#EXTVLCOPT:http-extra-headers=Origin: https://www.hotstar.com
+#EXTVLCOPT:http-referrer=https://www.hotstar.com/
+#EXTVLCOPT:http-user-agent=Hotstar;in.startv.hotstar/25.02.24.8.11169@ambanikabosda(Android/15)
+https://live15p.hotstar.com/hls/live/2123216/inallow-ispl-2026/mar/1540089460/15mindvrm01b01dca92af524125909750f3ec4b357226december2026/master_ap.m3u8?a=ns&hdnea=exp=1798370373~acl=/hls/live/2123216/inallow-ispl-2026/mar/1540089460/15mindvrm01b01dca92af524125909750f3ec4b357226december2026/master_ap*~data=ip=52XK9PyLaMVeHqJOlpZzlj-userid=hs7Cki3WgoM10ZdpUT91L7JpxRUWbWDR0tXcPObIVlQH-did=iU69T2t8hIigWyoQuZQCydzAHdqe4wliO8yJgPNNtHwt-cc=in-bl=jhs-sp=HotstarBundle-ctype=sport_live-de=6-pl=androidtv-ap=25.05.09.1-ut=paid-ttl=86400-type=free-~hmac=04574de06d5c914fbe72f3bbb97929fad481d107616a6c2545b9b8b7381687cb
+
+#EXTINF:-1 tvg-id="7964295333" tvg-name="Ahmedabad Lions vs Falcon Risers Hyderabad" tvg-logo="https://img1.hotstarext.com/image/upload/sources/r1/cms/prod/2947/1798197662947-h" group-title="Hotstar", BHOJPURI FHD 6Mbps 24H
+#HS-CID:1540089460
+#EXTHTTP:{"Origin":"https://www.hotstar.com","Referer":"https://www.hotstar.com/"}
+#EXTVLCOPT:http-extra-headers=Origin: https://www.hotstar.com
+#EXTVLCOPT:http-referrer=https://www.hotstar.com/
+#EXTVLCOPT:http-user-agent=Hotstar;in.startv.hotstar/25.02.24.8.11169@ambanikabosda(Android/15)
+https://live13p.hotstar.com/hls/live/2123084/inallow-ispl-2026/bho/1540089460/15mindvrm01b01dca92af524125909750f3ec4b357226december2026/master_ap.m3u8?a=ns&hdnea=exp=1798370373~acl=/hls/live/2123084/inallow-ispl-2026/bho/1540089460/15mindvrm01b01dca92af524125909750f3ec4b357226december2026/master_ap*~data=ip=52XK9PyLaMVeHqJOlpZzlj-userid=hs7Cki3WgoM10ZdpUT91L7JpxRUWbWDR0tXcPObIVlQH-did=iU69T2t8hIigWyoQuZQCydzAHdqe4wliO8yJgPNNtHwt-cc=in-bl=jhs-sp=HotstarBundle-ctype=sport_live-de=6-pl=androidtv-ap=24.09.17.3-ut=paid-ttl=86400-type=free-~hmac=e681b50f8e5186a0fd455963d6fd5b2253b5042be5439fcd1e8cd0d13152bc8e
+
+#EXTINF:-1 tvg-id="5101767830" tvg-name="Aston Villa vs Leeds" tvg-logo="https://img1.hotstarext.com/image/upload/sources/r1/cms/prod/7212/1798197887212-h" group-title="Hotstar", ENGLISH 4K 15Mbps 24H
+#HS-CID:1540090066
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=f8a552abb6f448289ce615ffb6da0000:8f8a41106c0b4527922ebed5aa9340c0
+#EXTVLCOPT:http-user-agent=Hotstar;in.startv.hotstar/25.02.24.8.11169@ambanikabosda(Android/15)
+#EXTVLCOPT:http-referrer=https://www.hotstar.com/
+#EXTVLCOPT:http-extra-headers=Origin: https://www.hotstar.com
+#EXTVLCOPT:http-cookie=hdntl=exp=1798345439~acl=%2f*~id=c2b79af882e19250dbf3fadc971e7f75~data=hdntl~hmac=aacd56804a9a54f0bf3deed69923da26a1c4ae2dfcc5d91f5bebad714eb56d26
+#EXTHTTP:{"Origin":"https://www.hotstar.com","Referer":"https://www.hotstar.com/","Cookie":"hdntl=exp=1798345439~acl=%2f*~id=c2b79af882e19250dbf3fadc971e7f75~data=hdntl~hmac=aacd56804a9a54f0bf3deed69923da26a1c4ae2dfcc5d91f5bebad714eb56d26"}
+https://live09p.hotstar.com/mp2/inallow-epl-2026-27-1540090066/8a1d0d981924441e902cafeb2a7e706f/index.mpd?|cookie=hdntl=exp=1798345439~acl=%2f*~id=c2b79af882e19250dbf3fadc971e7f75~data=hdntl~hmac=aacd56804a9a54f0bf3deed69923da26a1c4ae2dfcc5d91f5bebad714eb56d26&referer=https://www.hotstar.com/&origin=https://www.hotstar.com&user-agent=Hotstar;in.startv.hotstar/25.02.24.8.11169@ambanikabosda(Android/15)&drmScheme=clearkey&drmLicense=f8a552abb6f448289ce615ffb6da0000:8f8a41106c0b4527922ebed5aa9340c0
+
+#EXTINF:-1 tvg-id="1903302807" tvg-name="Aston Villa vs Leeds" tvg-logo="https://img1.hotstarext.com/image/upload/sources/r1/cms/prod/7212/1798197887212-h" group-title="Hotstar", ENGLISH FHD 4Mbps 24H
+#HS-CID:1540090066
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=f8a552abb6f448289ce615ffb6da0000:8f8a41106c0b4527922ebed5aa9340c0
+#EXTVLCOPT:http-user-agent=Hotstar;in.startv.hotstar/25.02.24.8.11169@ambanikabosda(Android/15)
+#EXTVLCOPT:http-referrer=https://www.hotstar.com/
+#EXTVLCOPT:http-extra-headers=Origin: https://www.hotstar.com
+#EXTVLCOPT:http-cookie=hdntl=exp=1798345439~acl=%2f*~id=c2b79af882e19250dbf3fadc971e7f75~data=hdntl~hmac=aacd56804a9a54f0bf3deed69923da26a1c4ae2dfcc5d91f5bebad714eb56d26
+#EXTHTTP:{"Origin":"https://www.hotstar.com","Referer":"https://www.hotstar.com/","Cookie":"hdntl=exp=1798345439~acl=%2f*~id=c2b79af882e19250dbf3fadc971e7f75~data=hdntl~hmac=aacd56804a9a54f0bf3deed69923da26a1c4ae2dfcc5d91f5bebad714eb56d26"}
+https://live09p.hotstar.com/mp2/inallow-epl-2026-27-1540090066/8ef423dd63364429bf38163f7b6489af/index.mpd?aws.manifestfilter=video_height:0-1080|cookie=hdntl=exp=1798345439~acl=%2f*~id=c2b79af882e19250dbf3fadc971e7f75~data=hdntl~hmac=aacd56804a9a54f0bf3deed69923da26a1c4ae2dfcc5d91f5bebad714eb56d26&referer=https://www.hotstar.com/&origin=https://www.hotstar.com&user-agent=Hotstar;in.startv.hotstar/25.02.24.8.11169@ambanikabosda(Android/15)&drmScheme=clearkey&drmLicense=f8a552abb6f448289ce615ffb6da0000:8f8a41106c0b4527922ebed5aa9340c0
 
 #EXTINF:-1 tvg-id="e8a2a594-095b-4d70-abb3-08f7b26a0fb4" tvg-logo="https://images.icc-cricket.com/image/upload/t_ratio16_9-size20/prd/mvvnmzrjzawqpi17eapj" tvg-lang="English" group-title="ICC TV",English | Canada v Uganda (2nd Innings)
 #KODIPROP:inputstream=inputstream.adaptive
@@ -19,21 +75,113 @@ https://live13mp.hotstar.com/out/v1/kan/1540082125_kannada_eaa18dac/incagbsgallo
 #EXTHTTP:{"referer":"https://www.icc-cricket.com/","origin":"https://www.icc-cricket.com"}
 https://live-d-01-icc-we.akamaized.net/variant/v1blackout/vcg-01-d/DASH_DASH/Live/channel(vcg-01-ch-hd-07)/hdntl=exp=1797865476~acl=*%2fchannel(vcg-01-ch-hd-07)%2f*~id=2ac03f6e-df86-481e-a05f-ec1015c944ac~data=hdntl,QjtJTg%3d%3d~hmac=3a354b56a503b58168d7e901af0fec227bfdd3a57bc687c11695348ee64d81f7/manifest.mpd?vcfilter=e8a2a594-095b-4d70-abb3-08f7b26a0fb4&
 
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Golden%20State%20Warriors%20vs%20Denver%20Nuggets.jpg" group-title="Cricfy", Golden State Warriors vs Denver Nuggets - NBA ABC SPORTS
-https://digitalstream.nba.com/s/q/iq__4CaQgUisrYgmJdKTgWC5tFdZpjE7/rep/playout/default/hls-clear/playlist.m3u8?
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Western%20Sydney%20Wanderers%20vs%20Newcastle%20Jets.jpg" group-title="Cricfy", Western Sydney Wanderers vs Newcastle Jets - TNT SPORTS - AQ
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=69a5aa835a061ce64a630d1046727e40:d02feac8a999bd06bf4059bf33411749
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rhf2dwosdt/out/v1/ee550d2a68d846c797e6ce4de2e8b76d/cenc.mpd
 
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Golden%20State%20Warriors%20vs%20Denver%20Nuggets.jpg" group-title="Cricfy", Golden State Warriors vs Denver Nuggets - AQ
-https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/47e0e314-1345-422d-a5be-5126d103cb48/master.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Western%20Sydney%20Wanderers%20vs%20Newcastle%20Jets.jpg" group-title="Cricfy", Western Sydney Wanderers vs Newcastle Jets - SPORTDIGITAL FUSSBALL - AQ
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=0ad4080cdff8c60b1233b22087f0b340:285f129c5eca01dd08a5d5a14ad801c8
+https://otte.live.fly.ww.aiv-cdn.net/bom-nitro/live/dash/enc/ssdefyhkkr/out/v1/cf01290cb7f64525bdf861580a016ca8/cenc.mpd
 
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Golden%20State%20Warriors%20vs%20Denver%20Nuggets.jpg" group-title="Cricfy", Golden State Warriors vs Denver Nuggets - SERVER 1 HD
-https://chatgpt.hereisman.net/playlist/63416/load-playlist-multi?&.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Perth%20Scorchers%20vs%20Melbourne%20Stars.jpg" group-title="Cricfy", Perth Scorchers vs Melbourne Stars - WILLOW - AQ
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=c183b682e506fb8d1b22cda9ea3f41b4:02588125b3b7f51492a4fc1592659305
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/gweo0mnz4r/out/v1/118fa41981c74ccd8ea82bf5df7ffd43/cenc.mpd
 
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Golden%20State%20Warriors%20vs%20Denver%20Nuggets.jpg" group-title="Cricfy", Golden State Warriors vs Denver Nuggets - SERVER 2 HD
-https://chatgpt.hereisman.net/playlist/63415/load-playlist-multi?&.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Perth%20Scorchers%20vs%20Melbourne%20Stars.jpg" group-title="Cricfy", Perth Scorchers vs Melbourne Stars - FANCODE - AQ
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=0e47c9f3fc42508890477a3c08bdbefa:f2886951de89b084ef21e4281ec20ab6
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ns4tpxmwt9/out/v1/1084d5c9a97a4c5b9f9554c88f486646/cenc.mpd?
 
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Golden%20State%20Warriors%20vs%20Denver%20Nuggets.jpg" group-title="Cricfy", Golden State Warriors vs Denver Nuggets - HD SERVER
-https://live1080.nyxelledgepipeline.com/live/channel29.flv
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Perth%20Scorchers%20vs%20Melbourne%20Stars.jpg" group-title="Cricfy", Perth Scorchers vs Melbourne Stars - AUSTRALIA TV AQ
+https://host-64-235-250-99.contentfabric.io/qlibs/ilibBFVVnZD2HsyW1Rmi5atMjddq2NQ/q/hq__d3zzwSnEAa4QFN1ZLwAGm5Jjn2YqE4EhoaWhpHZSuue3y7Rku4tbDRBp3ov548R5732uD1La1sT/rep/playout/default/hls-aes128/playlist.m3u8?authorization=acssjci6Lm16P8uSEuTzRTBgSUekxrsLZXRL3VT7HiW4itjgmaQaxqRrbyJzFzGzyAAKUKBhTJAXuFNQQSicZVyCRAJ3YeRTH7y7g2DVqbZsRDG76G8PTqXKwT5iX9orz5vp1xQynURJaTCyA6wXC4PMQKWmNiKK1ToTzwFuxbPZmoipDraUMwjr78xrLkYt1YBLMMsCiLn37Yjr2eX7or213ppEFCVbzZHWqzfEXWZnj4kWKomut6MgaZTPDy1AMuEvDEBVtzkgGsEqwkfQ2j9Mvg9ZtjSRkSG67kC5ChwKzJYbHshqGbffHsmVkZzpRbBTzjbynCqEeHyBfNW733z7TevGeAKZdpDuPguGkTnqEdvSYxDbKXJrpKfCoknttrPbxC7eqJ1PQyidseZTNdfa6g3S1ABUMeZRvfD6otrR8nhgJquPTkfJk1KeWPuFSL2LKd2CJyZ4aiyyKesL8Wrkvz5yoKZ3RGbsSfEZQY5nBkSgJkpwDErDxV9MA75nTy3NueHSYtgRpjb8v8viyWkq1YgyipDBp3iM3RVw9VTUHTdyBX2R4JbwDRog6ibVskfyCWG8V3fvWrgDm9KC&sid=18C446CAEE36
 
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Golden%20State%20Warriors%20vs%20Denver%20Nuggets.jpg" group-title="Cricfy", Golden State Warriors vs Denver Nuggets - SD STREAM
-http://193.47.62.55/hls/CCCC.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Perth%20Scorchers%20vs%20Melbourne%20Stars.jpg" group-title="Cricfy", Perth Scorchers vs Melbourne Stars - SKY CRICKET - AQ
+https://bl.rutube.ru/livestream/7c13a51576b9ff2601f08f5d57dd5169/index.m3u8?s=uiXES2ePt7xTpQnbJxn7Dg&e=2074684474&scheme=https
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Perth%20Scorchers%20vs%20Melbourne%20Stars.jpg" group-title="Cricfy", Perth Scorchers vs Melbourne Stars - WILLOW S2 - AQ
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=c183b682e506fb8d1b22cda9ea3f41b4:02588125b3b7f51492a4fc1592659305
+https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/gweo0mnz4r/out/v1/118fa41981c74ccd8ea82bf5df7ffd43/cenc.mpd
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Perth%20Scorchers%20vs%20Melbourne%20Stars.jpg" group-title="Cricfy", Perth Scorchers vs Melbourne Stars - TAPMAD - AQ
+https://tencent-cdn.tapmad.com/v1/01a14a9fb90c15fc60e91e1786b061/01a14a9feb881ea540a81c2b41b75e/main.m3u8
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Perth%20Scorchers%20vs%20Melbourne%20Stars.jpg" group-title="Cricfy", Perth Scorchers vs Melbourne Stars - EUROSPORT EN AQ
+https://drk6xq0vhn.gpcdn.net/hls/euro_sports_hd.m3u8
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Perth%20Scorchers%20vs%20Melbourne%20Stars.jpg" group-title="Cricfy", Perth Scorchers vs Melbourne Stars - PTV SPORTS HD
+https://live.msnetworks.net/ptv-sports/master.m3u8
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Perth%20Scorchers%20vs%20Melbourne%20Stars.jpg" group-title="Cricfy", Perth Scorchers vs Melbourne Stars - TEN SPORTS HD
+https://live.msnetworks.net/ten-sports/master.m3u8
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Perth%20Scorchers%20vs%20Melbourne%20Stars.jpg" group-title="Cricfy", Perth Scorchers vs Melbourne Stars - SandBrix - HD
+https://amssandbrix.sandbrix.live/sandbrix/streams/BPWA36ltljjzj8gs783428367599.m3u8
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Perth%20Scorchers%20vs%20Melbourne%20Stars.jpg" group-title="Cricfy", Perth Scorchers vs Melbourne Stars - FANCODE [IND]
+https://in-mc-vod.fancode.com/mumbai/4251278_english_hls_681266424990356_7ta-di_h264/index.m3u8
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/D3%20Trophy%20T20%20vs%20D3%20Trophy%20T20.jpg" group-title="Cricfy", D3 Trophy T20 vs D3 Trophy T20 - T SPORTS HD
+https://tvsen5.aynaott.com/TndtrtnuAfsdg/index.m3u8
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/D3%20Trophy%20T20%20vs%20D3%20Trophy%20T20.jpg" group-title="Cricfy", D3 Trophy T20 vs D3 Trophy T20 - T SPORTS - AQ
+https://swapnofilx.duckdns.org/api/live/tsports/live.m3u8
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/D3%20Trophy%20T20%20vs%20D3%20Trophy%20T20.jpg" group-title="Cricfy", D3 Trophy T20 vs D3 Trophy T20 - T SPORTS FHD
+http://103.209.196.22:84/feed1001/index.m3u8
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/D3%20Trophy%20T20%20vs%20D3%20Trophy%20T20.jpg" group-title="Cricfy", D3 Trophy T20 vs D3 Trophy T20 - FANCODE [IND]
+https://in-mc-vod.fancode.com/mumbai/4251690_english_hls_69f042dc2964168_1ta-di_h264/index.m3u8
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Bolton%20Wanderers%20vs%20Burnley.jpg" group-title="Cricfy", Bolton Wanderers vs Burnley - PARAMOUNT+ - AQ
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=957c5dc5a71853cefbebc36c066c4acb:37ba19f7329c1f8a870b62f582eb1148
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/bzagxy80be/out/v1/eb6c7ad097144b529152576ff7077457/cenc.mpd
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Bolton%20Wanderers%20vs%20Burnley.jpg" group-title="Cricfy", Bolton Wanderers vs Burnley - HD QUALITY
+https://rrty-sound.hunbiad.cn/rrty/sd-1-4563769_gqzm.m3u8?auth_key=1798290575-0-0-df5dabc02faa6ebf7f9e1c6eae793b4c&token=b75c81dc6a6dfd4b&device=4&platform=rrty
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Bolton%20Wanderers%20vs%20Burnley.jpg" group-title="Cricfy", Bolton Wanderers vs Burnley - LOW QUALITY
+http://193.47.62.41/hls/F111AAAAQQQ.m3u8
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Sheffield%20United%20vs%20Middlesbrough.jpg" group-title="Cricfy", Sheffield United vs Middlesbrough - PARAMOUNT+ AQ
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=7f6d4db792993d25518c8ef82acf786d:a1a94c12f958edad94fe7025e707ccc9
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/j3q9ojemm5/out/v1/f9e4e9a5bdb0421a92c4b6d0fa179ceb/cenc.mpd
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Sheffield%20United%20vs%20Middlesbrough.jpg" group-title="Cricfy", Sheffield United vs Middlesbrough - beIN SPORTS - AQ
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=7995c724a13748ed970840a8ab5bb9b3:67bdaf1e2175b9ff682fcdf0e2354b1e
+https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/q4u5nwaogz/out/v1/18de6d3e65934f3a8de4358e69eab86c/cenc.mpd
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Sheffield%20United%20vs%20Middlesbrough.jpg" group-title="Cricfy", Sheffield United vs Middlesbrough - HD QUALITY
+https://rrty-sound.hunbiad.cn/rrty/sd-1-4563775_gqzm.m3u8?auth_key=1798290575-0-0-6f4e55f69d98ea5e3c159cd6a023d011&token=cd07524bfdaff938&device=4&platform=rrty
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Sheffield%20United%20vs%20Middlesbrough.jpg" group-title="Cricfy", Sheffield United vs Middlesbrough - LOW QUALITY
+http://193.47.62.41/hls/F111AAAAQQQQ.m3u8
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Aston%20Villa%20vs%20Leeds%20United.jpg" group-title="Cricfy", Aston Villa vs Leeds United - FUBO SPORTS AQ
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=e09a0900100e5ac77d4adb45a602a86b:7da511a38053d3e150d38f47ac7d8298
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/yukpgzjukf/out/v1/e9584c6de0d145a9ac1b36ddf7795081/cenc.mpd
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Aston%20Villa%20vs%20Leeds%20United.jpg" group-title="Cricfy", Aston Villa vs Leeds United - Sky PL DE - AQ
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=1106fb025da5b31657618344099c6c14:788284538616a73b56214e90196a6e0f
+https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/qdbhkwig26/out/v1/c3a69dfec0434abea00756cd73e749ff/cenc.mpd
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Aston%20Villa%20vs%20Leeds%20United.jpg" group-title="Cricfy", Aston Villa vs Leeds United - SKY SPORTS AQ
+https://bl.rutube.ru/livestream/e5bacac3b8e730791d4cab20ae81cd8f/index.m3u8?s=Dxx13S3dlOjavbRFqRtQ6g&e=2075285630&scheme=
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Aston%20Villa%20vs%20Leeds%20United.jpg" group-title="Cricfy", Aston Villa vs Leeds United - SM IPTV TV+ HD
+https://chatgpt.hereisman.net/playlist/63419/load-playlist-multi?
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Aston%20Villa%20vs%20Leeds%20United.jpg" group-title="Cricfy", Aston Villa vs Leeds United - HD QUALITY
+https://rrty-sound.hunbiad.cn/rrty/hd-zh-1-4558694_gqzm.m3u8?auth_key=1798290453-0-0-9a73199625610272f39809d4602d39c0&token=f3d2f96b0f671903&device=4&platform=rrty
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Aston%20Villa%20vs%20Leeds%20United.jpg" group-title="Cricfy", Aston Villa vs Leeds United - LOW QUALITY
+http://193.47.62.44/hls/N333.m3u8
 
