@@ -51,6 +51,11 @@ https://streaming-vod-aha.akamaized.net/content/pubcontent/vol/527EF808-8BD3-448
 https://streaming-vod-aha.akamaized.net/content/pubcontent/vol/83083817-31CD-4DFD-A72F-A826906C69CC/1740650553707-output_cenc_dash.ism/index.mpd
 
 #KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=b6ec79ffe7f247439e6890cf8cb594d5:9fdbf6e35ffe819ea017d90d160d9a38
+#EXTINF:-1 tvg-logo="https://sund-images.sunnxt.com/8608/1920x1080_Dhill_8608_558169f9-64ed-4749-ba9a-65d956785bc8.jpg" type="movie" group-title="Aha", Dhill
+https://suntvvod1.sunnxt.com/348f8ac0e5014fe6956f19c7a2bfdf4e/73cf743bca344903858092934899f7ef/7c0e4fc12b784758b538490409f4c45c/sd_index.mpd
+
+#KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=8b816cd03b404b8ab7f949f45cb7c1c9:a694feaac267c2407f8415f7b3680c74
 #EXTINF:-1 tvg-logo="https://image-resizer-cloud-api.akamaized.net/image/8B816CD0-3B40-4B8A-B7F9-49F45CB7C1C9/0-16x9.jpg?width=640" type="movie" group-title="Aha", Operation Raavan
 https://streaming-vod-aha.akamaized.net/content/pubcontent/vol/8B816CD0-3B40-4B8A-B7F9-49F45CB7C1C9/1740650915703-output_cenc_dash.ism/index.mpd
