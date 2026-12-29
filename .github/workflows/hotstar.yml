@@ -24,7 +24,7 @@ jobs:
 
       - name: Download latest playlist
         run: |
-          curl -g -L "https://jiotv-api1.streamzlive.xyz/jstr4web_playlist_direct.m3u" -o hotstar.m3u
+          curl -L "https://allinonereborn2.online/jiotv-m3u/jtv3889.m3u8" -o hotstar.m3u
 
       - name: Commit and push if changed
         run: |
