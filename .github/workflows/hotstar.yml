@@ -24,7 +24,7 @@ jobs:
 
       - name: Download latest playlist
         run: |
-          curl -L "https://allinonereborn2.online/jiotv-m3u/jtv3889.m3u8" -o hotstar.m3u
+          curl -L "https://jhs.gramnaters.workers.dev/playlist.m3u" -o hotstar.m3u
 
       - name: Commit and push if changed
         run: |
