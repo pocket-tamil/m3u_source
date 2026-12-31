@@ -11,74 +11,27 @@
 #EXTHTTP:{"referer":"https://www.icc-cricket.com/","origin":"https://www.icc-cricket.com"}
 https://live-d-01-icc-we.akamaized.net/variant/v1blackout/vcg-01-d/DASH_DASH/Live/channel(vcg-01-ch-hd-07)/hdntl=exp=1797865476~acl=*%2fchannel(vcg-01-ch-hd-07)%2f*~id=2ac03f6e-df86-481e-a05f-ec1015c944ac~data=hdntl,QjtJTg%3d%3d~hmac=3a354b56a503b58168d7e901af0fec227bfdd3a57bc687c11695348ee64d81f7/manifest.mpd?vcfilter=e8a2a594-095b-4d70-abb3-08f7b26a0fb4&
 
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Aston%20Villa%20vs%20Liverpool.jpg" group-title="Cricfy", Aston Villa vs Liverpool - FUBO SPORTS FHD
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/AEW%20vs%20AEW.jpg" group-title="Cricfy", AEW vs AEW - TSN SPORTS FHD
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=65f9ed4580a4af3c117a339c44cdfe3b:3e7d40c4b2ca331fe48bd65acae439d7
-https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/cj9ylmqsf0/out/v1/0ee8b60f8f9f4da2a4ef153a1c5df21b/cenc.mpd
+#KODIPROP:inputstream.adaptive.license_key=85b277daf5aae05833fe43a68f587968:d52d7e9bc0bcd98787efd547ac91eca0
+https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/cjglydxghe/out/v1/8977baf175da4b94873194613dd3fe55/cenc.mpd
 
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Aston%20Villa%20vs%20Liverpool.jpg" group-title="Cricfy", Aston Villa vs Liverpool - FUBO SPORTS ALT
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/AEW%20vs%20AEW.jpg" group-title="Cricfy", AEW vs AEW - FOX SPORTS FHD
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=42f72c025dd53039244adc13b7e31dad:a7bd941a19f6dd14f3004a623a6ad3a1
-https://otte.cache.aiv-cdn.net/dub-nitro/live/clients/dash/enc/1wlv9dr4vx/out/v1/632322be5f1047acb2472f90f8857182/cenc.mpd
+#KODIPROP:inputstream.adaptive.license_key=9f327d24c66fbd84e15ab5c9ead7c7a4:83837185529c0c4048f81386c2d36426
+https://otte.cache.aiv-cdn.net/bom-nitro/live/dash/enc/fdx74zqzhu/out/v1/7d7a8c6981a842b98a683e9fbfe51d17/cenc.mpd
 
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Aston%20Villa%20vs%20Liverpool.jpg" group-title="Cricfy", Aston Villa vs Liverpool - USA NETWORK HD
-https://chatgpt.hereisman.net/playlist/63703/load-playlist-multi
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Bulls%20vs%20Celtic.jpg" group-title="Cricfy", Bulls vs Celtic - NBA FHD
+https://live-ng.kinescopecdn.net/844c3bee-0d3d-4781-ba22-19ed72fc00c8/master.m3u8
 
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Aston%20Villa%20vs%20Liverpool.jpg" group-title="Cricfy", Aston Villa vs Liverpool - SKY PREMIER LEAGUE (2)
-https://bl.rutube.ru/livestream/e5bacac3b8e730791d4cab20ae81cd8f/index.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Bulls%20vs%20Celtic.jpg" group-title="Cricfy", Bulls vs Celtic - NBA HD
+https://chatgpt.hereisman.net/playlist/63720/load-playlist
 
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Aston%20Villa%20vs%20Liverpool.jpg" group-title="Cricfy", Aston Villa vs Liverpool - PSN SPORTS HD
-https://hdl3.zrcpv.com/c3ba7447685741368796b79f3c809eb0/%2BpiplQveUpV2x8kuM49ts9hjQhrkVLaevBxkYKTxBYgQYXyGnfPPVJ3CzQDeB4K4T3flr%2FQaRL3PqmmnfzXuQ5hC9wA3Gn1Oo9EcF0EIatY%3D.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Bulls%20vs%20Celtic.jpg" group-title="Cricfy", Bulls vs Celtic - NBA (S-2)
+https://chatgpt.hereisman.net/playlist/63717/load-playlist
 
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Aston%20Villa%20vs%20Liverpool.jpg" group-title="Cricfy", Aston Villa vs Liverpool - MYCO FHD
-https://ml-pull-rtmp-pk1.myco.io/EPLBONGO9/hls/index.m3u8
-
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Aston%20Villa%20vs%20Liverpool.jpg" group-title="Cricfy", Aston Villa vs Liverpool - SD SERVER
-http://193.47.62.50/hls/UUUUDD.m3u8
-
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Dundee%20Utd%20vs%20Celtic.jpg" group-title="Cricfy", Dundee Utd vs Celtic - PREMIER SPORTS FHD
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=1444f4235529f183f0a5a486befe9cdb:e5e3fec67a1bb3472a2089c8a0a2557f
-https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/m6sqanvm2m/out/v1/f6beb46c6e9a4132ad739f3ca27df6aa/cenc.mpd
-
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Dundee%20Utd%20vs%20Celtic.jpg" group-title="Cricfy", Dundee Utd vs Celtic - beIN ENGLISH FHD
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=7995c724a13748ed970840a8ab5bb9b3:67bdaf1e2175b9ff682fcdf0e2354b1e
-https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/q4u5nwaogz/out/v1/18de6d3e65934f3a8de4358e69eab86c/cenc.mpd
-
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Dundee%20Utd%20vs%20Celtic.jpg" group-title="Cricfy", Dundee Utd vs Celtic - SportDigital FussBall
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=0ad4080cdff8c60b1233b22087f0b340:285f129c5eca01dd08a5d5a14ad801c8
-https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/ssdefyhkkr/out/v1/cf01290cb7f64525bdf861580a016ca8/cenc.mpd
-
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Dundee%20Utd%20vs%20Celtic.jpg" group-title="Cricfy", Dundee Utd vs Celtic - SD SERVER
-http://193.47.62.55/hls/GGGGA.m3u8
-
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Estoril%20vs%20Alverca.jpg" group-title="Cricfy", Estoril vs Alverca - HD SERVER
-https://play.lacrima2000.com/live/2c6a21117ada0cd9.m3u8
-
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Estoril%20vs%20Alverca.jpg" group-title="Cricfy", Estoril vs Alverca - SD SERVER
-http://193.47.62.41/hls/ooooA.m3u8
-
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Ipswich%20vs%20Chelsea.jpg" group-title="Cricfy", Ipswich vs Chelsea - FUBO SPORTS FHD
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=88276cdc89f2c4905d92e2d3d56daa16:022ba2a0798a747a746999b0420382eb
-https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/3fsywmomtg/out/v1/959c0e797f864fd5a2acfbf924cca5c2/cenc.mpd
-
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Ipswich%20vs%20Chelsea.jpg" group-title="Cricfy", Ipswich vs Chelsea - PEACOCK HD
-https://chatgpt.hereisman.net/playlist/63702/load-playlist-multi
-
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Ipswich%20vs%20Chelsea.jpg" group-title="Cricfy", Ipswich vs Chelsea - SKY SPORTS FHD
-https://bl.rutube.ru/livestream/7c13a51576b9ff2601f08f5d57dd5169/index.m3u8
-
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Ipswich%20vs%20Chelsea.jpg" group-title="Cricfy", Ipswich vs Chelsea - SD SERVER
-http://193.47.62.59/hls/UUUUDDD.m3u8
-
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Rangers%20vs%20Dundee.jpg" group-title="Cricfy", Rangers vs Dundee - HD SERVER
-https://play.lacrima2000.com/live/a45559c72e61e031.m3u8
-
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Rangers%20vs%20Dundee.jpg" group-title="Cricfy", Rangers vs Dundee - SD SERVER
-http://193.47.62.59/hls/GGGG.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Bulls%20vs%20Celtic.jpg" group-title="Cricfy", Bulls vs Celtic - SD SERVER
+http://193.47.62.55/hls/QAQAQAAAA.m3u8
 
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/GOLF%20EVENTOS%20vs%20GOLF%20EVENTOS.jpg" group-title="Cricfy", GOLF EVENTOS vs GOLF EVENTOS - SKY GOLF FHD
 #KODIPROP:inputstream.adaptive.license_type=clearkey
@@ -93,13 +46,89 @@ https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/3eyutz3sbr/
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/GOLF%20EVENTOS%20vs%20GOLF%20EVENTOS.jpg" group-title="Cricfy", GOLF EVENTOS vs GOLF EVENTOS - SD SERVER
 http://193.47.62.59/hls/UUUU.m3u8
 
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Kentucky%20vs%20Penn%20State.jpg" group-title="Cricfy", Kentucky vs Penn State - TSN 3 FHD
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Jazz%20vs%20Knick.jpg" group-title="Cricfy", Jazz vs Knick - NBA FHD
+https://live-ng.kinescopecdn.net/e371cc86-d91a-4979-9185-334d02510395/master.m3u8
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Jazz%20vs%20Knick.jpg" group-title="Cricfy", Jazz vs Knick - NBA HD
+https://chatgpt.hereisman.net/playlist/63712/load-playlist
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Jazz%20vs%20Knick.jpg" group-title="Cricfy", Jazz vs Knick - SD SERVER
+http://193.47.62.50/hls/QAQAQAAAAQQ.m3u8
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Pistons%20vs%20Pelican.jpg" group-title="Cricfy", Pistons vs Pelican - NBA FHD
+https://live-ng.kinescopecdn.net/1aaaeb3c-7090-4f81-83af-ea8093216c2f/master.m3u8
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Pistons%20vs%20Pelican.jpg" group-title="Cricfy", Pistons vs Pelican - NBA HD
+https://chatgpt.hereisman.net/playlist/63716/load-playlist
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Pistons%20vs%20Pelican.jpg" group-title="Cricfy", Pistons vs Pelican - NBA (S-2)
+https://chatgpt.hereisman.net/playlist/63715/load-playlist
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Pistons%20vs%20Pelican.jpg" group-title="Cricfy", Pistons vs Pelican - SD SERVER
+http://193.47.62.59/hls/QAQAQAA.m3u8
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Raptors%20vs%20Wizard.jpg" group-title="Cricfy", Raptors vs Wizard - TSN 1 FHD
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=14eeabf30c14b7fbf3008c03099ce011:17d2ac8dbc5429bd70af3433aa12158d
+https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/w0rehjjrwe/out/v1/69a2a7041395406b970598f61680e7cf/cenc.mpd
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Raptors%20vs%20Wizard.jpg" group-title="Cricfy", Raptors vs Wizard - TSN 4 FHD
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=abc5b2883121012850ebda05b528c5ec:e5250924f4b738905f7163a0134587a7
+https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/ihys8nw4wv/out/v1/fde190f369484bc6b6117cc16cd82a9f/cenc.mpd
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Raptors%20vs%20Wizard.jpg" group-title="Cricfy", Raptors vs Wizard - NBA TV FHD
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=84077d18bcf234a42de3745be106a87f:aee3069c062ec8ee6bfdd32985f287ef
+https://otte.live.fly.ww.aiv-cdn.net/dub-nitro/live/clients/dash/enc/2jbycgm3g3/out/v1/066dd9325648468c9ecdc8b272370931/cenc.mpd
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Raptors%20vs%20Wizard.jpg" group-title="Cricfy", Raptors vs Wizard - NBA FHD (2)
+https://bl.rutube.ru/livestream/d01241e9fd2bc2d65dbf6d74cca02f89/index.m3u8
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Raptors%20vs%20Wizard.jpg" group-title="Cricfy", Raptors vs Wizard - NBA HD
+https://chatgpt.hereisman.net/playlist/63728/load-playlist
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Raptors%20vs%20Wizard.jpg" group-title="Cricfy", Raptors vs Wizard - NBA FHD
+https://live-ng.kinescopecdn.net/307479d1-5749-4b34-9134-413adfad55bb/master.m3u8
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Raptors%20vs%20Wizard.jpg" group-title="Cricfy", Raptors vs Wizard - 5Sport FHD
+https://r.il.cdn-redge.media/livehls/oil/freetv/live/sport_5/live.livx/playlist.m3u8
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Suns%20vs%2076er.jpg" group-title="Cricfy", Suns vs 76er - NBA FHD
+https://live-ng.kinescopecdn.net/86ce9bd1-0714-4464-9f61-35017bb88203/master.m3u8
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Suns%20vs%2076er.jpg" group-title="Cricfy", Suns vs 76er - NBA HD
+https://chatgpt.hereisman.net/playlist/63719/load-playlist
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Suns%20vs%2076er.jpg" group-title="Cricfy", Suns vs 76er - NBA (S-2)
+https://chatgpt.hereisman.net/playlist/63718/load-playlist
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Suns%20vs%2076er.jpg" group-title="Cricfy", Suns vs 76er - 5Sport LIVE
+https://r.il.cdn-redge.media/livehls/oil/freetv/live/sport_5_live/live.livx/playlist.m3u8
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Suns%20vs%2076er.jpg" group-title="Cricfy", Suns vs 76er - SD SERVER
+http://193.47.62.59/hls/QAQAQAAAAQQQ.m3u8
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Utah%20vs%20Miami%20Hurricane.jpg" group-title="Cricfy", Utah vs Miami Hurricane - TSN 3 FHD
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=d3250252765347a0c2603c6cb4869f8c:0c19319460da7e9ed816db46ce839b37
 https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/lsibpqruq1/out/v1/748887d614a84913ba8bcdf3c82823e6/cenc.mpd
 
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Kentucky%20vs%20Penn%20State.jpg" group-title="Cricfy", Kentucky vs Penn State - ESPN DEPORTES FHD
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=65cb9621899ef1b3815e01f9d441aa9f:a4fa4d7cb0525057990cd5a34802b0e7
-https://vi-cache02.atnicdn.com/live/edsche/viya_espn_deportes_hd/dash/viya_espn_deportes_hd.mpd
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Utah%20vs%20Miami%20Hurricane.jpg" group-title="Cricfy", Utah vs Miami Hurricane - CFB HD
+https://chatgpt.hereisman.net/playlist/63714/load-playlist.m3u8
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Utah%20vs%20Miami%20Hurricane.jpg" group-title="Cricfy", Utah vs Miami Hurricane - CFB (2)
+https://chatgpt.hereisman.net/playlist/63713/load-playlist.m3u8
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Utah%20vs%20Miami%20Hurricane.jpg" group-title="Cricfy", Utah vs Miami Hurricane - CFB (3)
+https://chatgpt.hereisman.net/playlist/63736/load-playlist.m3u8
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Warriors%20vs%20Rocket.jpg" group-title="Cricfy", Warriors vs Rocket - NBA FHD
+https://live-ng.kinescopecdn.net/0db50815-f3e2-4295-9689-49136e200178/master.m3u8
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Warriors%20vs%20Rocket.jpg" group-title="Cricfy", Warriors vs Rocket - NBA HD
+https://chatgpt.hereisman.net/playlist/9719745504/load-playlist
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Warriors%20vs%20Rocket.jpg" group-title="Cricfy", Warriors vs Rocket - 5Sport 4K
+https://r.il.cdn-redge.media/livehls/oil/freetv/live/sport_5_4k_avc/live.livx/playlist.m3u8
 
