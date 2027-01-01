@@ -11,43 +11,52 @@
 #EXTHTTP:{"referer":"https://www.icc-cricket.com/","origin":"https://www.icc-cricket.com"}
 https://live-d-01-icc-we.akamaized.net/variant/v1blackout/vcg-01-d/DASH_DASH/Live/channel(vcg-01-ch-hd-07)/hdntl=exp=1797865476~acl=*%2fchannel(vcg-01-ch-hd-07)%2f*~id=2ac03f6e-df86-481e-a05f-ec1015c944ac~data=hdntl,QjtJTg%3d%3d~hmac=3a354b56a503b58168d7e901af0fec227bfdd3a57bc687c11695348ee64d81f7/manifest.mpd?vcfilter=e8a2a594-095b-4d70-abb3-08f7b26a0fb4&
 
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/REN%20vs%20SIX.jpg" group-title="Cricfy", REN vs SIX - WILLOW FHD
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=9eb0e46fb18a0c9ad5bdacfc07985698:eefba0941cceb8419e7eabf5ad3b6831
-https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ixkkslpgh6/out/v1/601bbd2d2deb408bbd841c5b662cf199/cenc.mpd
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/D3%20T20%20vs%20D3%20T20.jpg" group-title="Cricfy", D3 T20 vs D3 T20 - T SPORTS HD
+http://103.209.196.22:84/feed1001/index.m3u8
 
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/REN%20vs%20SIX.jpg" group-title="Cricfy", REN vs SIX - FOX CRICKET FHD
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/D3%20T20%20vs%20D3%20T20.jpg" group-title="Cricfy", D3 T20 vs D3 T20 - T SPORTS SD
+http://80.97.161.64/r/d3/master.m3u8
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/HEA%20vs%20HUR.jpg" group-title="Cricfy", HEA vs HUR - WILLOW FHD
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=8b54f8d471bb91db806cba9e6605fb57:9e23e4c5909d2b90a1426e984cd4e7fc
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/mid2o9mr2e/out/v1/5c000b8c1eac4c9499f1fda7b2d4258c/cenc.mpd
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/HEA%20vs%20HUR.jpg" group-title="Cricfy", HEA vs HUR - FOX CRICKET FHD
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=3fde22d2acee6652aa6db76827cb9754:820fe0ab0e825c9478fc783caee46f3e
 https://otte.cache.aiv-cdn.net/iad-nitro/playback/m/cvvfy4sle2/cvvfy4sle2/cenc.mpd
 
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/REN%20vs%20SIX.jpg" group-title="Cricfy", REN vs SIX - FANCODE FHD
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/HEA%20vs%20HUR.jpg" group-title="Cricfy", HEA vs HUR - FANCODE2 FHD
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=0e47c9f3fc42508890477a3c08bdbefa:f2886951de89b084ef21e4281ec20ab6
-https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ns4tpxmwt9/out/v1/1084d5c9a97a4c5b9f9554c88f486646/cenc.mpd
+#KODIPROP:inputstream.adaptive.license_key=59410808ba6e9198106152d447b84b3b:06cdafdbc983147a5e19f6f3fac21e47
+https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/mkhyo2kxny/out/v1/aefca6420f944a9482e117f315de535f/cenc.mpd
 
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/REN%20vs%20SIX.jpg" group-title="Cricfy", REN vs SIX - WILLOW ALT
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/HEA%20vs%20HUR.jpg" group-title="Cricfy", HEA vs HUR - WILLOW ALT
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=9eb0e46fb18a0c9ad5bdacfc07985698:eefba0941cceb8419e7eabf5ad3b6831
-https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/ixkkslpgh6/out/v1/601bbd2d2deb408bbd841c5b662cf199/cenc.mpd
+#KODIPROP:inputstream.adaptive.license_key=8b54f8d471bb91db806cba9e6605fb57:9e23e4c5909d2b90a1426e984cd4e7fc
+https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/mid2o9mr2e/out/v1/5c000b8c1eac4c9499f1fda7b2d4258c/cenc.mpd
 
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/REN%20vs%20SIX.jpg" group-title="Cricfy", REN vs SIX - SKY CRICKET FHD
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/HEA%20vs%20HUR.jpg" group-title="Cricfy", HEA vs HUR - SKY CRICKET FHD
 https://bl.rutube.ru/livestream/7c13a51576b9ff2601f08f5d57dd5169/index.m3u8
 
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/REN%20vs%20SIX.jpg" group-title="Cricfy", REN vs SIX - TEN SPORTS HD
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/HEA%20vs%20HUR.jpg" group-title="Cricfy", HEA vs HUR - TEN SPORTS HD
 https://live.msnetworks.net/ten-sports/master.m3u8
 
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/REN%20vs%20SIX.jpg" group-title="Cricfy", REN vs SIX - TAPMAD FHD
-https://tencent-cdn.tapmad.com/v1/01a14abbcff31ea540a81c2b41b760/01a14abc06421567ee931e109fa577/main.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/HEA%20vs%20HUR.jpg" group-title="Cricfy", HEA vs HUR - TAPMAD FHD
+https://tencent-cdn.tapmad.com/v1/01a14ab8af8915fc600b1e3e9683f0/01a14ab953dd1ea540a81c2b41b75f/main.m3u8
 
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/REN%20vs%20SIX.jpg" group-title="Cricfy", REN vs SIX - PTV SPORTS HD
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/HEA%20vs%20HUR.jpg" group-title="Cricfy", HEA vs HUR - PTV SPORTS HD
 https://live.msnetworks.net/ptv-sports/master.m3u8
 
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/REN%20vs%20SIX.jpg" group-title="Cricfy", REN vs SIX - EUROSPORT HD
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/HEA%20vs%20HUR.jpg" group-title="Cricfy", HEA vs HUR - EUROSPORT HD
 https://drk6xq0vhn.gpcdn.net/hls/euro_sports_hd.m3u8
 
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/REN%20vs%20SIX.jpg" group-title="Cricfy", REN vs SIX - SD SERVER
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/HEA%20vs%20HUR.jpg" group-title="Cricfy", HEA vs HUR - SD SERVER
 http://193.47.62.50/hls/SSSSAA.m3u8
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Abha%20vs%20Al-Fateh.jpg" group-title="Cricfy", Abha vs Al-Fateh - Link 1
+https://no.link
 
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/GOLF%20EVENTOS%20vs%20GOLF%20EVENTOS.jpg" group-title="Cricfy", GOLF EVENTOS vs GOLF EVENTOS - SKY GOLF FHD
 #KODIPROP:inputstream.adaptive.license_type=clearkey
@@ -61,4 +70,9 @@ https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/3eyutz3sbr/
 
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/GOLF%20EVENTOS%20vs%20GOLF%20EVENTOS.jpg" group-title="Cricfy", GOLF EVENTOS vs GOLF EVENTOS - SD SERVER
 http://193.47.62.59/hls/UUUU.m3u8
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/One%20Friday%20Fights%20vs%20One%20Friday%20Fight.jpg" group-title="Cricfy", One Friday Fights vs One Friday Fight - One Fight FHD
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=308006101c8fd0262c0f529319b9c127:37683aadc75b1450efa82d62c647984d
+https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/kkfdbi2d1c/out/v1/a5b9b32dafd5499688240287ef8c9b90/cenc.mpd
 
